@@ -1,0 +1,94 @@
+name: Daily Sync & Formal Verification
+
+on:
+  schedule:
+    # Runs every day at 09:00 UTC (06:00 BRT)
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+    inputs:
+      max_new_laws:
+        description: "Max new laws to add from Senado/Camara"
+        required: false
+        default: "6"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-verify-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install poppler-utils (pdftotext for Watchdog) and elan / Lean 4
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Cache Lean 4 .lake build artifacts
+        uses: actions/cache@v4
+        with:
+          path: .lake
+          key: lake-${{ hashFiles('lean-toolchain', 'lakefile.toml') }}
+
+      - name: 1. Discover newly enacted federal laws (Senado + Camara)
+        run: |
+          MAX_NEW="${{ github.event.inputs.max_new_laws || '6' }}"
+          python3 tools/sync_new_laws.py --max-new "$MAX_NEW"
+
+      - name: 2. Refresh official Camara HTML & Senado metadata for full corpus
+        run: python3 tools/fetch.py --force --workers 12
+
+      - name: 3. Parse, run STF overlay, check cross-refs, triage, blame & definitions
+        run: |
+          python3 tools/parse_br.py
+          python3 tools/stf_overlay.py
+          python3 tools/check_br.py
+          python3 tools/triage_and_blame.py
+          python3 tools/defs_br.py
+
+      - name: 4. Generate Lean 4 proofs, build kernel & audit zero-sorry axioms
+        run: |
+          python3 tools/gen_lean.py
+          lake build
+          ./tools/audit.sh
+
+      - name: 5. Generate reports & run strict official-HTML truth gate
+        run: |
+          python3 tools/report.py
+          python3 tools/verify_truth.py
+
+      - name: 6. Poll and lint latest active Camara bills (Watchdog)
+        run: python3 tools/watchdog.py --max-bills 10
+
+      - name: 7. Rebuild dossier, Chrome extension & Vercel Edge/Serverless bundle
+        run: |
+          python3 tools/build_dossier.py
+          python3 tools/build_extension.py
+          node tests/test_extension.mjs
+          python3 tools/build_vercel.py
+
+      - name: 8. Commit and push updates to main (triggers automatic Vercel deploy)
+        run: |
+          git config user.name "compilalei-bot"
+          git config user.email "compilalei-bot@users.noreply.github.com"
+          git add registry/norms.json src/manifest.json BrLaw.lean BrLaw/ REPORT.md results/ web/dossie.html extension/data/index.json public/ api/_data/
+          if git diff --cached --quiet; then
+            echo "No legislative changes detected today."
+            exit 0
+          fi
+          DATE_STR=$(date -u +%Y-%m-%d)
+          git commit -m "chore(sync): atualizacao diaria automatica ($DATE_STR)"
+          git push origin main

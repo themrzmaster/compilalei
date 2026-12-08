@@ -88,6 +88,16 @@ Para rodar os testes da extensão contra arquivos HTML reais salvos em `src/html
 node tests/test_extension.mjs
 ```
 
+### Atualização diária automática (GitHub Actions + Vercel)
+
+O workflow [.github/workflows/daily-sync.yml](.github/workflows/daily-sync.yml) roda todos os dias às 06h00 (horário de Brasília) e também pode ser disparado manualmente na aba **Actions** do GitHub:
+
+1. Consulta a API do Senado (`tools/sync_new_laws.py`) para descobrir novas Leis Complementares e Leis Ordinárias substantivas sancionadas no ano.
+2. Atualiza os textos oficiais da Câmara de todo o corpus (`tools/fetch.py --force --workers 12`) para capturar alterações, revogações, derrubadas de veto e anotações do STF.
+3. Recompila as provas em Lean 4 (`lake build && ./tools/audit.sh`) e exige `0` falhas na conferência contra HTML oficial (`tools/verify_truth.py`).
+4. Atualiza o monitor de PLs da Câmara (`tools/watchdog.py`), o dossiê, a extensão e o bundle da Vercel (`public/` + `api/_data/`).
+5. Se houve mudança no acervo ou nos projetos monitorados, faz commit na branch `main`, disparando o redeploy automático na Vercel.
+
 ## O que o projeto prova e o que ele não prova
 
 - **Prova formal (Lean 4):** existência de dispositivos, status (`vigente`, `revogado`, `vetado`, `inconstitucional`), referências quebradas, duplicidade de numeração e descompasso entre `parágrafo único` e `§ 1º`. O verificador não usa heurística nessa etapa.
