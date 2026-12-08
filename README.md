@@ -2,7 +2,7 @@
 
 Verificação formal de leis e decretos federais brasileiros em Lean 4.
 
-O projeto baixa os textos oficiais atualizados da Câmara dos Deputados e os metadados do Senado Federal, converte a estrutura da Lei Complementar nº 95/1998 (artigos, parágrafos, incisos, alíneas, itens e anexos) em módulos Lean 4 e prova teoremas sobre referências cruzadas, dispositivos revogados ou vetados, numeração duplicada e decisões do STF.
+O projeto aplica à legislação brasileira o mesmo verificador formal usado com IA na matemática de ponta (inclusive na prova formal da Hipótese de Riemann verificada no kernel do Lean em novembro de 2026 e em problemas abertos de Erdős). Ele baixa os textos oficiais atualizados da Câmara dos Deputados e os metadados do Senado Federal, converte a estrutura da Lei Complementar nº 95/1998 (artigos, parágrafos, incisos, alíneas, itens e anexos) em módulos Lean 4 e prova teoremas sobre referências cruzadas, dispositivos revogados ou vetados, numeração duplicada e decisões do STF.
 
 Inspirado no [lean-us-law](https://github.com/lexifina/lean-us-law), adaptado para a técnica legislativa brasileira.
 
