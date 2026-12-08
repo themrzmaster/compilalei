@@ -534,9 +534,12 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404)
             return
         mime, _ = mimetypes.guess_type(str(path))
+        ctype = mime or "application/octet-stream"
+        if ctype.startswith(("text/", "application/javascript", "application/json", "image/svg")):
+            ctype += "; charset=utf-8"
         data = path.read_bytes()
         self.send_response(200)
-        self.send_header("Content-Type", f"{mime or 'application/octet-stream'}; charset=utf-8")
+        self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(data)))
         self.end_headers()
         self.wfile.write(data)

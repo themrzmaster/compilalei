@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "regions": ["gru1"],
+  "functions": {
+    "api/*.py": {
+      "maxDuration": 30,
+      "memory": 512,
+      "includeFiles": "api/_data/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/dossie", "destination": "/dossie/index.html" },
+    { "source": "/erro/:cid", "destination": "/erro/:cid/index.html" },
+    { "source": "/api/card/:cid.svg", "destination": "/cards/:cid.svg" },
+    { "source": "/api/overview", "destination": "/data/overview.json" },
+    { "source": "/api/analytics", "destination": "/data/analytics.json" },
+    { "source": "/api/watchdog", "destination": "/data/watchdog.json" },
+    { "source": "/api/showcase", "destination": "/data/showcase.json" },
+    { "source": "/api/faults", "destination": "/data/faults.json" },
+    { "source": "/api/norms", "destination": "/data/norms.json" },
+    { "source": "/api/definitions", "destination": "/data/definitions.json" },
+    { "source": "/api/presets", "destination": "/data/presets.json" },
+    { "source": "/api/emenda/:cid", "destination": "/data/emenda/:cid.json" },
+    {
+      "source": "/api/graph",
+      "has": [{ "type": "query", "key": "mode", "value": "tax" }],
+      "destination": "/data/graph_tax.json"
+    },
+    {
+      "source": "/api/graph",
+      "has": [{ "type": "query", "key": "mode", "value": "broken" }],
+      "destination": "/data/graph_broken.json"
+    },
+    { "source": "/api/graph", "destination": "/data/graph_all.json" },
+    { "source": "/api/norms/:slug/article/:art*", "destination": "/api/article?slug=:slug&art=:art*" },
+    { "source": "/api/norms/:slug/paths", "destination": "/api/paths?slug=:slug" },
+    { "source": "/api/lint-bill", "destination": "/api/lint_bill" }
+  ],
+  "headers": [
+    {
+      "source": "/data/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, s-maxage=3600" }]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}

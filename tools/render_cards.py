@@ -64,7 +64,7 @@ def render_svg_card(fault: dict) -> str:
   <rect x="28" y="28" width="1144" height="574" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
   <rect x="72" y="74" width="{min(560, len(klabel) * 11 + 42)}" height="36" rx="18" fill="{bg}"/>
   <text x="92" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600" fill="{fg}">{esc(klabel)}</text>
-  <text x="1128" y="98" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#166534">{esc(seal)}</text>
+  <text x="1128" y="98" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#0D5C46">{esc(seal)}</text>
   <text x="72" y="148" font-family="Inter, -apple-system, sans-serif" font-size="21" font-weight="600" fill="#52525B">{esc(header_line)}</text>
   {t_svg}
   <rect x="72" y="{q_base - 28}" width="4" height="{q_h}" fill="#A1A1AA"/>
@@ -116,6 +116,7 @@ def render_permalink_html(
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{esc(short)} ({esc(loc)}) | CompilaLei</title>
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <meta name="description" content="{esc(title)}" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="{esc(short)} ({esc(loc)}): {esc(title)}" />
@@ -153,7 +154,10 @@ def render_permalink_html(
 <body>
   <div class="wrap">
     <nav class="top">
-      <a href="/">&larr; CompilaLei</a>
+      <a href="/" style="display:inline-flex;align-items:center;gap:0.5rem;font-weight:600;color:#141413;">
+        <img src="/assets/logo-mark.png" alt="CompilaLei" width="24" height="24" style="border-radius:5px;" />
+        <span>&larr; CompilaLei</span>
+      </a>
       <a href="/dossie">Dossiê Reforma Tributária</a>
     </nav>
 

@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CompilaLei · Verificação Formal das Leis Brasileiras em Lean 4</title>
+  <meta name="description" content="Compilamos 170 leis e decretos federais brasileiros em Lean 4 para encontrar referências revogadas, vetos quebrados, duplicidades da LC 95/1998 e dispositivos derrubados pelo STF." />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CompilaLei · Verificação Formal das Leis Brasileiras em Lean 4" />
+  <meta property="og:description" content="170 leis e decretos federais compilados em Lean 4 (0 sorry). 407 falhas confirmadas, dossiê da Reforma Tributária e linter ao vivo para PLs da Câmara." />
+  <meta property="og:image" content="/assets/og-banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/assets/og-banner.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
@@ -14,9 +22,9 @@
   <header class="header">
     <div class="container header-inner">
       <a class="brand" href="#erros" id="brand-home">
-        <span class="brand-glyph" aria-hidden="true">§</span>
+        <img class="brand-logo" src="/assets/logo-mark.png" alt="CompilaLei" width="32" height="32" />
         <span class="brand-title">CompilaLei</span>
-        <span class="brand-repo">compilalei</span>
+        <span class="brand-repo">open source</span>
       </a>
 
       <nav class="main-nav" role="tablist" aria-label="Navegação principal">
@@ -33,6 +41,7 @@
 
       <div class="header-right">
         <a class="btn-subtle header-doc" href="/dossie">Dossiê Reforma Tributária</a>
+        <a class="btn-subtle header-doc" href="https://github.com/themrzmaster/compilalei" target="_blank" rel="noopener">GitHub ↗</a>
         <span class="status-chip" title="Verificação formal em Lean 4.36.0 sem sorryAx ou native_decide">
           <span class="pulse-dot"></span> Lean 4 · 0 sorry
         </span>
@@ -43,10 +52,19 @@
   <main class="container page">
     <!-- ==================== VIEW 1: ERROS ==================== -->
     <section class="view active" id="view-erros">
-      <div class="page-head">
-        <div>
-          <h1 class="page-title">Erros formais nas leis federais do Brasil</h1>
+      <div class="hero-band">
+        <div class="hero-main">
+          <div class="hero-kicker">
+            <img src="/assets/logo-mark.png" alt="" width="20" height="20" class="hero-kicker-logo" />
+            <span>Verificação formal de legislação federal · Código aberto (MIT)</span>
+          </div>
+          <h1 class="page-title">Compilamos 170 leis federais do Brasil em Lean 4.</h1>
           <p class="page-subtitle" id="summary-subtitle">Carregando corpus oficial da Câmara e do Senado...</p>
+          <div class="hero-cta">
+            <a class="btn-brand" href="/dossie">Ler dossiê da Reforma Tributária</a>
+            <button type="button" class="btn-subtle" id="cta-open-radar">Testar PL da Câmara</button>
+            <a class="btn-subtle" href="https://github.com/themrzmaster/compilalei" target="_blank" rel="noopener">Reproduzir no GitHub ↗</a>
+          </div>
         </div>
 
         <div class="view-switch" role="group" aria-label="Modo de visualização">

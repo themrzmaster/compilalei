@@ -3,6 +3,10 @@
   "name": "CompilaLei no Planalto",
   "version": "1.0.0",
   "description": "Mostra remissões revogadas, dispositivos declarados inconstitucionais pelo STF e falhas verificadas em Lean 4 diretamente nas páginas do Planalto e da Câmara.",
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": [],
   "host_permissions": [
     "https://www.planalto.gov.br/ccivil_03/*",
@@ -10,7 +14,11 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "CompilaLei no Planalto"
+    "default_title": "CompilaLei no Planalto",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
   },
   "content_scripts": [
     {

@@ -1,24 +1,26 @@
-/* Veritas Legis — Benchmark Minimal Editorial & Formal Verification UI */
+/* CompilaLei — Swiss Editorial Legal Compiler Design System */
 :root {
-  --bg: #F9FAFB;
+  --bg: #FAFAF8;
   --sheet: #FFFFFF;
-  --subtle: #F3F4F6;
-  --border: #E5E7EB;
-  --border-strong: #D1D5DB;
+  --subtle: #F3F3EE;
+  --border: #E6E6DF;
+  --border-strong: #D4D4CB;
 
-  --ink: #111827;
-  --ink-2: #374151;
-  --muted: #6B7280;
+  --ink: #141413;
+  --ink-2: #3A3A36;
+  --muted: #66665E;
 
-  --teal: #0F766E;
-  --teal-soft: #ECFDF5;
-  --teal-border: #A7F3D0;
+  --teal: #0D5C46;
+  --teal-soft: #ECF6F2;
+  --teal-border: #B7DEC9;
 
-  --red: #DC2626;
-  --red-soft: #FEF2F2;
-  --red-border: #FECACA;
+  --brass: #B88224;
 
-  --amber: #B45309;
+  --red: #B42318;
+  --red-soft: #FEF3F2;
+  --red-border: #FECDCA;
+
+  --amber: #A15C07;
   --amber-soft: #FFFBEB;
   --amber-border: #FDE68A;
 
@@ -58,13 +60,13 @@ a:hover { color: var(--teal); }
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(10px);
+  background: rgba(250, 250, 248, 0.92);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
 
 .header-inner {
-  height: 56px;
+  height: 60px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -77,23 +79,19 @@ a:hover { color: var(--teal); }
   gap: 0.55rem;
 }
 
-.brand-glyph {
-  width: 26px;
-  height: 26px;
+.brand-logo {
+  width: 32px;
+  height: 32px;
   border-radius: 7px;
-  background: var(--ink);
-  color: #FFFFFF;
-  display: grid;
-  place-items: center;
-  font-family: var(--font-serif);
-  font-size: 1rem;
-  font-weight: 600;
+  object-fit: contain;
+  display: block;
 }
 
 .brand-title {
+  font-family: var(--font-serif);
   font-weight: 600;
-  font-size: 0.96rem;
-  letter-spacing: -0.01em;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
   color: var(--ink);
 }
 
@@ -1008,5 +1006,101 @@ input:focus, select:focus, textarea:focus {
   }
   .header-doc {
     display: none;
+  }
+}
+
+/* ---------- Editorial Swiss Hero Band ---------- */
+.hero-band {
+  position: relative;
+  background:
+    linear-gradient(to right, rgba(13, 92, 70, 0.045) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(13, 92, 70, 0.045) 1px, transparent 1px) 0 0 / 32px 32px,
+    #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.65rem 1.85rem;
+  margin-bottom: 1.35rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.hero-main {
+  max-width: 760px;
+}
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  color: var(--teal);
+  font-weight: 500;
+  margin-bottom: 0.55rem;
+}
+.hero-kicker-logo {
+  border-radius: 4px;
+}
+.hero-band .page-title {
+  font-size: 2rem;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.45rem;
+}
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+.btn-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--teal);
+  color: #FFFFFF;
+  border: 1px solid var(--teal);
+  border-radius: 8px;
+  padding: 0.48rem 0.95rem;
+  font-size: 0.83rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.14s ease, transform 0.14s ease;
+}
+.btn-brand:hover {
+  background: #094635;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+.sc-card {
+  position: relative;
+  overflow: hidden;
+}
+.sc-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: transparent;
+  transition: background 0.16s ease;
+}
+.sc-card:hover::before {
+  background: var(--teal);
+}
+.sc-card:hover {
+  border-color: var(--teal-border);
+  box-shadow: 0 6px 20px rgba(13, 92, 70, 0.06);
+}
+@media (max-width: 720px) {
+  .hero-band {
+    padding: 1.25rem 1.15rem;
+  }
+  .hero-band .page-title {
+    font-size: 1.55rem;
   }
 }

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAFAF9"/>
+  <rect x="28" y="28" width="1144" height="574" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="72" y="74" width="295" height="36" rx="18" fill="#F4F4F5"/>
+  <text x="92" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600" fill="#3F3F46">Moeda ou índice extinto</text>
+  <text x="1128" y="98" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#0D5C46">Revisão semântica verificada</text>
+  <text x="72" y="148" font-family="Inter, -apple-system, sans-serif" font-size="21" font-weight="600" fill="#52525B">Lei S.A. (6.404/1976) · art. 298</text>
+  <text x="72" y="205" font-family="Georgia, serif" font-size="40" font-weight="500" fill="#18181B">Lei S.A. (6.404/1976) (art298) ainda usa</text>
+<text x="72" y="257" font-family="Georgia, serif" font-size="40" font-weight="500" fill="#18181B">moeda/índice extinto: cruzeiros</text>
+  <rect x="72" y="327" width="4" height="92" fill="#A1A1AA"/>
+  <text x="96" y="355" font-family="Georgia, serif" font-size="22" fill="#3F3F46">&quot;, com capital inferior a Cr$ 5.000.000,00 (cinco milhões de cruzeiros),</text>
+<text x="96" y="387" font-family="Georgia, serif" font-size="22" fill="#3F3F46">poderão, no prazo de que trata o artigo 296 deliberar, pelo voto de acionista&quot;</text>
+  <line x1="72" y1="518" x2="1128" y2="518" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="72" y="558" font-family="Inter, -apple-system, sans-serif" font-size="18" fill="#52525B">Origem: <tspan fill="#18181B" font-weight="600">Texto histórico (Lei S.A. (6.404/1976))</tspan></text>
+  <text x="1128" y="558" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#52525B">CompilaLei · Corpus completo (Tier 2)</text>
+</svg>

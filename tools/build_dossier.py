@@ -181,18 +181,23 @@ def main() -> None:
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Dossiê Técnico: Auditoria Formal da Reforma Tributária (LC 214/2025 e LC 227/2026) | CompilaLei</title>
   <meta name="description" content="Auditoria formal em Lean 4 e revisão textual dos 763 artigos da LC 214/2025 e da LC 227/2026: {total_cases} falhas verificadas com provas reprodutíveis e minutas de correção." />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Auditoria da Reforma Tributária: {total_cases} falhas verificadas na LC 214/2025 e LC 227/2026 | CompilaLei" />
+  <meta property="og:image" content="/assets/og-banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <style>
     :root {{
-      --bg: #fafaf9;
+      --bg: #fafaf8;
       --paper: #ffffff;
-      --ink: #18181b;
-      --muted: #52525b;
-      --line: #e4e4e7;
-      --accent: #991b1b;
-      --green: #166534;
+      --ink: #141413;
+      --muted: #57574f;
+      --line: #e6e6df;
+      --accent: #0d5c46;
+      --green: #0d5c46;
       --amber: #92400e;
     }}
     * {{ box-sizing: border-box; }}
@@ -390,7 +395,10 @@ def main() -> None:
 <body>
   <div class="wrap">
     <nav class="topbar">
-      <a href="/">&larr; Voltar ao explorador CompilaLei</a>
+      <a href="/" style="display:inline-flex;align-items:center;gap:0.5rem;font-weight:600;color:var(--ink);">
+        <img src="/assets/logo-mark.png" alt="CompilaLei" width="26" height="26" style="border-radius:6px;" />
+        <span>&larr; Explorador CompilaLei</span>
+      </a>
       <button class="btn-print" onclick="window.print()">Salvar / Imprimir PDF</button>
     </nav>
 

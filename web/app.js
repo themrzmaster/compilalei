@@ -81,6 +81,8 @@ document.querySelectorAll('.nav-link').forEach((b) => b.addEventListener('click'
 document.querySelectorAll('#view-erros .sw-btn').forEach((b) => b.addEventListener('click', () => openSubView(b.dataset.subview)));
 document.querySelectorAll('#view-corpus .sw-btn').forEach((b) => b.addEventListener('click', () => openCorpusView(b.dataset.cview)));
 document.getElementById('brand-home').addEventListener('click', (e) => { e.preventDefault(); openTab('erros'); openSubView('lista'); });
+const ctaRadar = document.getElementById('cta-open-radar');
+if (ctaRadar) ctaRadar.addEventListener('click', () => openTab('radar'));
 
 /* ---------- Metric Strip (Quiet Clickable Filters) ---------- */
 function renderMetrics() {
@@ -902,7 +904,7 @@ async function boot() {
   }));
 
   document.getElementById('sim-presets').innerHTML = pre.simulator_presets
-    .map((p, i) => `<button type="button" class="chip-btn sp" data-i="${i}">${esc(p.label.split('—')[0].trim())}</button>`).join('');
+    .map((p, i) => `<button type="button" class="chip-btn sp" data-i="${i}">${esc(p.label.split(/[—:]/)[0].trim())}</button>`).join('');
   document.querySelectorAll('.sp').forEach((b) => b.addEventListener('click', () => {
     const p = pre.simulator_presets[Number(b.dataset.i)];
     simSel.value = p.slug;

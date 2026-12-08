@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CompilaLei · Verificação Formal das Leis Brasileiras em Lean 4</title>
+  <meta name="description" content="Compilamos 170 leis e decretos federais brasileiros em Lean 4 para encontrar referências revogadas, vetos quebrados, duplicidades da LC 95/1998 e dispositivos derrubados pelo STF." />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CompilaLei · Verificação Formal das Leis Brasileiras em Lean 4" />
+  <meta property="og:description" content="170 leis e decretos federais compilados em Lean 4 (0 sorry). 407 falhas confirmadas, dossiê da Reforma Tributária e linter ao vivo para PLs da Câmara." />
+  <meta property="og:image" content="/assets/og-banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/assets/og-banner.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Minimal Light Sticky Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#erros" id="brand-home">
+        <img class="brand-logo" src="/assets/logo-mark.png" alt="CompilaLei" width="32" height="32" />
+        <span class="brand-title">CompilaLei</span>
+        <span class="brand-repo">open source</span>
+      </a>
+
+      <nav class="main-nav" role="tablist" aria-label="Navegação principal">
+        <button class="nav-link active" data-tab="erros" role="tab" aria-selected="true">
+          Erros <span class="nav-badge" id="nav-count-faults">–</span>
+        </button>
+        <button class="nav-link" data-tab="radar" role="tab" aria-selected="false">
+          Radar &amp; Linter <span class="nav-badge" id="nav-count-radar">–</span>
+        </button>
+        <button class="nav-link" data-tab="corpus" role="tab" aria-selected="false">
+          Corpus <span class="nav-badge" id="nav-count-norms">–</span>
+        </button>
+      </nav>
+
+      <div class="header-right">
+        <a class="btn-subtle header-doc" href="/dossie">Dossiê Reforma Tributária</a>
+        <a class="btn-subtle header-doc" href="https://github.com/themrzmaster/compilalei" target="_blank" rel="noopener">GitHub ↗</a>
+        <span class="status-chip" title="Verificação formal em Lean 4.36.0 sem sorryAx ou native_decide">
+          <span class="pulse-dot"></span> Lean 4 · 0 sorry
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <!-- ==================== VIEW 1: ERROS ==================== -->
+    <section class="view active" id="view-erros">
+      <div class="hero-band">
+        <div class="hero-main">
+          <div class="hero-kicker">
+            <img src="/assets/logo-mark.png" alt="" width="20" height="20" class="hero-kicker-logo" />
+            <span>Verificação formal de legislação federal · Código aberto (MIT)</span>
+          </div>
+          <h1 class="page-title">Compilamos 170 leis federais do Brasil em Lean 4.</h1>
+          <p class="page-subtitle" id="summary-subtitle">Carregando corpus oficial da Câmara e do Senado...</p>
+          <div class="hero-cta">
+            <a class="btn-brand" href="/dossie">Ler dossiê da Reforma Tributária</a>
+            <button type="button" class="btn-subtle" id="cta-open-radar">Testar PL da Câmara</button>
+            <a class="btn-subtle" href="https://github.com/themrzmaster/compilalei" target="_blank" rel="noopener">Reproduzir no GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="view-switch" role="group" aria-label="Modo de visualização">
+          <button class="sw-btn active" data-subview="lista">Lista</button>
+          <button class="sw-btn" data-subview="ranking">Ranking &amp; Origem</button>
+          <button class="sw-btn" data-subview="grafo">Mapa (Grafo)</button>
+        </div>
+      </div>
+
+      <!-- Quiet Metric Bar (Clickable Quick Filters) -->
+      <div class="metric-strip" id="metric-strip"></div>
+
+      <!-- Curated Verified Showcase Gallery -->
+      <section class="showcase-wrap" id="showcase-wrap" aria-label="Casos verificados em destaque">
+        <div class="showcase-head">
+          <h2>Casos verificados em destaque</h2>
+          <a href="/dossie" class="showcase-more">Ler dossiê da Reforma Tributária &rarr;</a>
+        </div>
+        <div class="showcase-grid" id="showcase-grid"></div>
+      </section>
+
+      <!-- SUBVIEW 1A: LISTA (Master-Detail) -->
+      <div class="subview active" id="subview-lista">
+        <div class="toolbar">
+          <div class="search-box">
+            <span class="search-ic" aria-hidden="true">⌕</span>
+            <input type="search" id="q-input" placeholder="Buscar por lei, artigo, ADI, termo ou quem introduziu..." autocomplete="off" />
+            <kbd>/</kbd>
+          </div>
+
+          <select id="sel-tier" aria-label="Nível de verificação">
+            <option value="tier_1_public" selected>Confirmados (Tier 1)</option>
+            <option value="">Todo o corpus</option>
+          </select>
+
+          <select id="sel-kind" aria-label="Tipo de erro">
+            <option value="">Todos os tipos</option>
+            <option value="refToInactive">Remissão a revogado / vetado</option>
+            <option value="heldUnconstitutional">STF Inconstitucional (Total)</option>
+            <option value="heldUnconstitutionalPartial">STF Inconstitucional Parcial</option>
+            <option value="parUnicoVsPar1">Parágrafo único → § 1º</option>
+            <option value="danglingRef">Remissão inexistente</option>
+            <option value="duplicateDesignation">Duplicidade LC 95</option>
+            <option value="definicaoConflitante">Definição conflitante (IA)</option>
+            <option value="lacunaDeRamos">Lacuna de faixas (IA)</option>
+            <option value="contradicao">Contradição lógica (IA)</option>
+            <option value="condicaoVacua">Condição vaga/vácua (IA)</option>
+            <option value="definicaoCircular">Definição circular (IA)</option>
+            <option value="erroDeRedacaoGrave">Erro de redação (IA)</option>
+            <option value="extinctCurrencyOrIndex">Moeda / índice extinto</option>
+          </select>
+
+          <select id="sel-norm" aria-label="Norma">
+            <option value="">Todas as normas</option>
+          </select>
+
+          <button type="button" class="btn-subtle" id="btn-reset" hidden>Limpar</button>
+          <button type="button" class="btn-subtle" id="btn-csv">Exportar CSV</button>
+        </div>
+
+        <div class="split-pane">
+          <div class="list-pane">
+            <div class="list-meta">
+              <span id="list-count">0 resultados</span>
+              <span class="muted">↑ ↓ navegar</span>
+            </div>
+            <div class="list-scroll" id="fault-list" tabindex="0"></div>
+          </div>
+
+          <article class="detail-pane" id="fault-detail" aria-live="polite">
+            <div class="empty">Selecione um achado para inspecionar.</div>
+          </article>
+        </div>
+      </div>
+
+      <!-- SUBVIEW 1B: RANKING & ORIGEM (Blame Attribution + Top Laws) -->
+      <div class="subview" id="subview-ranking">
+        <div class="two-col">
+          <div class="sheet">
+            <div class="sheet-head">
+              <h2>Quem mais introduziu quebras</h2>
+              <span class="muted">Clique para filtrar na lista</span>
+            </div>
+            <p class="sheet-desc">Rastreamento automático de autoria (<em>blame</em>) pelas notas oficiais da Câmara: quais leis, emendas, vetos ou decisões do STF deixaram remissões quebradas.</p>
+            <div class="rank-list" id="blame-bars"></div>
+          </div>
+
+          <div class="sheet">
+            <div class="sheet-head">
+              <h2>Leis e decretos com mais erros</h2>
+              <span class="muted">Clique para filtrar na lista</span>
+            </div>
+            <p class="sheet-desc">Normas do corpus federal que concentram o maior número de remissões inativas, dispositivos inconstitucionais ou duplicidades.</p>
+            <div class="rank-list" id="norm-bars"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUBVIEW 1C: MAPA (Interactive Legal Dependency Graph) -->
+      <div class="subview" id="subview-grafo">
+        <div class="graph-bar">
+          <div class="seg-group" id="g-mode-group">
+            <button class="seg-opt active" data-gmode="broken">Somente ligações quebradas</button>
+            <button class="seg-opt" data-gmode="tax">Reforma Tributária</button>
+            <button class="seg-opt" data-gmode="all">Rede principal</button>
+          </div>
+
+          <div class="legend-inline">
+            <span><i class="dot" style="background:#111827; box-shadow:0 0 0 2px #D97706;"></i> CF/88</span>
+            <span><i class="dot" style="background:#0F766E;"></i> LC</span>
+            <span><i class="dot" style="background:#2563EB;"></i> Lei</span>
+            <span><i class="dot" style="background:#7C3AED;"></i> Decreto</span>
+            <span><i class="dot" style="background:#FEE2E2; border:1.5px dashed #DC2626;"></i> Revogada</span>
+          </div>
+
+          <button type="button" class="btn-subtle" id="btn-g-reset">Centralizar</button>
+        </div>
+
+        <div class="graph-grid">
+          <div class="graph-canvas-card">
+            <svg id="graph-svg" viewBox="0 0 960 600" role="img" aria-label="Grafo interativo de dependências entre leis federais"></svg>
+            <div class="canvas-caption">Clique em uma lei para isolar conexões · Arraste nós para reorganizar</div>
+          </div>
+
+          <aside class="sheet graph-side" id="graph-side">
+            <div class="empty">Clique em qualquer nó do grafo para ver quem depende dele e o que está quebrado.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: RADAR & LINTER ==================== -->
+    <section class="view" id="view-radar">
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">Radar do Congresso &amp; Linter em Lean 4</h1>
+          <p class="page-subtitle">Projetos reais recém-protocolados na Câmara verificados automaticamente + simulador de veto e revogação nas 170 normas.</p>
+        </div>
+      </div>
+
+      <!-- Live Bill Linter Bar -->
+      <div class="sheet" style="margin-bottom: 1.5rem;">
+        <div class="sheet-head">
+          <h2>Verificar Projeto de Lei Real da Câmara</h2>
+          <div class="inline-presets" id="bill-presets"></div>
+        </div>
+        <form class="inline-form" id="bill-form">
+          <select id="b-sigla" aria-label="Tipo">
+            <option value="PLP">PLP</option>
+            <option value="PL">PL</option>
+            <option value="PEC">PEC</option>
+            <option value="MPV">MPV</option>
+          </select>
+          <input type="text" id="b-num" value="73" placeholder="Número" style="width:120px;" />
+          <input type="text" id="b-ano" value="2025" placeholder="Ano" style="width:100px;" />
+          <button type="submit" class="btn-solid" id="b-submit">Verificar em Lean 4</button>
+        </form>
+        <details class="quiet-details">
+          <summary>Ou colar texto de emenda / minuta personalizada</summary>
+          <textarea id="b-custom" rows="4" placeholder='Ex.: Art. 1º Fica revogado o § 3º do art. 149 da Lei Complementar nº 214, de 16 de janeiro de 2025.'></textarea>
+        </details>
+        <div id="bill-output"></div>
+      </div>
+
+      <div class="two-col">
+        <!-- Left: Live Congressional Watchdog Feed -->
+        <div class="sheet">
+          <div class="sheet-head">
+            <h2>Radar Recente da Câmara</h2>
+            <span class="muted" id="watchdog-meta">–</span>
+          </div>
+          <p class="sheet-desc">Últimos projetos de lei (PL/PLP) protocolados na Câmara que alteram leis do nosso corpus, já verificados automaticamente via <code>lake env lean</code>.</p>
+          <div id="watchdog-feed"></div>
+        </div>
+
+        <!-- Right: Interactive Veto / Repeal Blast-Radius Simulator -->
+        <div class="sheet">
+          <div class="sheet-head">
+            <h2>Simulador de Veto &amp; Revogação</h2>
+          </div>
+          <p class="sheet-desc">Teste o raio de explosão antes de revogar, vetar ou renumerar qualquer dispositivo nas 170 leis e decretos.</p>
+          <div class="inline-presets" id="sim-presets" style="margin-bottom:0.85rem;"></div>
+
+          <form class="stack-form" id="sim-form">
+            <select id="s-norm" aria-label="Norma alvo"></select>
+            <div class="inline-form">
+              <input type="text" id="s-path" value="art156-A" placeholder="Dispositivo (ex: art57, art156-A)" list="s-path-list" style="flex:1;" />
+              <datalist id="s-path-list"></datalist>
+              <select id="s-op" aria-label="Operação">
+                <option value="revogar">Revogar</option>
+                <option value="vetar">Simular Veto</option>
+                <option value="renumerarParUnico">Renumerar Par. único → § 1º</option>
+                <option value="inserir">Inserir novo</option>
+              </select>
+              <button type="submit" class="btn-solid">Simular</button>
+            </div>
+            <div class="quick-paths" id="s-quick-paths"></div>
+          </form>
+
+          <div id="sim-output" style="margin-top: 1rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: CORPUS & DEFINIÇÕES ==================== -->
+    <section class="view" id="view-corpus">
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">Corpus Federal &amp; Definições Legais</h1>
+          <p class="page-subtitle">Todas as leis e decretos federais formalizados em Lean 4 + definições legais que colidem entre diplomas distintos.</p>
+        </div>
+        <div class="view-switch" role="group">
+          <button class="sw-btn active" data-cview="leis">Leis e Decretos</button>
+          <button class="sw-btn" data-cview="defs">Conflitos de Definições <span id="def-col-count"></span></button>
+        </div>
+      </div>
+
+      <div class="csubview active" id="csubview-leis">
+        <div class="toolbar">
+          <div class="search-box" style="max-width:420px;">
+            <span class="search-ic" aria-hidden="true">⌕</span>
+            <input type="search" id="c-search" placeholder="Filtrar norma por nome, número ou URN..." />
+          </div>
+          <select id="c-kind">
+            <option value="">Todas as espécies</option>
+            <option value="cf">Constituição Federal</option>
+            <option value="lc">Lei Complementar</option>
+            <option value="lei">Lei Ordinária</option>
+            <option value="dl">Decreto-Lei</option>
+            <option value="decreto">Decreto Federal</option>
+          </select>
+          <span class="muted" id="c-count" style="margin-left:auto;"></span>
+        </div>
+
+        <div class="sheet" style="padding:0; overflow-x:auto;">
+          <table class="clean-table">
+            <thead>
+              <tr>
+                <th>Norma</th>
+                <th>Espécie</th>
+                <th>Ano</th>
+                <th class="num">Dispositivos</th>
+                <th class="num">Remissões Lean</th>
+                <th class="num">Erros</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="c-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="csubview" id="csubview-defs">
+        <div class="def-grid" id="def-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
