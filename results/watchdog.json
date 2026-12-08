@@ -1,0 +1,348 @@
+{
+  "updated_at": "2026-12-08T11:29:13.612372+00:00",
+  "bills_checked": 8,
+  "bills_passed": 8,
+  "bills_failed": 0,
+  "items": [
+    {
+      "id": 2662330,
+      "label": "PLP 334/2026",
+      "sigla": "PLP",
+      "numero": "334",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210580",
+      "passed": true,
+      "targets": [
+        "Arcabouço Fiscal (LC 200/2023)"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc200_2023",
+          "target_short": "Arcabouço Fiscal (LC 200/2023)",
+          "ops_count": 3,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art6-D"
+            },
+            {
+              "kind": "inserir",
+              "path": "art6-D/par1"
+            },
+            {
+              "kind": "renumerarParUnico",
+              "path": "art6-D"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_334_2026_lc200_2023.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2662103,
+      "label": "PLP 331/2026",
+      "sigla": "PLP",
+      "numero": "331",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais)",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210084",
+      "passed": true,
+      "targets": [
+        "Simples (LC 123/2006)"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc123_2006",
+          "target_short": "Simples (LC 123/2006)",
+          "ops_count": 2,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art17"
+            },
+            {
+              "kind": "alterar",
+              "path": "art18-A"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_331_2026_lc123_2006.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2660937,
+      "label": "PLP 325/2026",
+      "sigla": "PLP",
+      "numero": "325",
+      "ano": "2026",
+      "ementa": "Institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207788",
+      "passed": true,
+      "targets": [
+        "LC 214/2025"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc214_2025",
+          "target_short": "LC 214/2025",
+          "ops_count": 4,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art175"
+            },
+            {
+              "kind": "alterar",
+              "path": "art175/par1"
+            },
+            {
+              "kind": "revogar",
+              "path": "art6"
+            },
+            {
+              "kind": "revogar",
+              "path": "art175/par6"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_325_2026_lc214_2025.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2660024,
+      "label": "PLP 321/2026",
+      "sigla": "PLP",
+      "numero": "321",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205402",
+      "passed": true,
+      "targets": [
+        "LC 214/2025"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc214_2025",
+          "target_short": "LC 214/2025",
+          "ops_count": 16,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art170"
+            },
+            {
+              "kind": "alterar",
+              "path": "art170/par2"
+            },
+            {
+              "kind": "alterar",
+              "path": "art170/par2/incI"
+            },
+            {
+              "kind": "alterar",
+              "path": "art170/par2/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art170-A"
+            },
+            {
+              "kind": "inserir",
+              "path": "art170-A/par1"
+            },
+            {
+              "kind": "inserir",
+              "path": "art170-A/par2"
+            },
+            {
+              "kind": "inserir",
+              "path": "art170-A/par3"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_321_2026_lc214_2025.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2634751,
+      "label": "PLP 73/2025",
+      "sigla": "PLP",
+      "numero": "73",
+      "ano": "2025",
+      "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para ressalvar despesas das agências reguladoras federais da limitação de empenho e movimentação financeira.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151555",
+      "passed": true,
+      "targets": [
+        "LRF (LC 101/2000)"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc101_2000",
+          "target_short": "LRF (LC 101/2000)",
+          "ops_count": 6,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art9"
+            },
+            {
+              "kind": "alterar",
+              "path": "art9/par2"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incIII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incIV"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_73_2025_lc101_2000.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2596819,
+      "label": "PLP 271/2025",
+      "sigla": "PLP",
+      "numero": "271",
+      "ano": "2025",
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o benefício do Repetro às exportações de produtos finais fabricados no Brasil.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3068055",
+      "passed": true,
+      "targets": [
+        "LC 214/2025"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc214_2025",
+          "target_short": "LC 214/2025",
+          "ops_count": 3,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art93"
+            },
+            {
+              "kind": "alterar",
+              "path": "art93/incIV"
+            },
+            {
+              "kind": "inserir",
+              "path": "art93/par5-A"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_271_2025_lc214_2025.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2662627,
+      "label": "PL 6154/2026",
+      "sigla": "PL",
+      "numero": "6154",
+      "ano": "2026",
+      "ementa": "Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211346",
+      "passed": true,
+      "targets": [
+        "LC 8/1970"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc8_1970",
+          "target_short": "LC 8/1970",
+          "ops_count": 3,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art7"
+            },
+            {
+              "kind": "inserir",
+              "path": "art7/par3"
+            },
+            {
+              "kind": "inserir",
+              "path": "art7/par4"
+            }
+          ],
+          "lean_module": "BillLint/Live_PL_6154_2026_lc8_1970.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2662619,
+      "label": "PL 6153/2026",
+      "sigla": "PL",
+      "numero": "6153",
+      "ano": "2026",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211337",
+      "passed": true,
+      "targets": [
+        "CP/1940"
+      ],
+      "reports": [
+        {
+          "target_slug": "dl2848_1940",
+          "target_short": "CP/1940",
+          "ops_count": 6,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art181"
+            },
+            {
+              "kind": "alterar",
+              "path": "art181/incI"
+            },
+            {
+              "kind": "alterar",
+              "path": "art181/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art181/incIII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art181/incIV"
+            },
+            {
+              "kind": "inserir",
+              "path": "art181/incV"
+            }
+          ],
+          "lean_module": "BillLint/Live_PL_6153_2026_dl2848_1940.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

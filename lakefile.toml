@@ -1,0 +1,9 @@
+name = "lean-br-law"
+version = "0.1.0"
+defaultTargets = ["BrLaw", "BillLint"]
+
+[[lean_lib]]
+name = "BrLaw"
+
+[[lean_lib]]
+name = "BillLint"

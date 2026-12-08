@@ -1,0 +1,499 @@
+{
+  "summary": {
+    "articles_audited": 756,
+    "rules_extracted": 3118,
+    "pass1_candidates": 41,
+    "pass2_confirmed": 16,
+    "by_severity": {
+      "strong": 8,
+      "slip": 8
+    },
+    "by_kind": {
+      "definicaoCircular": 5,
+      "erroDeRedacaoGrave": 3,
+      "definicaoConflitante": 8
+    },
+    "by_norm": {
+      "dec11430_2023": 1,
+      "dec6759_2009": 1,
+      "lc214_2025": 2,
+      "lc227_2026": 1,
+      "lei10406_2002": 1,
+      "lei13019_2014": 1,
+      "lei13800_2019": 1,
+      "lei14133_2021": 2,
+      "lei14874_2024": 1,
+      "dec3048_1999": 1,
+      "dec7724_2012": 1,
+      "dec7892_2013": 1,
+      "dec9580_2018": 2
+    },
+    "models": {
+      "pass1": "gpt-4.1-mini",
+      "pass2": "gpt-4.1"
+    },
+    "rejected_in_phase0": 14,
+    "by_tier": {
+      "tier_2_corpus": 10,
+      "tier_1_public": 6
+    }
+  },
+  "faults": [
+    {
+      "cid": "61c2c47a5b17",
+      "family": "logic",
+      "kind": "definicaoCircular",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Definição Circular de Administração",
+      "citing_norm": "dec11430_2023",
+      "short_name": "Decreto 11.430/2023 (Cotas para Mulheres — Lei 14.133)",
+      "citing_path": "art2/incII",
+      "detail": "A definição utiliza o termo 'administração' para definir 'administração', sem fornecer critério substantivo para distinguir o conceito. Isso caracteriza uma circularidade, pois o significado depende de si mesmo.",
+      "fix": "Órgão ou entidade integrante da administração pública federal responsável por celebrar contratos em nome do poder público.",
+      "quote": "administração - órgão ou entidade por meio do qual a administração pública federal atua como contratante;",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "783bea73d21e",
+      "family": "logic",
+      "kind": "definicaoCircular",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Definição Circular de Evento Cultural ou Científico",
+      "citing_norm": "dec6759_2009",
+      "short_name": "Decreto 6.759/2009 (Regulamento Aduaneiro)",
+      "citing_path": "art184/incI",
+      "detail": "A definição utiliza o próprio termo 'evento cultural ou científico' para definir o que é um 'evento cultural ou científico', sem fornecer critério substantivo para identificar tais eventos. Isso caracteriza uma circularidade, pois não esclarece o significado do termo sem recorrer a ele mesmo.",
+      "fix": "Reescrever especificando critérios objetivos, como: 'evento cultural ou científico: reunião, mostra, congresso, festival ou atividade similar, de reconhecida relevância internacional, voltada à promoção das artes, ciências ou educação, conforme reconhecimento do Ministério competente'.",
+      "quote": "evento cultural ou científico: o evento cultural ou científico de notório destaque no cenário internacional ou assim reconhecido pelo Ministério da Cultura ou pelo Ministério da Ciência e Tecnologia, respectivamente;",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "8a73ccd9e85a",
+      "family": "wording",
+      "kind": "erroDeRedacaoGrave",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Parágrafo único do art. 182 deixa de fora o inciso XVII (proteção patrimonial mutualista)",
+      "citing_norm": "lc214_2025",
+      "short_name": "LC 214/2025",
+      "citing_path": "art182/incXVII",
+      "detail": "A LC 227/2026 acrescentou o inciso XVII (operações de proteção patrimonial mutualista) ao caput do art. 182, mas manteve no parágrafo único a remissão fechada aos 'incisos I a XVI'. Na literalidade, a regra de abrangência do regime específico financeiro não alcança o novo inciso XVII.",
+      "fix": "Atualizar o parágrafo único do art. 182 da LC 214/2025 para substituir 'incisos I a XVI' por 'incisos I a XVII'.",
+      "quote": "operações de proteção patrimonial mutualista.",
+      "pass1_summary": "O inciso XVII está fora da sequência lógica do caput que define serviços financeiros nos incisos I a XVI, e o parágrafo subsequente limita o regime específico apenas aos incisos I a XVI, criando possível incoerência ou omissão quanto ao inciso XVII.",
+      "models": {
+        "pass1": "gpt-4.1-mini",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_1_public",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "c30bb1e6c91b",
+      "family": "logic",
+      "kind": "erroDeRedacaoGrave",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Sobreposição entre incisos II e III na competência da Corregedoria para sindicância patrimonial",
+      "citing_norm": "lc227_2026",
+      "short_name": "LC 227/2026 (CG-IBS)",
+      "citing_path": "art22/incII",
+      "detail": "Os incisos II e III do art. 22 atribuem à Corregedoria do CGIBS a mesma competência de instaurar sindicância patrimonial de ofício, mas com redações diferentes para o gatilho externo ('mediante provocação' no inciso II; 'representação ou denúncia' no inciso III).",
+      "fix": "Unificar a competência para sindicância patrimonial em um único inciso ou deixar claro que o inciso III disciplina apenas a tramitação de denúncias.",
+      "quote": "instaurar sindicância patrimonial, sindicância e processo administrativo disciplinar, de ofício ou mediante provocação; / instaurar sindicância patrimonial, de ofício ou quando tomar conhecimento de representação ou denúncia",
+      "pass1_summary": "Inciso II atribui competência para instaurar sindicância patrimonial, sindicância e processo administrativo disciplinar, enquanto o inciso III restringe a instauração de sindicância patrimonial a casos de ofício ou representação/denúncia, criando possível conflito sobre a instauração de sindicância patrimonial.",
+      "models": {
+        "pass1": "gpt-4.1-mini",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_1_public",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "2b6a16977de7",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Conceito de 'estabelecimento' diverge entre Código Civil e Lei de Falências",
+      "citing_norm": "lei10406_2002",
+      "short_name": "CC/2002 vs. Falências (11.101/2005)",
+      "citing_path": "art1142",
+      "norms_involved": [
+        "lei10406_2002",
+        "lei11101_2005"
+      ],
+      "detail": "O art. 1.142 do Código Civil define estabelecimento como o complexo de bens organizado para o exercício da empresa. Já o art. 167-B, VI, da Lei 11.101/2005 (insolvência transnacional) o define como qualquer local de operações com atividade econômica não transitória, com recursos humanos e bens ou serviços.",
+      "fix": "A divergência decorre da adoção da Lei Modelo da UNCITRAL na Lei 11.101/2005; exige cautela ao cruzar os dois diplomas em recuperações judiciais.",
+      "quote": "CC/2002 (art1142): Considera-se estabelecimento todo complexo de bens organizado, para exercício da empresa, por empresário, ou por sociedade empresária. || Falências (11.101/2005) (art167-B/incVI): estabelecimento: qualquer local de operações em que o devedor desenvolva uma atividade econômica não transitória com o emprego de recursos h",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_1_public",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "402e919f38dc",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Escopo de 'Administração Pública' difere entre Lei 14.133/2021 e Marco das OSCs",
+      "citing_norm": "lei13019_2014",
+      "short_name": "Lei 14.133/2021 vs. Marco Regulatório das OSCs (13.019/2014)",
+      "citing_path": "art2/incII",
+      "norms_involved": [
+        "lei13019_2014",
+        "lei14133_2021"
+      ],
+      "detail": "A Lei 14.133/2021 (art. 6º, III) define Administração Pública de forma abrangente, incluindo órgãos dos Poderes Legislativo e Judiciário na função administrativa. O Marco das OSCs (Lei 13.019/2014, art. 2º, II) lista entes federativos e entidades da administração indireta com foco no Executivo.",
+      "fix": "Manter atenção ao aplicar regras subsidiárias da Lei 14.133 em parcerias regidas pela Lei 13.019/2014.",
+      "quote": "Marco Regulatório das OSCs (13.019/2014) (art2/incII): administração pública: União, Estados, Distrito Federal, Municípios e respectivas autarquias, fundações, empresas públicas e sociedades de e || Lei 14.133/2021 (art6/incIII): Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades c",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_1_public",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "9e4ce1407dc8",
+      "family": "logic",
+      "kind": "definicaoCircular",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Definição circular de fundo patrimonial",
+      "citing_norm": "lei13800_2019",
+      "short_name": "Lei 13.800/2019",
+      "citing_path": "art2/incIV",
+      "detail": "A definição utiliza o próprio termo 'fundo patrimonial' para definir 'fundo patrimonial', sem fornecer critério substantivo suficiente para determinar seu significado. Isso caracteriza uma circularidade, pois não esclarece o que é um fundo patrimonial sem recorrer ao próprio termo.",
+      "fix": "Redefinir como: 'Conjunto de ativos de natureza privada, instituído, gerido e administrado por organização específica, destinado a gerar recursos de longo prazo por meio da preservação do principal e da aplicação de seus rendimentos, com finalidade de apoio a instituições ou causas de interesse público.'",
+      "quote": "fundo patrimonial: conjunto de ativos de natureza privada instituído, gerido e administrado pela organização gestora de fundo patrimonial com o intuito de constituir fonte de recursos de longo prazo, a partir da preservação do principal e da aplicação de seus rendimentos;",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "65558f14e438",
+      "family": "logic",
+      "kind": "definicaoCircular",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Definição Circular de Administração",
+      "citing_norm": "lei14133_2021",
+      "short_name": "Lei 14.133/2021",
+      "citing_path": "art6/incIV",
+      "detail": "A definição utiliza o próprio termo 'Administração Pública' para definir 'Administração', sem fornecer critério substantivo independente. Isso resulta em um círculo vicioso, pois não esclarece o que é 'Administração' sem recorrer ao termo a ser definido.",
+      "fix": "Redefinir como: 'Administração: órgão ou entidade integrante da estrutura do poder público responsável pela gestão de bens, serviços e interesses coletivos, conforme previsto na legislação'.",
+      "quote": "Administração: órgão ou entidade por meio do qual a Administração Pública atua;",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "2eb521edc983",
+      "family": "logic",
+      "kind": "definicaoCircular",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Definição circular de consentimento livre e esclarecido",
+      "citing_norm": "lei14874_2024",
+      "short_name": "Pesquisa Clínica com Seres Humanos (14.874/2024)",
+      "citing_path": "art2/incXIII",
+      "detail": "A definição utiliza o próprio termo 'consentimento livre e esclarecido' para definir 'consentimento livre e esclarecido', sem fornecer critério substantivo independente. Isso caracteriza uma circularidade explícita e não esclarece o significado do termo.",
+      "fix": "Redefinir como: 'manifestação voluntária do indivíduo, ou de seu representante legal, mediante assinatura de termo específico, após ter recebido informações claras e compreensíveis sobre todos os aspectos relevantes da pesquisa, concordando com sua participação'.",
+      "quote": "consentimento livre e esclarecido: manifestação do indivíduo, ou de seu representante legal, mediante assinatura de termo de consentimento livre e esclarecido, de sua disposição de participar voluntariamente da pesquisa, após ter sido informado e esclarecido sobre todos os aspectos relevantes para a",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "32a3523740d8",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Divergência formal sobre definição de 'empregado'",
+      "citing_norm": "dec3048_1999",
+      "short_name": "CLT/1943 vs. Decreto 3.048/1999 (Regulamento da Previdência Social)",
+      "citing_path": "art18/incI",
+      "norms_involved": [
+        "dec3048_1999",
+        "dl5452_1943"
+      ],
+      "detail": "A CLT define 'empregado' com base em critérios clássicos (pessoa física, subordinação, não eventualidade e salário), enquanto o Decreto 3.048/1999 vincula a definição à formalização do contrato e ao registro em sistemas digitais (eSocial). Embora não haja conflito material direto, a definição do Decreto pode restringir o conceito previdenciário ao aspecto formal/burocrático, enquanto a CLT adota critério material.",
+      "fix": "Recomenda-se nota interpretativa esclarecendo que, para fins previdenciários, o vínculo de emprego decorre da realidade fática nos termos da CLT, independentemente de registro formal, prevalecendo o princípio da primazia da realidade.",
+      "quote": "Decreto 3.048/1999 (Regulamento da Previdência Social) (art18/incI): empregado - pelo empregador, por meio da formalização do contrato de trabalho e, a partir da obrigatoriedade do uso do Sistema de Escrituraç || CLT/1943 (art3): Considera-se empregado toda pessoa física que prestar serviços de natureza não eventual a empregador, sob a dependência deste e mediante sal",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "d1deb7325e59",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "strong",
+      "title": "Decreto da LAI restringe o conceito legal de 'informação pessoal'",
+      "citing_norm": "dec7724_2012",
+      "short_name": "Decreto 7.724/2012 (Regulamento da LAI) vs. Lei de Acesso à Informação (12.527/2011)",
+      "citing_path": "art3/incV",
+      "norms_involved": [
+        "dec7724_2012",
+        "lei12527_2011"
+      ],
+      "detail": "A Lei 12.527/2011 (art. 4º, IV) define informação pessoal como aquela relacionada à pessoa natural identificada ou identificável. O Decreto 7.724/2012 (art. 3º, V) acrescenta a exigência restritiva 'relativa à intimidade, vida privada, honra e imagem', estreitando o alcance fixado em lei.",
+      "fix": "Alinhar o art. 3º, V, do Decreto 7.724/2012 ao texto da Lei 12.527/2011 e da LGPD (Lei 13.709/2018).",
+      "quote": "Decreto 7.724/2012 (Regulamento da LAI) (art3/incV): informação pessoal - informação relacionada à pessoa natural identificada ou identificável, relativa à intimidade, vida privada, honra e ima || Lei de Acesso à Informação (12.527/2011) (art4/incIV): informação pessoal: aquela relacionada à pessoa natural identificada ou identificável;",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_1_public",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "edb2e0e3f889",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Divergência no escopo do Sistema de Registro de Preços",
+      "citing_norm": "dec7892_2013",
+      "short_name": "Decreto 7.892/2013 (Antigo SRP) vs. Lei 14.133/2021",
+      "citing_path": "art2/incI",
+      "norms_involved": [
+        "dec7892_2013",
+        "lei14133_2021"
+      ],
+      "detail": "A definição do Decreto 7.892/2013 restringe o SRP à prestação de serviços e aquisição de bens, enquanto a Lei 14.133/2021 amplia o conceito para incluir também obras e locação de bens, além de explicitar a possibilidade de contratação direta. Embora não haja conflito direto, há ampliação relevante do escopo na lei mais recente.",
+      "fix": "Recomenda-se interpretação conforme a Lei 14.133/2021, que prevalece por ser posterior e hierarquicamente superior, devendo o conceito de SRP abranger obras e locação de bens, bem como as hipóteses de contratação direta.",
+      "quote": "Decreto 7.892/2013 (Antigo SRP) (art2/incI): Sistema de Registro de Preços - conjunto de procedimentos para registro formal de preços relativos à prestação de serviços e aquisição de be || Lei 14.133/2021 (art6/incXLV): sistema de registro de preços: conjunto de procedimentos para realização, mediante contratação direta ou licitação nas modalidades pregão ou",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "dfbae1e56ded",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Conceito de 'doação' na LC 227/2026 (ITCMD) é mais amplo que no Código Civil",
+      "citing_norm": "dec9580_2018",
+      "short_name": "CC/2002 vs. Decreto 9.580/2018 (RIR — Regulamento do Imposto de Renda) vs. LC 227/2026 (CG-IBS)",
+      "citing_path": "art105/incII",
+      "norms_involved": [
+        "dec9580_2018",
+        "lc227_2026",
+        "lei10406_2002"
+      ],
+      "detail": "O art. 538 do Código Civil define doação como contrato pelo qual alguém transfere bens ou vantagens por liberalidade. O art. 147, VI, da LC 227/2026 amplia o conceito tributário para qualquer ato jurídico gratuito de transferência de bens ou direitos, com rol exemplificativo próprio para incidência do ITCMD.",
+      "fix": "Ponto sensível de contencioso tributário à luz do art. 110 do CTN, que veda à lei tributária alterar conceitos de direito privado utilizados pela Constituição.",
+      "quote": "Decreto 9.580/2018 (RIR — Regulamento do Imposto de Renda) (art105/incII): doação - a transferência gratuita, em caráter definitivo, ao proponente de que trata o inciso V do caput de numerário, bens ou serviços para || LC 227/2026 (CG-IBS) (art147/incVI): doação: qualquer ato jurídico gratuito em razão do qual o doador transfira bens ou direitos a outrem, com inclusão, entre outros, de:",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_1_public",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "3e13176b9bbf",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Divergência conceitual sobre 'editor' em direito autoral e tributário",
+      "citing_norm": "dec9580_2018",
+      "short_name": "Decreto 9.580/2018 (RIR — Regulamento do Imposto de Renda) vs. Direitos Autorais (9.610/1998)",
+      "citing_path": "art341/par1/incI",
+      "norms_involved": [
+        "dec9580_2018",
+        "lei9610_1998"
+      ],
+      "detail": "A definição do RIR (Decreto 9.580/2018) é mais restrita, focando apenas na aquisição do direito de reprodução e no tratamento para leitura, enquanto a Lei de Direitos Autorais (Lei 9.610/1998) exige direito exclusivo de reprodução e o dever de divulgação, nos limites contratuais. Há diferença relevante quanto à exclusividade e ao dever de divulgação, podendo gerar interpretações distintas em contextos tributários e autorais.",
+      "fix": "Recomenda-se nota interpretativa esclarecendo que, para efeitos tributários, aplica-se a definição do RIR, e para direitos autorais, prevalece a definição da Lei 9.610/1998, evitando extensão automática de um conceito ao outro.",
+      "quote": "Decreto 9.580/2018 (RIR — Regulamento do Imposto de Renda) (art341/par1/incI): editor - pessoa física ou jurídica que adquire o direito de reprodução de livros e lhes confere tratamento adequado à leitura; || Direitos Autorais (9.610/1998) (art5/incX): editor - a pessoa física ou jurídica à qual se atribui o direito exclusivo de reprodução da obra e o dever de divulgá-la, nos limites previs",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "330c0d42e6ff",
+      "family": "wording",
+      "kind": "erroDeRedacaoGrave",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Erros materiais de redação no art. 460 ('do Estados' e 'de que que trata')",
+      "citing_norm": "lc214_2025",
+      "short_name": "LC 214/2025",
+      "citing_path": "art460/par1",
+      "detail": "O § 1º traz 'Poder Executivo do Estados em que localizada a Área de Livre Comércio' e o § 2º repete a conjunção em 'de que que trata o inciso II'. São erros gráficos evidentes, sem ambiguidade interpretativa.",
+      "fix": "Corrigir para 'do Estado' no § 1º e 'de que trata' no § 2º.",
+      "quote": "deverá ser ouvido o Poder Executivo do Estados em que localizada a Área de Livre Comércio",
+      "pass1_summary": "Erro de concordância nominal: 'Estados' deveria estar no singular 'Estado' para concordar com 'localizada'.",
+      "models": {
+        "pass1": "gpt-4.1-mini",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    },
+    {
+      "cid": "0746e11d1901",
+      "family": "logic",
+      "kind": "definicaoConflitante",
+      "verification": "two_pass_reading",
+      "severity": "slip",
+      "title": "Definição de 'órgão' na Lei 14.133/2021 omite a administração indireta citada na LPA",
+      "citing_norm": "lei14133_2021",
+      "short_name": "LPA (9.784/1999) vs. Lei 14.133/2021",
+      "citing_path": "art6/incI",
+      "norms_involved": [
+        "lei14133_2021",
+        "lei9784_1999"
+      ],
+      "detail": "A LPA (Lei 9.784/1999, art. 1º, § 2º, I) define órgão como unidade integrante da Administração direta e da indireta, enquanto a Lei 14.133/2021 (art. 6º, I) usa apenas 'estrutura da Administração Pública'.",
+      "fix": "Interpretação sistemática resolve o escopo pela definição de Administração Pública no art. 6º, III.",
+      "quote": "Lei 14.133/2021 (art6/incI): órgão: unidade de atuação integrante da estrutura da Administração Pública; || LPA (9.784/1999) (art1/par2/incI): órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;",
+      "models": {
+        "pass1": "defs_br.py",
+        "pass2": "gpt-4.1"
+      },
+      "verified_tier": "tier_2_corpus",
+      "source_check": "camara_oficial"
+    }
+  ],
+  "rejected_in_phase0": [
+    {
+      "norm": "cf88",
+      "path": "adct/art130/par3/incIII",
+      "kind": "definicaoConflitante",
+      "title": "Conflito material na definição de 'receita-base da União'",
+      "reason": "False positive: CF art. 195, V = CBS and art. 153, VIII = Imposto Seletivo (identical)."
+    },
+    {
+      "norm": "dec3048_1999",
+      "path": "art9/par7/incVI",
+      "kind": "definicaoConflitante",
+      "title": "Conflito material na definição de 'bloco'",
+      "reason": "False positive: unrelated domain homonym ('bloco' ship cleaning vs. oil concession block)."
+    },
+    {
+      "norm": "lc214_2025",
+      "path": "art118/par3",
+      "kind": "contradicao",
+      "title": "Contradição entre §1º e §3º sobre CBS do inciso I",
+      "reason": "False positive: inciso I already sets CBS cashback at 100%; § 3º prevents exceeding 100%."
+    },
+    {
+      "norm": "lc214_2025",
+      "path": "art233/par10",
+      "kind": "lacunaDeRamos",
+      "title": "Lacuna na redução de alíquota para 2033 em serviços financeiros",
+      "reason": "False positive: ISS (CF art. 156, III) is extinguished on Dec 31, 2032, so no ISS deduction applies in 2033."
+    },
+    {
+      "norm": "lc214_2025",
+      "path": "art260",
+      "kind": "erroDeRedacaoGrave",
+      "title": "Duplicidade literal do caput do art. 260 com variação de redação",
+      "reason": "Already tracked formally as Câmara compilation duplicate on art260."
+    },
+    {
+      "norm": "lc214_2025",
+      "path": "art312/incIII",
+      "kind": "condicaoVacua",
+      "title": "Cálculo impossível do fator de eficiência por ausência de conversão percentual",
+      "reason": "False positive: standard mathematical notation (1 - alíquota percentual)."
+    },
+    {
+      "norm": "lc214_2025",
+      "path": "art444/par4/incII",
+      "kind": "erroDeRedacaoGrave",
+      "title": "Repetição do inciso II no §4º do art. 444 (enumeração duplicada)",
+      "reason": "Already formally proved in Lean 4 as duplicateDesignation (avoid double counting)."
+    },
+    {
+      "norm": "lc214_2025",
+      "path": "art462/par4/incII",
+      "kind": "erroDeRedacaoGrave",
+      "title": "Numeração duplicada de incisos no §4º do art. 462",
+      "reason": "Already formally proved in Lean 4 as duplicateDesignation (avoid double counting)."
+    },
+    {
+      "norm": "lc227_2026",
+      "path": "art62/par6/incII",
+      "kind": "lacunaDeRamos",
+      "title": "Lacuna objetiva sobre tempo mínimo de indisponibilidade entre 23h e 24h",
+      "reason": "False positive: mirrors CNJ Res. 185/2013 art. 10 § 2º (any outage between 23h-24h extends deadline)."
+    },
+    {
+      "norm": "lei12350_2010",
+      "path": "art2/incIII",
+      "kind": "definicaoCircular",
+      "title": "Definição circular de Copa do Mundo Fifa 2014",
+      "reason": "False positive: defines the LOC corporate legal name, not a circular concept."
+    },
+    {
+      "norm": "lei12351_2010",
+      "path": "art2/incVII",
+      "kind": "definicaoConflitante",
+      "title": "Divergência material na definição de 'contratado'",
+      "reason": "False positive: scoped statutory definition ('contratado' in pre-salt sharing regime)."
+    },
+    {
+      "norm": "dec9580_2018",
+      "path": "art105/incIII",
+      "kind": "definicaoConflitante",
+      "title": "Divergência no conceito de 'patrocinador' em leis federais",
+      "reason": "False positive: unrelated domain homonym ('patrocinador' sports tax incentive vs. clinical trial)."
+    },
+    {
+      "norm": "dec9580_2018",
+      "path": "art876/par2/incI",
+      "kind": "definicaoConflitante",
+      "title": "Divergências pontuais na definição de 'rendimentos'",
+      "reason": "False positive: scoped statutory definitions of 'rendimentos' per tax regime."
+    },
+    {
+      "norm": "lc214_2025",
+      "path": "art117/par2/incIII",
+      "kind": "erroDeRedacaoGrave",
+      "title": "Erro de preposição em definição de renda familiar disponível",
+      "reason": "False positive: stylistic preposition ('somatório de X a Y'), no legal ambiguity."
+    }
+  ]
+}

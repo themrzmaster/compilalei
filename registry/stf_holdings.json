@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "description": "Curated finalized (trânsito em julgado) STF abstract/repercussão geral unconstitutionality holdings affecting Tier 1 Brazilian federal norms, distinguishing full ('inconstitucional') vs partial expression ('inconstitucionalParcial') invalidation.",
+  "holdings": [
+    {
+      "case_id": "RE 878.694 / RE 646.721 (Tema 809)",
+      "date": "2017-05-10",
+      "norm_slug": "lei10406_2002",
+      "path": "art1790",
+      "effect": "inconstitucional",
+      "summary": "STF declared unconstitutional Art. 1.790 of the Código Civil (differentiation of succession regimes between spouses and stable-union partners)."
+    },
+    {
+      "case_id": "ADI 4.296",
+      "date": "2021-06-09",
+      "norm_slug": "lei12016_2009",
+      "path": "art7/par2",
+      "effect": "inconstitucional",
+      "summary": "STF declared unconstitutional Art. 7º, § 2º of Lei 12.016/2009 (ban on preliminary injunctions in Mandado de Segurança for tax credit offsetting, goods release, or public-servant pay)."
+    },
+    {
+      "case_id": "ADI 4.296",
+      "date": "2021-06-09",
+      "norm_slug": "lei12016_2009",
+      "path": "art22/par2",
+      "effect": "inconstitucional",
+      "summary": "STF declared unconstitutional Art. 22, § 2º of Lei 12.016/2009 (mandatory 72-hour prior hearing of the public authority before preliminary relief in collective Mandado de Segurança)."
+    },
+    {
+      "case_id": "ADI 5.766",
+      "date": "2021-10-20",
+      "norm_slug": "dl5452_1943",
+      "path": "art790-B/par4",
+      "effect": "inconstitucional",
+      "summary": "STF declared unconstitutional Art. 790-B, § 4º of CLT (charging expert fees against beneficiaries of free legal aid)."
+    },
+    {
+      "case_id": "ADI 5.766",
+      "date": "2021-10-20",
+      "norm_slug": "dl5452_1943",
+      "path": "art791-A/par4",
+      "effect": "inconstitucionalParcial",
+      "summary": "STF declared partially unconstitutional Art. 791-A, § 4º of CLT (expression 'desde que não tenha obtido em juízo, ainda que em outro processo, créditos capazes de suportar a despesa')."
+    },
+    {
+      "case_id": "ADI 5.938",
+      "date": "2019-05-29",
+      "norm_slug": "dl5452_1943",
+      "path": "art394-A/incII",
+      "effect": "inconstitucionalParcial",
+      "summary": "STF declared partially unconstitutional Art. 394-A, II of CLT (expression 'quando apresentar atestado de saúde, emitido por médico de confiança da mulher, que recomende o afastamento')."
+    },
+    {
+      "case_id": "ADI 5.938",
+      "date": "2019-05-29",
+      "norm_slug": "dl5452_1943",
+      "path": "art394-A/incIII",
+      "effect": "inconstitucionalParcial",
+      "summary": "STF declared partially unconstitutional Art. 394-A, III of CLT (expression 'quando apresentar atestado de saúde, emitido por médico de confiança da mulher, que recomende o afastamento')."
+    }
+  ]
+}

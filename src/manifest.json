@@ -1,0 +1,1365 @@
+{
+  "fetched_at": "2026-12-08T11:19:04.270883+00:00",
+  "norms": {
+    "cf88": {
+      "urn": "urn:lex:br:federal:constituicao:1988-10-05;1988",
+      "short_name": "CF/1988",
+      "html_bytes": 1772347,
+      "html_sha256": "a7a0b393853d908e6f9dd32bf7fa7bb32dcf8918bb60c177f7d6a90c428dd3c3",
+      "senado_bytes": 477862,
+      "senado_sha256": "2fa94ccb93578dab6d262f56541622376303137a6c6984e4c357452e7611ef61"
+    },
+    "lc214_2025": {
+      "urn": "urn:lex:br:federal:lei.complementar:2025-01-16;214",
+      "short_name": "LC 214/2025",
+      "html_bytes": 3095827,
+      "html_sha256": "dc87a43e7a4c293bc3c47817754286438db33a7c42472eb0400258e7707a2bde",
+      "senado_bytes": 144353,
+      "senado_sha256": "eed006073c99180c412312a358bfd5872234f398bcaac2dd00a3d054b08046f2"
+    },
+    "lc227_2026": {
+      "urn": "urn:lex:br:federal:lei.complementar:2026-01-13;227",
+      "short_name": "LC 227/2026 (CG-IBS)",
+      "html_bytes": 1098650,
+      "html_sha256": "b37439ce472e4b8e43dc4b2bc477b0fad86225ca98ba1a9504a915c2437d24fb",
+      "senado_bytes": 38574,
+      "senado_sha256": "f9c886e5161da87649677f24c3c2be8c77df1308df592745af8cc42da052e9ac"
+    },
+    "lei10406_2002": {
+      "urn": "urn:lex:br:federal:lei:2002-01-10;10406",
+      "short_name": "CC/2002",
+      "html_bytes": 1571920,
+      "html_sha256": "6ed7c19586b21355e998746a0620cea5c2f3e6a24036d7f3743b7d30330e5d90",
+      "senado_bytes": 204710,
+      "senado_sha256": "7c5d4890f8cf586f322614eeae4651a341ff870a34a34f1071a76169dccfbac3"
+    },
+    "lei13105_2015": {
+      "urn": "urn:lex:br:federal:lei:2015-03-16;13105",
+      "short_name": "CPC/2015",
+      "html_bytes": 938199,
+      "html_sha256": "0d7f8c9a0f67734cc047c3bea8bfabd57a7823f361d774041e11815822722821",
+      "senado_bytes": 53453,
+      "senado_sha256": "76929675e5ad0dd45084b69588ec9822b37d02a3ea8de8bb1c223e30665aa9e2"
+    },
+    "dl2848_1940": {
+      "urn": "urn:lex:br:federal:decreto.lei:1940-12-07;2848",
+      "short_name": "CP/1940",
+      "html_bytes": 819766,
+      "html_sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4",
+      "senado_bytes": 316050,
+      "senado_sha256": "5d9a5aa1a1b3bf6da9a5240e0ffea268b597985ab41f76ba2690511efd0b4076"
+    },
+    "dl3689_1941": {
+      "urn": "urn:lex:br:federal:decreto.lei:1941-10-03;3689",
+      "short_name": "CPP/1941",
+      "html_bytes": 1914756,
+      "html_sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f",
+      "senado_bytes": 233675,
+      "senado_sha256": "4ad0bea47a19c11b4fa0a2d429d437b808e15f616fff282ad4a6e2e5a01121b9"
+    },
+    "lei5172_1966": {
+      "urn": "urn:lex:br:federal:lei:1966-10-25;5172",
+      "short_name": "CTN/1966",
+      "html_bytes": 407545,
+      "html_sha256": "dc32f69ddba5b4c0cdd7952091c74d755c1e0e699a444aa3566819b94422b650",
+      "senado_bytes": 176330,
+      "senado_sha256": "3343769efcf5d571d643cc0d6a31e2b429bbefc0069e571a2e382ca96964088d"
+    },
+    "dl5452_1943": {
+      "urn": "urn:lex:br:federal:decreto.lei:1943-05-01;5452",
+      "short_name": "CLT/1943",
+      "html_bytes": 1790529,
+      "html_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
+      "senado_bytes": 857421,
+      "senado_sha256": "50646fd84d675ef5fba5a1c63b3bd509e8b2c34ee9397d9e4d186017cbc6da8f"
+    },
+    "lei8078_1990": {
+      "urn": "urn:lex:br:federal:lei:1990-09-11;8078",
+      "short_name": "CDC/1990",
+      "html_bytes": 220597,
+      "html_sha256": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d",
+      "senado_bytes": 107323,
+      "senado_sha256": "aafa7ffb9f8cd575c4a7762bd7888ac9cdc64838fa669e8468e771b0335f5208"
+    },
+    "lei9503_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-09-23;9503",
+      "short_name": "CTB/1997",
+      "html_bytes": 894850,
+      "html_sha256": "f2d714477e78c385067990c634a07fb4b31cd05f3499c9814632c002666bffce",
+      "senado_bytes": 240077,
+      "senado_sha256": "e1750bbf89962d47db16858e2f0b9cd0992534fd21e64e8287708202e5e21c02"
+    },
+    "lei4737_1965": {
+      "urn": "urn:lex:br:federal:lei:1965-07-15;4737",
+      "short_name": "CE/1965",
+      "html_bytes": 547301,
+      "html_sha256": "b82825358ff11e41f89ea017ae00b93ade17e4fdf32c7a4fe9b01d2b63eb8fd7",
+      "senado_bytes": 91672,
+      "senado_sha256": "3bf6f3ebecba4092e65197c2923f317b47c74d9897bd533ed85f37cd5e21e321"
+    },
+    "lei12651_2012": {
+      "urn": "urn:lex:br:federal:lei:2012-05-25;12651",
+      "short_name": "CFlorestal/2012",
+      "html_bytes": 226984,
+      "html_sha256": "78c98fcf8e0ee779a1a6a6d66568a6d6693f376fd9756e477381af2d795d5288",
+      "senado_bytes": 86773,
+      "senado_sha256": "85bb842ebad36aa0d28997f48ee44fb3b8036a05cfcc0713af5df5751725df8b"
+    },
+    "dl4657_1942": {
+      "urn": "urn:lex:br:federal:decreto.lei:1942-09-04;4657",
+      "short_name": "LINDB/1942",
+      "html_bytes": 73523,
+      "html_sha256": "e2aa961baf8e36b8583c7b0a2b41b57b36f3ec02091ddbed571e4c41adbefca6",
+      "senado_bytes": 24909,
+      "senado_sha256": "4d80ca0d1e4218705abc1ea1d865bc3ad7216067cf13057b46f5c54f8dc32cfd"
+    },
+    "lc95_1998": {
+      "urn": "urn:lex:br:federal:lei.complementar:1998-02-26;95",
+      "short_name": "LC 95/1998",
+      "html_bytes": 68651,
+      "html_sha256": "cf0a285b41a44c09594a305b27961e3e35df36de27df240d4dcee0f63b511c2d",
+      "senado_bytes": 6152,
+      "senado_sha256": "1f05361b7d726ab58aab434a9301e29a378289b7aea140068ba58b40123a505f"
+    },
+    "lc101_2000": {
+      "urn": "urn:lex:br:federal:lei.complementar:2000-05-04;101",
+      "short_name": "LRF (LC 101/2000)",
+      "html_bytes": 245040,
+      "html_sha256": "23a004f105e52e32ed70724b477c66ee0d31c07b39776eb0a6b59d0cca16ac34",
+      "senado_bytes": 98077,
+      "senado_sha256": "437f71ea418ae218e5030a18de24673b76ee20b54271ac49edd26ca8836ad20f"
+    },
+    "lc123_2006": {
+      "urn": "urn:lex:br:federal:lei.complementar:2006-12-14;123",
+      "short_name": "Simples (LC 123/2006)",
+      "html_bytes": 799161,
+      "html_sha256": "7d55536525fee478097973f81723bbb08632ddebfe0a5e3ac854f40f6bdd8b5a",
+      "senado_bytes": 144070,
+      "senado_sha256": "1f5802e1a3c98bff05ed4c8e1fc118f27178a45262f2d5e2bc5fa632e4058177"
+    },
+    "lei14133_2021": {
+      "urn": "urn:lex:br:federal:lei:2021-04-01;14133",
+      "short_name": "Lei 14.133/2021",
+      "html_bytes": 574455,
+      "html_sha256": "f686e2dff8209a8d7f57371186a646d140617680e27490c9c7ea4dd0f1b19a7f",
+      "senado_bytes": 77294,
+      "senado_sha256": "c97861a18152ebb27afc1b1f217a46f22ab9f94afbba8ab839abef7564a4514d"
+    },
+    "lei13709_2018": {
+      "urn": "urn:lex:br:federal:lei:2018-08-14;13709",
+      "short_name": "LGPD (Lei 13.709/2018)",
+      "html_bytes": 223813,
+      "html_sha256": "5ade20f12d206504f3beb13a0595d144efc891229ad0e6badcebfa97a8a83596",
+      "senado_bytes": 57222,
+      "senado_sha256": "f21d29ee0937035e315404091a663484e16e972486a20751aceff8b70a4c3779"
+    },
+    "lei6404_1976": {
+      "urn": "urn:lex:br:federal:lei:1976-12-15;6404",
+      "short_name": "Lei S.A. (6.404/1976)",
+      "html_bytes": 686299,
+      "html_sha256": "ee3f76848ce42def5e758ed77b994d2a5d05598c4e9dc8b43771c801aa4a854c",
+      "senado_bytes": 233202,
+      "senado_sha256": "0a5ef6acdf53b4768c0884fcd4dd448d55b18e9a8b268bc7f0f12364ab799564"
+    },
+    "lei11101_2005": {
+      "urn": "urn:lex:br:federal:lei:2005-02-09;11101",
+      "short_name": "Falências (11.101/2005)",
+      "html_bytes": 530172,
+      "html_sha256": "6553f3fdc9dfbd1ef2751695c0cd964ec838f99572cbfe00f1ae368131922ff7",
+      "senado_bytes": 73465,
+      "senado_sha256": "ae9edc6d36a39ab999c483b2676ac3da39b10b25de4ed6a91a145b2ccfc5d903"
+    },
+    "lei8429_1992": {
+      "urn": "urn:lex:br:federal:lei:1992-06-02;8429",
+      "short_name": "Improbidade (8.429/1992)",
+      "html_bytes": 175594,
+      "html_sha256": "ac5ffb8bcb800556b9cd9563bcffe957c81c3170fe455c1da526013a4ee89010",
+      "senado_bytes": 95134,
+      "senado_sha256": "1516082867b222363e0f4db44112af6c79178f314e002e6a5b62b2bfecf84761"
+    },
+    "lei9784_1999": {
+      "urn": "urn:lex:br:federal:lei:1999-01-29;9784",
+      "short_name": "LPA (9.784/1999)",
+      "html_bytes": 96407,
+      "html_sha256": "87cd4730fda84e28bdfc490c4cd6635b8eb86c98a4ab2daf29e380eb62c0a80b",
+      "senado_bytes": 15528,
+      "senado_sha256": "066710e9c5ccbc40885989e8a0606e689ebbb5c50e8f5738c7b3d9bf4f8d8fd7"
+    },
+    "lei8069_1990": {
+      "urn": "urn:lex:br:federal:lei:1990-07-13;8069",
+      "short_name": "ECA (8.069/1990)",
+      "html_bytes": 648497,
+      "html_sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
+      "senado_bytes": 151773,
+      "senado_sha256": "178566ca4fae07a518dd908da5d0a3437f6b587b8730a84c728d3071565fe880"
+    },
+    "lei12965_2014": {
+      "urn": "urn:lex:br:federal:lei:2014-04-23;12965",
+      "short_name": "Marco Civil (12.965/2014)",
+      "html_bytes": 77140,
+      "html_sha256": "f967516d7a3010a15668092e644b3b7f1388177397a501b8a3404dad2addd811",
+      "senado_bytes": 13842,
+      "senado_sha256": "599340c54fa46ca618a36342d61a355723f49959eaa5e389d430fdd863fcca4f"
+    },
+    "lei13303_2016": {
+      "urn": "urn:lex:br:federal:lei:2016-06-30;13303",
+      "short_name": "Estatais (13.303/2016)",
+      "html_bytes": 228029,
+      "html_sha256": "20ce9846d05220bdb1896f41399dcc78e68573a8fde4c5a09f9b1861a6db3c09",
+      "senado_bytes": 12013,
+      "senado_sha256": "3b4ad48a2619dca052f595c6c3f32f96e941101cea9dcce2f638d33ad3d711db"
+    },
+    "lei8987_1995": {
+      "urn": "urn:lex:br:federal:lei:1995-02-13;8987",
+      "short_name": "Concessões (8.987/1995)",
+      "html_bytes": 126820,
+      "html_sha256": "f37f75ef056160e7382b69c05203c6de116500ba92bc487a220c62e4dad3fb25",
+      "senado_bytes": 49799,
+      "senado_sha256": "e258f002971b8888dbb6f242ebdae16cd652909b80f8006a23d6dfc0cd9b4aec"
+    },
+    "lei11079_2004": {
+      "urn": "urn:lex:br:federal:lei:2004-12-30;11079",
+      "short_name": "PPPs (11.079/2004)",
+      "html_bytes": 113776,
+      "html_sha256": "3d221fa304248285c76e105baa161d79afafc14eeff0fca8e5204e15705e2b10",
+      "senado_bytes": 24413,
+      "senado_sha256": "42c8b6bd815f07f1bf83ba409984c0c47e220c14c328b0b1ee7f26c6cadf4c63"
+    },
+    "lei7347_1985": {
+      "urn": "urn:lex:br:federal:lei:1985-07-24;7347",
+      "short_name": "ACP (7.347/1985)",
+      "html_bytes": 59164,
+      "html_sha256": "dcffa77dd811724d6aa07f9075020f4da6ccecfc585b70913118ab47f2fcc08c",
+      "senado_bytes": 64795,
+      "senado_sha256": "46ec5d641375807dd0f3005d11c3c7e66ad45d2d891230b53cfe2fd6b216c285"
+    },
+    "lei12016_2009": {
+      "urn": "urn:lex:br:federal:lei:2009-08-07;12016",
+      "short_name": "MS (12.016/2009)",
+      "html_bytes": 57177,
+      "html_sha256": "29a328708f9d88403aa2b428b2e2be957b00da362f6a8659f56cffd125f8ab32",
+      "senado_bytes": 6776,
+      "senado_sha256": "ba56d80e20fd76fe7bff4e30296a9af67714c4f8ad974b32beb201401a78986f"
+    },
+    "lc105_2001": {
+      "urn": "urn:lex:br:federal:lei.complementar:2001-01-10;105",
+      "short_name": "Sigilo Bancário (LC 105/2001)",
+      "html_bytes": 58526,
+      "html_sha256": "cf8975879f0bfe6dd4848f26aae4a642706c19330149b55867b373115b4052f4",
+      "senado_bytes": 7636,
+      "senado_sha256": "1776f24fa23bd54ee011522a0cbc84dabd861af1910fdcb90591e248027d0245"
+    },
+    "lc109_2001": {
+      "urn": "urn:lex:br:federal:lei.complementar:2001-05-29;109",
+      "short_name": "Previdência Complementar (LC 109/2001)",
+      "html_bytes": 121415,
+      "html_sha256": "1d1064b779016729e4122e247ea1e4972247629f9366eb8c1c83b6117a5ca71d",
+      "senado_bytes": 5541,
+      "senado_sha256": "53c55ed0482a612b44ac9a11bfd36a0ce65add98c2e36c962c20dfecaca3c869"
+    },
+    "lc64_1990": {
+      "urn": "urn:lex:br:federal:lei.complementar:1990-05-18;64",
+      "short_name": "Inelegibilidades (LC 64/1990)",
+      "html_bytes": 102659,
+      "html_sha256": "92231bacd758772acf394c956ff25c37776aee09786e4760de1c48f5e73ea053",
+      "senado_bytes": 17471,
+      "senado_sha256": "e4feb494ebfbf3538a1d45925bc63f1985ad3d3bf91cf737e640fa0f57c8f038"
+    },
+    "lc116_2003": {
+      "urn": "urn:lex:br:federal:lei.complementar:2003-07-31;116",
+      "short_name": "Lei do ISS (LC 116/2003)",
+      "html_bytes": 131829,
+      "html_sha256": "9f3ea2baf131b8f9712267d503a5a2153ec5c9616d8e8bdd002e4797c70b9a90",
+      "senado_bytes": 21111,
+      "senado_sha256": "6bfdc81e136b6953ec0e7d66a53067e6543cd0bc97ae0de4d349512957374dc3"
+    },
+    "lc87_1996": {
+      "urn": "urn:lex:br:federal:lei.complementar:1996-09-13;87",
+      "short_name": "Lei Kandir (LC 87/1996)",
+      "html_bytes": 193601,
+      "html_sha256": "3498199298b3a4ae43e142c5ab87dd0dab22a82a3fe3f520e7e52e6f81aeaa0f",
+      "senado_bytes": 44859,
+      "senado_sha256": "163123b05604025f5765221f14884f2a8f19430138eef339ec849e32b70d9493"
+    },
+    "lei8212_1991": {
+      "urn": "urn:lex:br:federal:lei:1991-07-24;8212",
+      "short_name": "Custeio da Seguridade (8.212/1991)",
+      "html_bytes": 409834,
+      "html_sha256": "e595af04a59bb8f95ecff6acc80bd15536047c2aed5d780a83eff9e40ccfa36b",
+      "senado_bytes": 652878,
+      "senado_sha256": "4507bdd8e04b7dbbbd98fe6d410860fd391728c051a8bf81c0400093a96303a8"
+    },
+    "lei9099_1995": {
+      "urn": "urn:lex:br:federal:lei:1995-09-26;9099",
+      "short_name": "Juizados Especiais (9.099/1995)",
+      "html_bytes": 114215,
+      "html_sha256": "8dc7e91a4723a552034231716e1f058cb2f6d0b771280a15337d2babda30534e",
+      "senado_bytes": 16525,
+      "senado_sha256": "3dc4487a4a1cf63a97b4eaa89f21a9152cb3122889869da709e6d2289deb4e49"
+    },
+    "lei8213_1991": {
+      "urn": "urn:lex:br:federal:lei:1991-07-24;8213",
+      "short_name": "Benefícios Previdenciários (8.213/1991)",
+      "html_bytes": 512035,
+      "html_sha256": "c9279283248694d6c7cbe3659e3d540a18b9e5f78473c4457c01dcd173b71ae3",
+      "senado_bytes": 419731,
+      "senado_sha256": "16da296b1c7dd33c8ace77615d14b592de259c61195dd8f9f4b3f7cf5a4986fa"
+    },
+    "lc200_2023": {
+      "urn": "urn:lex:br:federal:lei.complementar:2023-08-30;200",
+      "short_name": "Arcabouço Fiscal (LC 200/2023)",
+      "html_bytes": 90023,
+      "html_sha256": "d6c7a67842f230a3de48a23dc55178ec0b1a26e323e49efa928fff3b9b867a0e",
+      "senado_bytes": 24168,
+      "senado_sha256": "cb90ed3d8952f9b4f0094036aeb2074bc9c1aa601cb1d1dfa52122d2213687f3"
+    },
+    "lei8112_1990": {
+      "urn": "urn:lex:br:federal:lei:1990-12-11;8112",
+      "short_name": "Estatuto dos Servidores (8.112/1990)",
+      "html_bytes": 455311,
+      "html_sha256": "2ceed7c5d4c9ef2b466ccba6e37abf93425285cc71afbe9e8641ceb28b9d44cb",
+      "senado_bytes": 777549,
+      "senado_sha256": "5de52f4afe92b6fa00815556055436040e4bb3c4515839cb120d57104cbe191b"
+    },
+    "lei9610_1998": {
+      "urn": "urn:lex:br:federal:lei:1998-02-19;9610",
+      "short_name": "Direitos Autorais (9.610/1998)",
+      "html_bytes": 162721,
+      "html_sha256": "8c5ce400de169f6578ebc579eaed3a497fe89205b8f4c4b81c3ae20a45a9eb69",
+      "senado_bytes": 24396,
+      "senado_sha256": "8dc208f40fe3f93d77f4e434eaf743f1134c58731769f25fab656a6f99f5fc80"
+    },
+    "lei4320_1964": {
+      "urn": "urn:lex:br:federal:lei:1964-03-17;4320",
+      "short_name": "Direito Financeiro (4.320/1964)",
+      "html_bytes": 171519,
+      "html_sha256": "44366eeb6c615a57b8244a2e36e323a04936a73cb9d25d86e6b074d5db1a4791",
+      "senado_bytes": 24643,
+      "senado_sha256": "1b39e92cf2acb152ce558b81470dba6e46fa8bb6b1a9a086a21ef5462982f76e"
+    },
+    "lei7210_1984": {
+      "urn": "urn:lex:br:federal:lei:1984-07-11;7210",
+      "short_name": "Lei de Execução Penal (7.210/1984)",
+      "html_bytes": 320527,
+      "html_sha256": "980c833062f81f00251cc0d0f12a4fcde36a04c2658b3826b08d571f7a4f85ea",
+      "senado_bytes": 71294,
+      "senado_sha256": "2d601c0584ebf4eaaa37146ba60a456b57503054c45743d454bd862af07086c6"
+    },
+    "lei6015_1973": {
+      "urn": "urn:lex:br:federal:lei:1973-12-31;6015",
+      "short_name": "Registros Públicos (6.015/1973)",
+      "html_bytes": 610975,
+      "html_sha256": "a1e9c31547cbec54a7d410a881d7ef3718a269384b726a3ff17a576049d18791",
+      "senado_bytes": 169322,
+      "senado_sha256": "7df9238e255dd05da4a547af661fa74de02a3a98ed7761d2791c459d1baf20eb"
+    },
+    "lei9394_1996": {
+      "urn": "urn:lex:br:federal:lei:1996-12-20;9394",
+      "short_name": "LDB — Educação (9.394/1996)",
+      "html_bytes": 311372,
+      "html_sha256": "91af92d6dd2d320ed94b7bf3a4fc8515d0d9cecd717493122a06cfe824bda01b",
+      "senado_bytes": 155786,
+      "senado_sha256": "7971a23677728eabb2e282478d3049b44d53960ee7599dba02e42cd2fab1d238"
+    },
+    "lei8080_1990": {
+      "urn": "urn:lex:br:federal:lei:1990-09-19;8080",
+      "short_name": "Lei Orgânica da Saúde / SUS (8.080/1990)",
+      "html_bytes": 193315,
+      "html_sha256": "93561f766128a3fcce826332ce85b4aa0e15a16ecce9ab03357a25dd8a818ec3",
+      "senado_bytes": 59450,
+      "senado_sha256": "dc19edd2b7b8ed5a89b75b4056a1683fca92a5d85b55377c36afe9251d6e755e"
+    },
+    "lei6385_1976": {
+      "urn": "urn:lex:br:federal:lei:1976-12-07;6385",
+      "short_name": "Mercado de Valores / CVM (6.385/1976)",
+      "html_bytes": 162811,
+      "html_sha256": "e23da186f0b1daa0108ea50e048cb5fc9adb91ed5575ab33373e32011f809c45",
+      "senado_bytes": 131043,
+      "senado_sha256": "656195f428f31d1a1931bb5548746524fd2fced063e1cc4ed0db3b7d7644c78a"
+    },
+    "lei4595_1964": {
+      "urn": "urn:lex:br:federal:lei:1964-12-31;4595",
+      "short_name": "Sistema Financeiro Nacional (4.595/1964)",
+      "html_bytes": 157277,
+      "html_sha256": "12aec9e243d90434fb8205b5532ba3b5080448cadbe6e84cda3c8afe122012f4",
+      "senado_bytes": 48392,
+      "senado_sha256": "1630465c322885c385c6392b5a37b5d57a87263926fd152a46ce2c9ac4b1bce6"
+    },
+    "lei9605_1998": {
+      "urn": "urn:lex:br:federal:lei:1998-02-12;9605",
+      "short_name": "Crimes Ambientais (9.605/1998)",
+      "html_bytes": 140877,
+      "html_sha256": "7c1d32e19ece3049f7aea1d893d0d9c681d07cc8c928ca7a3a731898e57dc155",
+      "senado_bytes": 59047,
+      "senado_sha256": "5c5b82302b246685c17fc4525fed74daf13576ce66f37efca31361af2dd1c7f7"
+    },
+    "lei6830_1980": {
+      "urn": "urn:lex:br:federal:lei:1980-09-22;6830",
+      "short_name": "Execução Fiscal (6.830/1980)",
+      "html_bytes": 77669,
+      "html_sha256": "5f36ead2b8c2b357379f209b6111acb790f63a1bc23f0aae5ecfb8d5993978f5",
+      "senado_bytes": 18758,
+      "senado_sha256": "c457113620d694f48ba3b519003da908e94d56c61ebbd0e9755478a9bd18d28c"
+    },
+    "lei9279_1996": {
+      "urn": "urn:lex:br:federal:lei:1996-05-14;9279",
+      "short_name": "Propriedade Industrial (9.279/1996)",
+      "html_bytes": 311488,
+      "html_sha256": "bb983a4287a5c09e956a2fc11e46c099e240695d80db9b946becd92e7f888515",
+      "senado_bytes": 43768,
+      "senado_sha256": "74a2fc68e4d2cb3bb506e2a8dc5d6633413abcefa88aa6091695f280aab069ad"
+    },
+    "lei8137_1990": {
+      "urn": "urn:lex:br:federal:lei:1990-12-27;8137",
+      "short_name": "Crimes contra Ordem Tributária (8.137/1990)",
+      "html_bytes": 64202,
+      "html_sha256": "622016dc012222defd4fc66fcf4f94ff1a9a5d7360a14d223a2ff02318a3c2e5",
+      "senado_bytes": 11433,
+      "senado_sha256": "6a892ab21b80c106cd296691406fb7c56d02d7e3d0a7f5cf071ac2f900c52561"
+    },
+    "lei11343_2006": {
+      "urn": "urn:lex:br:federal:lei:2006-08-23;11343",
+      "short_name": "Lei de Drogas (11.343/2006)",
+      "html_bytes": 220252,
+      "html_sha256": "29883ee3f9bb91c410b2acc6a0a7d506938516ea69f985da6e429f7f4e6c0d4b",
+      "senado_bytes": 48341,
+      "senado_sha256": "390a509ba9a7068b324de1adc4d4ebb136bc1d68621127a02c1aa6318462a46c"
+    },
+    "lei9096_1995": {
+      "urn": "urn:lex:br:federal:lei:1995-09-19;9096",
+      "short_name": "Partidos Políticos (9.096/1995)",
+      "html_bytes": 200048,
+      "html_sha256": "039c93da554eb6c1a2f1cd09bc7edb7e19a7d78bfae8838e4385978543ddbaa5",
+      "senado_bytes": 77482,
+      "senado_sha256": "bb64d85aa69da8d4408171553355fd9f2c3e982282ec22af79aaca9143214d28"
+    },
+    "lei12529_2011": {
+      "urn": "urn:lex:br:federal:lei:2011-11-30;12529",
+      "short_name": "Lei Antitruste / CADE (12.529/2011)",
+      "html_bytes": 203342,
+      "html_sha256": "66a282b07e57b1ff26a8bd0ba5a4104584906c34be68518f7a86dab1c3fec03c",
+      "senado_bytes": 20203,
+      "senado_sha256": "fad8c6b48f447dfcfceafa5a9e8712ea13bb83ae3c12ea1cfdb249befdc934ed"
+    },
+    "lei12846_2013": {
+      "urn": "urn:lex:br:federal:lei:2013-08-01;12846",
+      "short_name": "Lei Anticorrupção (12.846/2013)",
+      "html_bytes": 54362,
+      "html_sha256": "9afe6e1ce1afec52ebbd6ef579f3e8b24f2eaadb238e3d1e6aa9477ec4837301",
+      "senado_bytes": 9198,
+      "senado_sha256": "7c2e646c98d66b880eba4ff43dfbb1ab932d48d7e81d96c044a0b0b2152e12d8"
+    },
+    "lei8072_1990": {
+      "urn": "urn:lex:br:federal:lei:1990-07-25;8072",
+      "short_name": "Crimes Hediondos (8.072/1990)",
+      "html_bytes": 69225,
+      "html_sha256": "11fa6f8a0c3a4d00d70d947c019e7222af701c228307161b1530eb7d0aeb0f06",
+      "senado_bytes": 22677,
+      "senado_sha256": "271edee0cda3e88c614dab0e2f8a209308eace7c3f99d68f59dda786b3c21c71"
+    },
+    "lei9504_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-09-30;9504",
+      "short_name": "Lei das Eleições (9.504/1997)",
+      "html_bytes": 635871,
+      "html_sha256": "d655c3f20d9f446566a89bfa238e0642bc2b4db8fb876209ba114a9cbd0382da",
+      "senado_bytes": 145293,
+      "senado_sha256": "bf340ca0a937a149ce82c1bc9bbc8086dcb02c20bd6a353709c6ee2227ce43c3"
+    },
+    "lei11340_2006": {
+      "urn": "urn:lex:br:federal:lei:2006-08-07;11340",
+      "short_name": "Lei Maria da Penha (11.340/2006)",
+      "html_bytes": 130690,
+      "html_sha256": "b02420f09f0ce1a4de35f39efe44c79e4d6953a64342d2155813c7485fe92f8a",
+      "senado_bytes": 47701,
+      "senado_sha256": "de392f1be87b502ab95732805da6627d0bbdaf366e6e12fea11da8743f1428d0"
+    },
+    "lei12527_2011": {
+      "urn": "urn:lex:br:federal:lei:2011-11-18;12527",
+      "short_name": "Lei de Acesso à Informação (12.527/2011)",
+      "html_bytes": 109893,
+      "html_sha256": "879f1f2a828e39d6928786f523957b5c71f68b04c4132a0d541e0b65a8f51130",
+      "senado_bytes": 13970,
+      "senado_sha256": "ede3b2f05deebc08c8ba3851aa6a1834300b89926eeaea107783fb58a3ba819e"
+    },
+    "lei9782_1999": {
+      "urn": "urn:lex:br:federal:lei:1999-01-26;9782",
+      "short_name": "Vigilância Sanitária / ANVISA (9.782/1999)",
+      "html_bytes": 384420,
+      "html_sha256": "5def279eae8b3cd8033c366b74a478b1b6c93ca4a111297b8b4f0fc6b62f9125",
+      "senado_bytes": 161046,
+      "senado_sha256": "cde910046ca490c1b0179ed27a6d4115f84a1557ba27e0e8c3857b5c66db61df"
+    },
+    "lei10257_2001": {
+      "urn": "urn:lex:br:federal:lei:2001-07-10;10257",
+      "short_name": "Estatuto da Cidade (10.257/2001)",
+      "html_bytes": 149478,
+      "html_sha256": "b7bf41cf8aefcbcca7445e09f29bd6b57c87c960484f802e6d6a61e00aafef21",
+      "senado_bytes": 28541,
+      "senado_sha256": "34defe9cf2cb202a6bd35dd4872bbf254636b98855e0d76316405af12d41aae5"
+    },
+    "lei10741_2003": {
+      "urn": "urn:lex:br:federal:lei:2003-10-01;10741",
+      "short_name": "Estatuto da Pessoa Idosa (10.741/2003)",
+      "html_bytes": 193201,
+      "html_sha256": "7cc43d53382f0c87ae103197bb8c41a788aaefe5db440fc7adeb55eb3367cc70",
+      "senado_bytes": 51291,
+      "senado_sha256": "4f58da2225e7e76e1a127a16f54f23f7fd28530b96941cb02768ca72b2c6693a"
+    },
+    "lei8245_1991": {
+      "urn": "urn:lex:br:federal:lei:1991-10-18;8245",
+      "short_name": "Lei do Inquilinato (8.245/1991)",
+      "html_bytes": 148830,
+      "html_sha256": "a27f0e90901c86d325f458426d9518a5e7a5ec8436cd782d4c3fee06ea1c3956",
+      "senado_bytes": 26693,
+      "senado_sha256": "49648344ef1d55dc0582372ff29c9ff237b0134f9cd121420a638aed5885d32d"
+    },
+    "lei13146_2015": {
+      "urn": "urn:lex:br:federal:lei:2015-07-06;13146",
+      "short_name": "Estatuto da Pessoa com Deficiência (13.146/2015)",
+      "html_bytes": 282666,
+      "html_sha256": "a06161b685cea1a9f30d2ad69602cc39af8188e0c9d2a374e948275b8784865f",
+      "senado_bytes": 47278,
+      "senado_sha256": "7f2ca75b38c01d59811541545a934c0e6131c2b50f07ab0c37bb727e9df12ec3"
+    },
+    "lei9478_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-08-06;9478",
+      "short_name": "Lei do Petróleo / ANP (9.478/1997)",
+      "html_bytes": 299022,
+      "html_sha256": "56716573045b2f507fbb3280165a3d16c536479f5a51a311fe4fa5bf8462068f",
+      "senado_bytes": 124551,
+      "senado_sha256": "94ce29bce5c54a02a4161cf0c4563d59b1fbdc24cb6ecf7f0e8e5db6a43c681e"
+    },
+    "lei12850_2013": {
+      "urn": "urn:lex:br:federal:lei:2013-08-02;12850",
+      "short_name": "Organizações Criminosas (12.850/2013)",
+      "html_bytes": 110011,
+      "html_sha256": "f7c3d1406473778ddffd7116a56fd64a8f48d4a5457dc3d7a10ea0ff300480a0",
+      "senado_bytes": 21317,
+      "senado_sha256": "0b5e9585b7b0dab407e3e105a7ddbd03790ac69486180a36cfac56ce4af40218"
+    },
+    "lei9427_1996": {
+      "urn": "urn:lex:br:federal:lei:1996-12-26;9427",
+      "short_name": "Energia Elétrica / ANEEL (9.427/1996)",
+      "html_bytes": 164838,
+      "html_sha256": "4cf35dd316d64315153c8ba3ed681e60f5103fdf514c9c62ba12b3cd68fee4e8",
+      "senado_bytes": 72634,
+      "senado_sha256": "60495de0d18652f4ccfa77f3780e66fef28924c6c37ab2a7c74956cccc771de4"
+    },
+    "lei9472_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-07-16;9472",
+      "short_name": "Telecomunicações / ANATEL (9.472/1997)",
+      "html_bytes": 353043,
+      "html_sha256": "ae3a238cbcc822bb5e4690f1dac401c2324bd7e77aaaedbc29d4acfbbd06be95",
+      "senado_bytes": 56516,
+      "senado_sha256": "e90c8225a75904baada357548af6c11561e6afdbc58ba51fbc63cf338365223c"
+    },
+    "lei10637_2002": {
+      "urn": "urn:lex:br:federal:lei:2002-12-30;10637",
+      "short_name": "PIS Não Cumulativo (10.637/2002)",
+      "html_bytes": 196963,
+      "html_sha256": "634877970c4f749e2afb7c0e96b7ee798eb131c7a062d7f75e62946d51ae822d",
+      "senado_bytes": 71129,
+      "senado_sha256": "42bc25a4989f6f35da3a02fe2836d9752cf2d387b18bdc2468cb3d14aa8eb844"
+    },
+    "lei9307_1996": {
+      "urn": "urn:lex:br:federal:lei:1996-09-23;9307",
+      "short_name": "Lei de Arbitragem (9.307/1996)",
+      "html_bytes": 68076,
+      "html_sha256": "c938e178571271d8a145df42af655fc532d7478350f4d481137aa64b96abdc49",
+      "senado_bytes": 13439,
+      "senado_sha256": "cc15766995fbddba7cd57db3f9334c4f854e242ec98ee4a836567c85ce9b5eb3"
+    },
+    "lei14754_2023": {
+      "urn": "urn:lex:br:federal:lei:2023-12-12;14754",
+      "short_name": "Tributação de Offshores e Fundos (14.754/2023)",
+      "html_bytes": 153282,
+      "html_sha256": "005d62274d9ea43fd9de804048dfed7bf39ab531cc96e9227abcb709ace9b4fd",
+      "senado_bytes": 11657,
+      "senado_sha256": "4a30b2cf6a8727b000ba99848ff01a84198765cc76d3a01c8337ff652ae4a740"
+    },
+    "lei9249_1995": {
+      "urn": "urn:lex:br:federal:lei:1995-12-26;9249",
+      "short_name": "IRPJ / CSLL (9.249/1995)",
+      "html_bytes": 103116,
+      "html_sha256": "03577f99b22dcfcb376fd0bdf9e7bfb13c62d774080c935db415ac5a481124cd",
+      "senado_bytes": 42105,
+      "senado_sha256": "74042760af1802abbdf583401c8d261f33cefa373088a75c5e7bd58f1add3c15"
+    },
+    "lei9430_1996": {
+      "urn": "urn:lex:br:federal:lei:1996-12-27;9430",
+      "short_name": "Legislação Tributária Federal (9.430/1996)",
+      "html_bytes": 297813,
+      "html_sha256": "e32de6971982d9bc10ef803b8c6abfdb4df33020ac1eefc8732325855e1a29ac",
+      "senado_bytes": 170305,
+      "senado_sha256": "a0384fe29333462e95ef51f46855bbaec36a3106809c13d5f796dda370c1ca6e"
+    },
+    "lei14790_2023": {
+      "urn": "urn:lex:br:federal:lei:2023-12-29;14790",
+      "short_name": "Apostas de Quota Fixa / Bets (14.790/2023)",
+      "html_bytes": 144606,
+      "html_sha256": "e2dff33bc5cced8577454adecc2b1f0fb60068d94b5cd2be6c21f1711d91f9cc",
+      "senado_bytes": 48058,
+      "senado_sha256": "c1f7fce24a9c9488297e8646a0259c1225557478cd527462870c52d4ee1d4b9a"
+    },
+    "lei12865_2013": {
+      "urn": "urn:lex:br:federal:lei:2013-10-09;12865",
+      "short_name": "Arranjos de Pagamento / Pix (12.865/2013)",
+      "html_bytes": 155730,
+      "html_sha256": "b2d1dc95669e158c718858919a7335faf425fa30587c0d246abc69c4b1adb8d2",
+      "senado_bytes": 29690,
+      "senado_sha256": "389fcb52a1a261167af6cb74e4df73d3181ec29a18e54b353bfcc4c2df1d3bd2"
+    },
+    "lei10833_2003": {
+      "urn": "urn:lex:br:federal:lei:2003-12-29;10833",
+      "short_name": "COFINS Não Cumulativa (10.833/2003)",
+      "html_bytes": 408420,
+      "html_sha256": "561ef82456b41002056a2199b9302ec93ff8110e40a331e729753ba5c2275152",
+      "senado_bytes": 119235,
+      "senado_sha256": "0548f3e1e8676f19799b7b3badf9cc6e06e0ea34f7bc9af4f6cd3b9514a82752"
+    },
+    "lei9718_1998": {
+      "urn": "urn:lex:br:federal:lei:1998-11-27;9718",
+      "short_name": "PIS/COFINS Cumulativo (9.718/1998)",
+      "html_bytes": 132818,
+      "html_sha256": "9bd1321eb8f8612d340fcde254043d506680d91c17bf7472e77d3c28ad45520b",
+      "senado_bytes": 137829,
+      "senado_sha256": "969c89e353264334e11a4980b5e8bd08fb5617437728720948dc7da4d063d2d8"
+    },
+    "lei14129_2021": {
+      "urn": "urn:lex:br:federal:lei:2021-03-29;14129",
+      "short_name": "Governo Digital (14.129/2021)",
+      "html_bytes": 110265,
+      "html_sha256": "0f1639e49cf639fde51d8a1b7f026d9acc731793d886a28f46f8e0feed6e3aa3",
+      "senado_bytes": 12800,
+      "senado_sha256": "441a0afff450423224f98f8078cba195e545429cfab686434e37524fc9111343"
+    },
+    "lei13874_2019": {
+      "urn": "urn:lex:br:federal:lei:2019-09-20;13874",
+      "short_name": "Lei da Liberdade Econômica (13.874/2019)",
+      "html_bytes": 117838,
+      "html_sha256": "a231acb388e65b023db0536b60d134e146890f1f642413d1d4e8616317a3c6b0",
+      "senado_bytes": 22323,
+      "senado_sha256": "800724a2410b9f4bbd0fc570f873aeb3c5be9aa1f93842f71a639d78dfd3b544"
+    },
+    "lei14874_2024": {
+      "urn": "urn:lex:br:federal:lei:2024-05-28;14874",
+      "short_name": "Pesquisa Clínica com Seres Humanos (14.874/2024)",
+      "html_bytes": 136909,
+      "html_sha256": "56cee4a468c1dafd925b14f2630ac233144a11b7dcf838e5e5a1fe68080e56b7",
+      "senado_bytes": 5438,
+      "senado_sha256": "b4d4ee3b3fe0a64a59a406b38aa959d11efa847c916f8932797e18e5310a956c"
+    },
+    "lei13019_2014": {
+      "urn": "urn:lex:br:federal:lei:2014-07-31;13019",
+      "short_name": "Marco Regulatório das OSCs (13.019/2014)",
+      "html_bytes": 276071,
+      "html_sha256": "10d75f8be0ebb087a6f8ef8c8184bbc5e53f33207e235f0066c29fff04ae5668",
+      "senado_bytes": 47319,
+      "senado_sha256": "a070379046263b5c4a9bc70d62a3d90ccd917decb18caec02971f05a4aae045e"
+    },
+    "lei1079_1950": {
+      "urn": "urn:lex:br:federal:lei:1950-04-10;1079",
+      "short_name": "Lei 1.079/1950",
+      "html_bytes": 118191,
+      "html_sha256": "026dd4bc34b311d6cc5e41fc630e7a2ed6305897b0892340970388b5374cc48c",
+      "senado_bytes": 6916,
+      "senado_sha256": "2e9d21a704d7525fb8cde09d4663cfe50c4fbea8da298908d6a733819ef169d9"
+    },
+    "lc160_2017": {
+      "urn": "urn:lex:br:federal:lei.complementar:2017-08-07;160",
+      "short_name": "LC 160/2017",
+      "html_bytes": 51569,
+      "html_sha256": "1d4edb59079f3c59756bca7ea818979cb5f8eb6ad019999d9d41b0c856193706",
+      "senado_bytes": 8689,
+      "senado_sha256": "81dd9a3c8d864cf9b6c780a42520a93bfb8f4aaf337bbd0f71dc76e29180c26f"
+    },
+    "lei6766_1979": {
+      "urn": "urn:lex:br:federal:lei:1979-12-19;6766",
+      "short_name": "Lei 6.766/1979",
+      "html_bytes": 154495,
+      "html_sha256": "ad34f733620a503b08ab88e6406e519181590cbab42e00e0df7c1837894d8aea",
+      "senado_bytes": 34160,
+      "senado_sha256": "0f9143193c3d6b25f3e5f1860329c9daf3b76380196f88af2ba04b58534bf63e"
+    },
+    "lei10522_2002": {
+      "urn": "urn:lex:br:federal:lei:2002-07-19;10522",
+      "short_name": "Lei 10.522/2002",
+      "html_bytes": 222223,
+      "html_sha256": "f44962f3fae341362f328f18ced0a95bab1819adfddebfe86b331fb1fba331db",
+      "senado_bytes": 100335,
+      "senado_sha256": "521b317d75066729df3061372ab26826e8a5d92a3024d0fad94eace1a1a00366"
+    },
+    "lei10931_2004": {
+      "urn": "urn:lex:br:federal:lei:2004-08-02;10931",
+      "short_name": "Lei 10.931/2004",
+      "html_bytes": 222901,
+      "html_sha256": "f14d4ebc9da5ac0574380be64f820083497e839cc776be60af1b5c3702c85f36",
+      "senado_bytes": 42992,
+      "senado_sha256": "6f19aef6baad15be27faf8b5eaeafb79db8edbccb907752bcd61ad929cc4eba2"
+    },
+    "lei11326_2006": {
+      "urn": "urn:lex:br:federal:lei:2006-07-24;11326",
+      "short_name": "Lei 11.326/2006",
+      "html_bytes": 40734,
+      "html_sha256": "095faa8ae37c3e537a188faec24e8b7a097ab31a33a9cfb8a0e2a2713581beaf",
+      "senado_bytes": 10112,
+      "senado_sha256": "1ee6c62e179aa11a90e2e0a7a8b4972f207bcc34041ca4f690fad9ddd809e5b7"
+    },
+    "lei6938_1981": {
+      "urn": "urn:lex:br:federal:lei:1981-08-31;6938",
+      "short_name": "Lei 6.938/1981",
+      "html_bytes": 235885,
+      "html_sha256": "911009038dc0f16e5ca057c7372ed6189fa76a4f1e46616caadcbd726c5a0ab2",
+      "senado_bytes": 43895,
+      "senado_sha256": "4a3db16c41287a4de7ea42f92fbaa2526ff94e8629731866787a5a269a3bd9ce"
+    },
+    "lei4591_1964": {
+      "urn": "urn:lex:br:federal:lei:1964-12-16;4591",
+      "short_name": "Lei 4.591/1964",
+      "html_bytes": 228187,
+      "html_sha256": "9fe29e3f62e8ff5c1f76822425fe65944c0fb0e0413e31374d75048caf2419c3",
+      "senado_bytes": 28304,
+      "senado_sha256": "c259482c780cbed11ea989850324c3d7bb546073bc386caf442480db305f7287"
+    },
+    "lei9826_1999": {
+      "urn": "urn:lex:br:federal:lei:1999-08-23;9826",
+      "short_name": "Lei 9.826/1999",
+      "html_bytes": 46485,
+      "html_sha256": "05aae599e75b94d409d54ddfa0eb8e4f74372a55336ac2a723e5efa31b4ffa20",
+      "senado_bytes": 16782,
+      "senado_sha256": "a38e279d6ef74c258d8f9e45a9bed88afe88420626a6b6e3fd6ab49deaf6aa23"
+    },
+    "lc7_1970": {
+      "urn": "urn:lex:br:federal:lei.complementar:1970-09-07;7",
+      "short_name": "LC 7/1970",
+      "html_bytes": 45404,
+      "html_sha256": "dc61c101ddac28759429512e57195dc74ec2477872309c85ed50c5f31f743b14",
+      "senado_bytes": 30524,
+      "senado_sha256": "05d224087a1a44a527db323fc40af19afbdf4f4268e73a7e7d09a3c531ea095b"
+    },
+    "lei9311_1996": {
+      "urn": "urn:lex:br:federal:lei:1996-10-24;9311",
+      "short_name": "Lei 9.311/1996",
+      "html_bytes": 85923,
+      "html_sha256": "8523780dbf517d5f5c609a966b4938ce78831787e57819b6d0cfd8ec25e025f0",
+      "senado_bytes": 32822,
+      "senado_sha256": "1e848f580b9373b48c2e078e157c123c33c36dba0e1d4d9a48b067be08bd24ed"
+    },
+    "lei8036_1990": {
+      "urn": "urn:lex:br:federal:lei:1990-05-11;8036",
+      "short_name": "Lei 8.036/1990",
+      "html_bytes": 249118,
+      "html_sha256": "3d7c5a6e2038d96dbf6351924a41a9c22cbadb09d0a27f82bf9b87010429a949",
+      "senado_bytes": 281108,
+      "senado_sha256": "bd9f037837d609fc732eee362c31f33386902ade251ba1df6f1f13c833fcfe45"
+    },
+    "lc63_1990": {
+      "urn": "urn:lex:br:federal:lei.complementar:1990-01-11;63",
+      "short_name": "LC 63/1990",
+      "html_bytes": 53635,
+      "html_sha256": "e232857beb8167891b7f527e3cd2fb597bacead1333d4eac9c1ca0b58e2724a4",
+      "senado_bytes": 8241,
+      "senado_sha256": "623a33903f90d65b81436bfd10a913de37baa6faf2a145bc959247880b4f3c1e"
+    },
+    "lei11033_2004": {
+      "urn": "urn:lex:br:federal:lei:2004-12-21;11033",
+      "short_name": "Lei 11.033/2004",
+      "html_bytes": 91343,
+      "html_sha256": "5cc3b4cf2ce30eb8c63e7256ee26b955a710346da32ccce6f4ea49dd95ef4a3e",
+      "senado_bytes": 33294,
+      "senado_sha256": "384d7f7f43ce0b21da18c1050aa95baf2506e496ce449c07fb7ec3d48bd3a978"
+    },
+    "lei5764_1971": {
+      "urn": "urn:lex:br:federal:lei:1971-12-16;5764",
+      "short_name": "Lei 5.764/1971",
+      "html_bytes": 178784,
+      "html_sha256": "44d2f1476ca90a15d03cd47451c455e6ad2fa27a2fa1300c7d98584258cb9d34",
+      "senado_bytes": 22842,
+      "senado_sha256": "5b17b6cf9d92e507a1a30feffdc30dd1d1a7c523ffbea25e71742bfc77fc4e4a"
+    },
+    "lei9440_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-03-14;9440",
+      "short_name": "Lei 9.440/1997",
+      "html_bytes": 92964,
+      "html_sha256": "03eb5add9e9080daa55f454beb8809ee5f5337e9f2ff1f374a663f0e34455252",
+      "senado_bytes": 20071,
+      "senado_sha256": "c6ee532886320d800287063977312abaa76219422451cf8fe3cd21d519c12f23"
+    },
+    "lei11096_2005": {
+      "urn": "urn:lex:br:federal:lei:2005-01-13;11096",
+      "short_name": "Lei 11.096/2005",
+      "html_bytes": 110773,
+      "html_sha256": "a4ed3db728ccce6d1a876d4857c30ead40906dfa3962303bf8eb46731998b2af",
+      "senado_bytes": 15387,
+      "senado_sha256": "c90b8740aa1e079cbb442dad01571cf44507aafffe9cac6676f26b0985fb6be7"
+    },
+    "lei10865_2004": {
+      "urn": "urn:lex:br:federal:lei:2004-04-30;10865",
+      "short_name": "Lei 10.865/2004",
+      "html_bytes": 336277,
+      "html_sha256": "337e65a9d3258701f4ca8fe6ab522a44d5012ae9c502bffacd8d26f8330e4ea0",
+      "senado_bytes": 122225,
+      "senado_sha256": "f77742abae4952fe5791483785fbb879b35ba79a76febf7a968610875aabc324"
+    },
+    "lei10485_2002": {
+      "urn": "urn:lex:br:federal:lei:2002-07-03;10485",
+      "short_name": "Lei 10.485/2002",
+      "html_bytes": 73861,
+      "html_sha256": "696b5b7f4d4aafeb29cd5305f96d01eca233ce3b9d4f779e161a71f4c2bad313",
+      "senado_bytes": 11593,
+      "senado_sha256": "452a5a1a9b291a1f8f4653af4d5ccd66d892acff070dae647708ad3b8e9177f4"
+    },
+    "lei11488_2007": {
+      "urn": "urn:lex:br:federal:lei:2007-06-15;11488",
+      "short_name": "Lei 11.488/2007",
+      "html_bytes": 120446,
+      "html_sha256": "a0ce5c56dcb8869bef56407db6662c777a956d12cef61ca8ceeafa73608116c5",
+      "senado_bytes": 35160,
+      "senado_sha256": "385bd061358947b94b3f1911388fa9ece1c73a70f93df6e73728186ef40e0179"
+    },
+    "lei12973_2014": {
+      "urn": "urn:lex:br:federal:lei:2014-05-13;12973",
+      "short_name": "Lei 12.973/2014",
+      "html_bytes": 326548,
+      "html_sha256": "24cb97973ab5d9bf1ce55bc5f238de1c4c0db595407c89128f613385725889d3",
+      "senado_bytes": 29889,
+      "senado_sha256": "55b1bbe938df47e730e4f110aba9b8d76b93dda9b96f992bb13f03331240a769"
+    },
+    "lei9532_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-12-10;9532",
+      "short_name": "Lei 9.532/1997",
+      "html_bytes": 162042,
+      "html_sha256": "d40ccd70b67b2c3db07128a3687d1f9375ae907f626db36bced0f5503a205ccc",
+      "senado_bytes": 210773,
+      "senado_sha256": "f85c130ba6d5635969264e8cccd4a25c0eb1fc5f053a6472254e8ceee3d6383f"
+    },
+    "lei9985_2000": {
+      "urn": "urn:lex:br:federal:lei:2000-07-18;9985",
+      "short_name": "Lei 9.985/2000",
+      "html_bytes": 128040,
+      "html_sha256": "2dbdb659a0399ce7b52972a3d97367d579023149f27e8097ba6bca40f045db0e",
+      "senado_bytes": 25394,
+      "senado_sha256": "8e037404f62c835c3b46c8b3c433f34bc05f1323f583e3b3641abb0106d9b273"
+    },
+    "lei11952_2009": {
+      "urn": "urn:lex:br:federal:lei:2009-06-25;11952",
+      "short_name": "Lei 11.952/2009",
+      "html_bytes": 157683,
+      "html_sha256": "cbd80f080055328ce05997f1b79a6f8a13695a691c5e76bce8d61099f0558f71",
+      "senado_bytes": 52280,
+      "senado_sha256": "61d1b395db9283e9bff3e9fc841993c27ecbfe6510958d1143c3038a9cc36f7d"
+    },
+    "lei13431_2017": {
+      "urn": "urn:lex:br:federal:lei:2017-04-04;13431",
+      "short_name": "Lei 13.431/2017",
+      "html_bytes": 58094,
+      "html_sha256": "eb8dadd6dbb2518ae8b3dd76af5e38c9a416d9d3147c53157bde61a3ff446927",
+      "senado_bytes": 4994,
+      "senado_sha256": "0c9f26f36dcc540f42abc76435f8fa7dc06a0fc72187d8bd536930682337c609"
+    },
+    "lei10973_2004": {
+      "urn": "urn:lex:br:federal:lei:2004-12-02;10973",
+      "short_name": "Lei 10.973/2004",
+      "html_bytes": 142393,
+      "html_sha256": "7dbb220387ad370fdf9b0b85b04689f8aada885dfd9b37b13a11f2ad568f70a5",
+      "senado_bytes": 37875,
+      "senado_sha256": "a596b84a07a7f66042b643b4d6a4145e01419dfcf1de90d28b6496a9e3e2525f"
+    },
+    "lei9514_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-11-20;9514",
+      "short_name": "Lei 9.514/1997",
+      "html_bytes": 135279,
+      "html_sha256": "1ae9b4de46a2bba249e28f0b499f5438266ac2741947ebec94769a6d687353ce",
+      "senado_bytes": 50158,
+      "senado_sha256": "30b1a9c5cda47fafee1a8884d01a2e3c5d9a5e678ea2481c9b2f386269c28a9d"
+    },
+    "lei12351_2010": {
+      "urn": "urn:lex:br:federal:lei:2010-12-22;12351",
+      "short_name": "Lei 12.351/2010",
+      "html_bytes": 162792,
+      "html_sha256": "6e69ef16f2636277deb7f9a1f103cada4ecb52026ebef44f8b3eea279dc652b7",
+      "senado_bytes": 49866,
+      "senado_sha256": "a032cc3b4507654de85cebe61e3e9d41f98c0931fd6357840efa12bcf9d1c2de"
+    },
+    "lc24_1975": {
+      "urn": "urn:lex:br:federal:lei.complementar:1975-01-07;24",
+      "short_name": "LC 24/1975",
+      "html_bytes": 45686,
+      "html_sha256": "ba12889aa6df6a3a6a43fab44da556825d6a155fc0d7466b7e46fa06d0ea075c",
+      "senado_bytes": 5602,
+      "senado_sha256": "f307a1b289cbe40bd0d30cf5ccbc630826937d3f0f5e01e8ce4f9e3447822513"
+    },
+    "lei10826_2003": {
+      "urn": "urn:lex:br:federal:lei:2003-12-22;10826",
+      "short_name": "Lei 10.826/2003",
+      "html_bytes": 124561,
+      "html_sha256": "0e0c435410b964bdc25c4ca876c6d6c9390f16ee59e8264219ede9e4826797ad",
+      "senado_bytes": 56217,
+      "senado_sha256": "deaa10049277aa7d7378abda7411c907b309da57dc789bb1e318cca8d2284e5c"
+    },
+    "dl406_1968": {
+      "urn": "urn:lex:br:federal:decreto.lei:1968-12-31;406",
+      "short_name": "DL 406/1968",
+      "html_bytes": 92530,
+      "html_sha256": "78901e81da840b16c1971ef13c05ff6b26dc04737408a59d44d940927941ab13",
+      "senado_bytes": 12453,
+      "senado_sha256": "df8f82373059ef1551d11c8d1dcc17478a44d3a091d196bd58cca7e1de548a44"
+    },
+    "lei9432_1997": {
+      "urn": "urn:lex:br:federal:lei:1997-01-08;9432",
+      "short_name": "Lei 9.432/1997",
+      "html_bytes": 80542,
+      "html_sha256": "5336874c0b467c0066875e003c18024fc393fc9bf26067cb56c208afdea2b284",
+      "senado_bytes": 60083,
+      "senado_sha256": "528ae6deb55a1595df40cb24f0aa9e728a32bcf70ab518771d778a128628e981"
+    },
+    "lc192_2022": {
+      "urn": "urn:lex:br:federal:lei.complementar:2022-03-11;192",
+      "short_name": "LC 192/2022",
+      "html_bytes": 61355,
+      "html_sha256": "8fe77bc775d528b9d30aafd54d45d1d2a05700c33c52e0121f6c9b6e8258d759",
+      "senado_bytes": 13281,
+      "senado_sha256": "eee6f4e3477b9936cb9fd840c02795ae9e365102a7ac72288bd004b56fb3843a"
+    },
+    "lei13043_2014": {
+      "urn": "urn:lex:br:federal:lei:2014-11-13;13043",
+      "short_name": "Lei 13.043/2014",
+      "html_bytes": 328157,
+      "html_sha256": "d4ce7b604f8d0f85ae9ff60396e6d84e8735500effbf8acbbe36054fb0f77dc9",
+      "senado_bytes": 59566,
+      "senado_sha256": "b2297d03cd0860ba5958c774907777f89171f0df26153d7cb3cb08ab8adf3edf"
+    },
+    "lei13800_2019": {
+      "urn": "urn:lex:br:federal:lei:2019-01-04;13800",
+      "short_name": "Lei 13.800/2019",
+      "html_bytes": 82771,
+      "html_sha256": "affd132417a81881e52ffccc787fa18f1870da2c002d25c1c070da839e3a246d",
+      "senado_bytes": 8231,
+      "senado_sha256": "c08060b77ed6b711de5b8ed9c412e88447e292b03064ff9fdfb70ca3d2c9d62e"
+    },
+    "dl201_1967": {
+      "urn": "urn:lex:br:federal:decreto.lei:1967-02-27;201",
+      "short_name": "DL 201/1967",
+      "html_bytes": 55919,
+      "html_sha256": "667ed99a25ce6d8be3accff37086954e184385337fe2e5165aacbc0e0febfaf2",
+      "senado_bytes": 6317,
+      "senado_sha256": "45e098d0dfe2ead02496016d0baa003bb6eb599b1070825e37500f826b6718bf"
+    },
+    "lei11107_2005": {
+      "urn": "urn:lex:br:federal:lei:2005-04-06;11107",
+      "short_name": "Lei 11.107/2005",
+      "html_bytes": 65633,
+      "html_sha256": "abb137355f9a83893ef373dbb4bd8eee8a5b61a3a63146e096fed7796747e091",
+      "senado_bytes": 9212,
+      "senado_sha256": "e2b3dad81b31cf7caff7ca65ba452e30dd066a957c1724fe1329b315478842f2"
+    },
+    "lei10147_2000": {
+      "urn": "urn:lex:br:federal:lei:2000-12-21;10147",
+      "short_name": "Lei 10.147/2000",
+      "html_bytes": 46154,
+      "html_sha256": "0302c7681410d0f6d616c24421ffa6be177b8cb5bb7b02646428d8f7bd873b88",
+      "senado_bytes": 17413,
+      "senado_sha256": "ff509dcdfd7364c26095a562dd2b7bde6b8d5b97f55a25b0ae70ab8c54464b7f"
+    },
+    "lc187_2021": {
+      "urn": "urn:lex:br:federal:lei.complementar:2021-12-16;187",
+      "short_name": "LC 187/2021",
+      "html_bytes": 143639,
+      "html_sha256": "6ba7e788f311467c9279cb00e2615226ab3fcb6394ab9f58194a7bd43b1f48b0",
+      "senado_bytes": 13729,
+      "senado_sha256": "e1a1bbe7f214f8ccba00b343edf2a9094fcd476e3f65361a2accc66345721eb1"
+    },
+    "lei8248_1991": {
+      "urn": "urn:lex:br:federal:lei:1991-10-23;8248",
+      "short_name": "Lei 8.248/1991",
+      "html_bytes": 133117,
+      "html_sha256": "9191f54820bd1d18c8b224a701b637500a20dd8f740f7e0acc8286c3673ca4bb",
+      "senado_bytes": 56117,
+      "senado_sha256": "340b9ac6c09a1a8d76201f26376a9502900e981a0d67956f6744703a7024a8cd"
+    },
+    "dl37_1966": {
+      "urn": "urn:lex:br:federal:decreto.lei:1966-11-18;37",
+      "short_name": "DL 37/1966",
+      "html_bytes": 296207,
+      "html_sha256": "00c8f536cb41df298e06ba50eb8b2be48ea5a304309ce6555c648b4f09cb0466",
+      "senado_bytes": 86099,
+      "senado_sha256": "3914eb03b8e71002063df8e670bdc62ecaf514245b7385f6f3ebd645119ddc11"
+    },
+    "lei11051_2004": {
+      "urn": "urn:lex:br:federal:lei:2004-12-29;11051",
+      "short_name": "Lei 11.051/2004",
+      "html_bytes": 111557,
+      "html_sha256": "1cf6add0348261289dc36a2a6d7df4967584c4189a94c19d292eda78c58785b4",
+      "senado_bytes": 20035,
+      "senado_sha256": "b4c5c501250e0ebd344b9833110e408b5a39a1e6ef4c6ec1cfef466b44fc7e03"
+    },
+    "lei11196_2005": {
+      "urn": "urn:lex:br:federal:lei:2005-11-21;11196",
+      "short_name": "Lei 11.196/2005",
+      "html_bytes": 458464,
+      "html_sha256": "55756a983f8c79f69a0a84de730278f26060868a5e5102eb2a68cc36fb80a37a",
+      "senado_bytes": 139289,
+      "senado_sha256": "f1af00a0d94bd75a1aab4e20e0dbf1e366ab44be1b86d210f798026a1c558206"
+    },
+    "lei11508_2007": {
+      "urn": "urn:lex:br:federal:lei:2007-07-20;11508",
+      "short_name": "Lei 11.508/2007",
+      "html_bytes": 138291,
+      "html_sha256": "5ab8260f90b73b899b5c9f785158ef95a719aa74d83f3cd7b45bd5857f78cc41",
+      "senado_bytes": 41221,
+      "senado_sha256": "239af6d00d9c0b73eb8235cd488b62a61469576043fef3d4da7777dedb69d332"
+    },
+    "lei11945_2009": {
+      "urn": "urn:lex:br:federal:lei:2009-06-04;11945",
+      "short_name": "Lei 11.945/2009",
+      "html_bytes": 130542,
+      "html_sha256": "033ed7c871f389e954ad0c5ade6a407d56a9393001efb7c6ed1e614a45ef87b5",
+      "senado_bytes": 23412,
+      "senado_sha256": "a4df4d80e87fd02ef9e1015169d794e2e6572ff4bab7404605481097c02ce5ef"
+    },
+    "lei11898_2009": {
+      "urn": "urn:lex:br:federal:lei:2009-01-08;11898",
+      "short_name": "Lei 11.898/2009",
+      "html_bytes": 61153,
+      "html_sha256": "b6a93a7fc44499956a7c8a23e2a00f02a8b764721b6127681d0fe4cc6e311ee2",
+      "senado_bytes": 4516,
+      "senado_sha256": "9e6ac601a412d6637b55d03e53c2078cef14cf860e1b8d4e6951b7daaee626c8"
+    },
+    "lei12249_2010": {
+      "urn": "urn:lex:br:federal:lei:2010-06-11;12249",
+      "short_name": "Lei 12.249/2010",
+      "html_bytes": 816390,
+      "html_sha256": "f527fce9dc0d3a1c9f2d086037aeaf4298c2fc93f366aa61cb2ed82c6b3c4e87",
+      "senado_bytes": 82586,
+      "senado_sha256": "3462bb21c4a395f0b7c0c49a7ce9d456e26f9f6da39255105f6993ce198c7f28"
+    },
+    "lei12431_2011": {
+      "urn": "urn:lex:br:federal:lei:2011-06-24;12431",
+      "short_name": "Lei 12.431/2011",
+      "html_bytes": 179092,
+      "html_sha256": "796beedb2526b8cb8a498cd04fc8106a7ce8f1160339b1623212356d657b65f7",
+      "senado_bytes": 32506,
+      "senado_sha256": "78c4b5af3da965a51de46a536a4e6646a56e60921027ce6c42024db84b651936"
+    },
+    "lei12350_2010": {
+      "urn": "urn:lex:br:federal:lei:2010-12-20;12350",
+      "short_name": "Lei 12.350/2010",
+      "html_bytes": 215122,
+      "html_sha256": "7ee459014267ee43f539413d578c04a8e68cf50e17d8380c66b37ed2faa071f1",
+      "senado_bytes": 30342,
+      "senado_sha256": "7902134538a145d793e9d888022cf3278366977539e0bd8d8ded3c214abd269a"
+    },
+    "lei12598_2012": {
+      "urn": "urn:lex:br:federal:lei:2012-03-21;12598",
+      "short_name": "Lei 12.598/2012",
+      "html_bytes": 86718,
+      "html_sha256": "edea0545f94e5a250015ec29600b23b1cbe9a203d887ad80b62f078abb1ae083",
+      "senado_bytes": 9805,
+      "senado_sha256": "525dab17fb28c9279736edca8b2eedb3318602ca5508afba43b260e0f5f3faaf"
+    },
+    "lei12599_2012": {
+      "urn": "urn:lex:br:federal:lei:2012-03-23;12599",
+      "short_name": "Lei 12.599/2012",
+      "html_bytes": 118232,
+      "html_sha256": "4490a2ce3950c066cc76403325bc2dc8f6013ada70454ed000a0ca979519d1f3",
+      "senado_bytes": 19759,
+      "senado_sha256": "ef23dd358a2ab0d34703775741f9c617697b3912580ac0b18fc54a04cef98209"
+    },
+    "lei13097_2015": {
+      "urn": "urn:lex:br:federal:lei:2015-01-19;13097",
+      "short_name": "Lei 13.097/2015",
+      "html_bytes": 369009,
+      "html_sha256": "cad0d7dac01918c1a21b32e1995c630138f6aa29e4d650b7be6afde1a07b8f71",
+      "senado_bytes": 48857,
+      "senado_sha256": "9a57a7900da7929e0d90217c232d6b54687b2ff6bc76d10af88ba650e66f3681"
+    },
+    "lei12715_2012": {
+      "urn": "urn:lex:br:federal:lei:2012-09-17;12715",
+      "short_name": "Lei 12.715/2012",
+      "html_bytes": 625685,
+      "html_sha256": "d16c247aed3fd1e2a63bed9b3c1f4409dbe916fa5e3a78ef7b2bcb62f63c054a",
+      "senado_bytes": 56775,
+      "senado_sha256": "4abf72ef042b30cd4ba0488f8f3b4ac8a494628ac8329251fb0e36edd91adaec"
+    },
+    "lei13586_2017": {
+      "urn": "urn:lex:br:federal:lei:2017-12-28;13586",
+      "short_name": "Lei 13.586/2017",
+      "html_bytes": 67152,
+      "html_sha256": "5d5a5d2e9ee2c4f8235c8592af34285ab506817846ed9d3345ef1259ee96369a",
+      "senado_bytes": 5466,
+      "senado_sha256": "fa3b1c21048b22f3d60c01d1323ad9a96ecf08badd2122d066cd8d5f0d7c43a4"
+    },
+    "lei12546_2011": {
+      "urn": "urn:lex:br:federal:lei:2011-12-14;12546",
+      "short_name": "Lei 12.546/2011",
+      "html_bytes": 237523,
+      "html_sha256": "7d4dffb71ca33e070ae7b0a8dcee0caf62c650a2867a7675f2c69dad9c4e3484",
+      "senado_bytes": 93367,
+      "senado_sha256": "a61c37424ef5a5f6ab6fec42901d3d1680816ca54332d93df1539795ca24528e"
+    },
+    "lei14148_2021": {
+      "urn": "urn:lex:br:federal:lei:2021-05-03;14148",
+      "short_name": "Lei 14.148/2021",
+      "html_bytes": 86990,
+      "html_sha256": "3c70353eedc3f459575eec43e0ca1ca4985842bab790c81222dd9ef9b659a4ad",
+      "senado_bytes": 24335,
+      "senado_sha256": "33396134b3071bada4fc57e8b43f6f769c1e8355f321da9d95e51219a6462853"
+    },
+    "lei9250_1995": {
+      "urn": "urn:lex:br:federal:lei:1995-12-26;9250",
+      "short_name": "Lei 9.250/1995",
+      "html_bytes": 181463,
+      "html_sha256": "4c09de8f675241cef52d70a5cbadf69bb613366a64e6ac4fbe3d3252b69a0420",
+      "senado_bytes": 119557,
+      "senado_sha256": "e666075d6cc5cf581beef22f44abe4dd8151056c075cc8e8cec52f5ad244712b"
+    },
+    "lei12813_2013": {
+      "urn": "urn:lex:br:federal:lei:2013-05-16;12813",
+      "short_name": "Lei 12.813/2013",
+      "html_bytes": 49645,
+      "html_sha256": "2c41a9252c36f4bb42e019e43fc9669c0ca86633f16998efad75365627c11813",
+      "senado_bytes": 5895,
+      "senado_sha256": "37b02eeb7127df4d460eba206d854c64ff0681047fc75a721c977349f0076ef1"
+    },
+    "lei4117_1962": {
+      "urn": "urn:lex:br:federal:lei:1962-08-27;4117",
+      "short_name": "Lei 4.117/1962",
+      "html_bytes": 198935,
+      "html_sha256": "3d3e4eae2a0342633bf213b4b1d30b4531b46dc6cc49fef0b5826c80769d10c7",
+      "senado_bytes": 40812,
+      "senado_sha256": "55a0950d4be91033a5903db564757d51f5b81e3ed255f03768be02c06a9baabe"
+    },
+    "lei12690_2012": {
+      "urn": "urn:lex:br:federal:lei:2012-07-19;12690",
+      "short_name": "Lei 12.690/2012",
+      "html_bytes": 61207,
+      "html_sha256": "1c70e383aae78c64311e81bb1ca83752bd804746a48eade494a639687d8ab542",
+      "senado_bytes": 3934,
+      "senado_sha256": "863c5c2d7a5341b0c9bb4b8464f18b3d66c9f30036454a875043e8a15f40d1a8"
+    },
+    "lei4863_1965": {
+      "urn": "urn:lex:br:federal:lei:1965-11-29;4863",
+      "short_name": "Lei 4.863/1965",
+      "html_bytes": 258002,
+      "html_sha256": "16d9056b5a512310b75b42513b13ca18e1c2f49d369a3c9e637d6c21807f2d83",
+      "senado_bytes": 16527,
+      "senado_sha256": "a4e3df4826156ead9df0e8260c46f3ff5ca98bd73ee619512c883851b70d6082"
+    },
+    "lei9393_1996": {
+      "urn": "urn:lex:br:federal:lei:1996-12-19;9393",
+      "short_name": "Lei 9.393/1996",
+      "html_bytes": 86403,
+      "html_sha256": "5eeb37d3f3a0509fbd2939e87a60bd3c95bd3f88217d1baa92609cd928893065",
+      "senado_bytes": 31749,
+      "senado_sha256": "050d4c1e79c3b097b52ac73919876ed61f07d651526a6bc3c3216438761e13d6"
+    },
+    "lei4728_1965": {
+      "urn": "urn:lex:br:federal:lei:1965-07-14;4728",
+      "short_name": "Lei 4.728/1965",
+      "html_bytes": 183066,
+      "html_sha256": "46e1c2b2a657ba99b574227a9e38e5c2251de89a578bcd7bb6eee99156b9acd1",
+      "senado_bytes": 45214,
+      "senado_sha256": "01987179be14873869314e373406f455e5c27589318c2bc87ac0e941f82489e2"
+    },
+    "lc8_1970": {
+      "urn": "urn:lex:br:federal:lei.complementar:1970-12-03;8",
+      "short_name": "LC 8/1970",
+      "html_bytes": 22948,
+      "html_sha256": "af8fb96e5d24f4f1e88165cc49667d9f02fc4f50fd4ffe02bf11452f9bb0b9f7",
+      "senado_bytes": 30475,
+      "senado_sha256": "bc5f54bd1b6eb35d80986a4d41501197500a21bc5ed6e5132365a04d2456da41"
+    },
+    "lei7689_1988": {
+      "urn": "urn:lex:br:federal:lei:1988-12-15;7689",
+      "short_name": "Lei 7.689/1988",
+      "html_bytes": 52292,
+      "html_sha256": "338d22e42d6288895f1397891d08ecaca64ba41c63a4e5857679166adba49edd",
+      "senado_bytes": 26897,
+      "senado_sha256": "33663cdaf77dcf4c864d6dfb829ce9b076ba66ef47a32cb17d91af524964f698"
+    },
+    "lei10214_2001": {
+      "urn": "urn:lex:br:federal:lei:2001-03-27;10214",
+      "short_name": "Lei 10.214/2001",
+      "html_bytes": 43919,
+      "html_sha256": "7b8d986cdf01b8197c871e1621f9e12815f2a71eb923dd337e10c7ba8f1aa886",
+      "senado_bytes": 6497,
+      "senado_sha256": "d581508ffb7b6e48c20e03226e20ffa3bc3109b458a43e5047a558fd1da9d69f"
+    },
+    "lei8894_1994": {
+      "urn": "urn:lex:br:federal:lei:1994-06-21;8894",
+      "short_name": "Lei 8.894/1994",
+      "html_bytes": 18852,
+      "html_sha256": "c5f51e7a9ace1f18e738473b26af559e77f52b889f2e91b588bf16595301c8df",
+      "senado_bytes": 9597,
+      "senado_sha256": "8cac2d5393f6b4a105b4764c67e2991fbbb72000e06be88ed4409be1c13ea6ed"
+    },
+    "lei12858_2013": {
+      "urn": "urn:lex:br:federal:lei:2013-09-09;12858",
+      "short_name": "Lei 12.858/2013",
+      "html_bytes": 38079,
+      "html_sha256": "4983a7152e01ab566ff62fb885433530bbabf4b0f8f620ad0758ddb70e73c2f7",
+      "senado_bytes": 4200,
+      "senado_sha256": "2bb5103d9d2e72ff99ce3e8f29e01e24267db8c614611cef0b478d254785319d"
+    },
+    "dec9830_2019": {
+      "urn": "urn:lex:br:federal:decreto:2019-06-10;9830",
+      "short_name": "Decreto 9.830/2019 (Regulamento da LINDB)",
+      "html_bytes": 65391,
+      "html_sha256": "b0c77af01840042a253a4e843698accdf531c2f49d9183031c2555d23e71bd8f",
+      "senado_bytes": 7533,
+      "senado_sha256": "c5226823eb6d80b2309d53984e11248164a90bb97865bee5af5779fbd5906a4e"
+    },
+    "dec11246_2022": {
+      "urn": "urn:lex:br:federal:decreto:2022-10-27;11246",
+      "short_name": "Decreto 11.246/2022 (Agente de Contratação — Lei 14.133)",
+      "html_bytes": 90723,
+      "html_sha256": "dd58fb79988b01131ecb9d16a25d692baf33c8ce43f4a6c0fd84d69b9ab88ad2",
+      "senado_bytes": 6233,
+      "senado_sha256": "f2ea91a3adae5b0d5c64126b9decaceb59e3cc3ba9253c1e225e143dc7b37cfe"
+    },
+    "dec9580_2018": {
+      "urn": "urn:lex:br:federal:decreto:2018-11-22;9580",
+      "short_name": "Decreto 9.580/2018 (RIR — Regulamento do Imposto de Renda)",
+      "html_bytes": 2426770,
+      "html_sha256": "a00fc69696365e121d223ff26f209b9dccb9894278229e09e03c041f98e03e21",
+      "senado_bytes": 6530,
+      "senado_sha256": "993021c49d47f7bde15f7f7f25c9e300cebc26725bf31d101c3ab548b9178bc8"
+    },
+    "dec12002_2024": {
+      "urn": "urn:lex:br:federal:decreto:2024-04-22;12002",
+      "short_name": "Decreto 12.002/2024 (Redação de Atos Normativos)",
+      "html_bytes": 229274,
+      "html_sha256": "4598d82f0c4ea6282af05bd1fd5ac9a5e4ef0000c4cedbccd5be6de43a0ae430",
+      "senado_bytes": 7134,
+      "senado_sha256": "b529e9bcb5325d6b1c01226361ea9226a954c3cf7c0bac552b95b365352cfba6"
+    },
+    "dec9203_2017": {
+      "urn": "urn:lex:br:federal:decreto:2017-11-22;9203",
+      "short_name": "Decreto 9.203/2017 (Governança Pública Federal)",
+      "html_bytes": 65145,
+      "html_sha256": "cc9e9c5356e5c1578af402f769c80ee2dd831facae27b0cbb9a5a971d9b38f2a",
+      "senado_bytes": 12430,
+      "senado_sha256": "0db5e60132764fbd08da508d169b3a97e38a4bb948499ceac2108df7018e5ac1"
+    },
+    "dec7724_2012": {
+      "urn": "urn:lex:br:federal:decreto:2012-05-16;7724",
+      "short_name": "Decreto 7.724/2012 (Regulamento da LAI)",
+      "html_bytes": 185169,
+      "html_sha256": "2186b3a3c79136f42fcde40381e04149d7ae00fb10e3d969d349e07eee45e96a",
+      "senado_bytes": 27109,
+      "senado_sha256": "4c5e1d4f432914a01d47038305baeef3a9ef625689a31687fe89088109c7c150"
+    },
+    "dec6759_2009": {
+      "urn": "urn:lex:br:federal:decreto:2009-02-05;6759",
+      "short_name": "Decreto 6.759/2009 (Regulamento Aduaneiro)",
+      "html_bytes": 1349297,
+      "html_sha256": "b85fce2c16f14bf83a9c2d8e4a8a578052a93cc03d47cb4e82e599ab173a5260",
+      "senado_bytes": 102431,
+      "senado_sha256": "8b47be76039e779a922ce86f7d415b2418bd7118fdee0433b13a9fcd073b496e"
+    },
+    "dec8726_2016": {
+      "urn": "urn:lex:br:federal:decreto:2016-04-27;8726",
+      "short_name": "Decreto 8.726/2016 (Regulamento das OSCs)",
+      "html_bytes": 284998,
+      "html_sha256": "f8f13a0e52c17a763ed0441391ce1852c1c6dfb10f47e5a7e80bf5640badadf1",
+      "senado_bytes": 43701,
+      "senado_sha256": "793e6612a16acadb5341f83b076e9b37da4ebb444840cd7100900aabd37fc453"
+    },
+    "dec7212_2010": {
+      "urn": "urn:lex:br:federal:decreto:2010-06-15;7212",
+      "short_name": "Decreto 7.212/2010 (RIPI — Regulamento do IPI)",
+      "html_bytes": 1240445,
+      "html_sha256": "3156410f952d935baf8c53c4324929c83f9c8eb5d77bd7767d9e376083621cbb",
+      "senado_bytes": 99859,
+      "senado_sha256": "7f8ce199326cf13e9299b8d542af3e6fb42988b3363e60d470e9912a1e309350"
+    },
+    "dec6514_2008": {
+      "urn": "urn:lex:br:federal:decreto:2008-07-22;6514",
+      "short_name": "Decreto 6.514/2008 (Infrações Ambientais)",
+      "html_bytes": 364818,
+      "html_sha256": "51f2651076ae76bded350d20f54ddd640223258304b41492e64b6e13ba36585e",
+      "senado_bytes": 86765,
+      "senado_sha256": "74666a7662be82e30fca6f1c37c2a3c69e654377025c4f78ea66c51004adaded"
+    },
+    "dec8945_2016": {
+      "urn": "urn:lex:br:federal:decreto:2016-12-27;8945",
+      "short_name": "Decreto 8.945/2016 (Regulamento da Lei das Estatais)",
+      "html_bytes": 187231,
+      "html_sha256": "2540e0aa8d1622320d69a2c4a2fa5dc47f7fe62acdb6361d388539472612c68a",
+      "senado_bytes": 9820,
+      "senado_sha256": "1fecff8c533e7562ab80db5ed829c0eb14790ad38534ef2160487a2a421153ff"
+    },
+    "dec70235_1972": {
+      "urn": "urn:lex:br:federal:decreto:1972-03-06;70235",
+      "short_name": "Decreto 70.235/1972 (PAF — Processo Administrativo Fiscal)",
+      "html_bytes": 151811,
+      "html_sha256": "fb63877607eb15df65f1189423e17cdc53d7549516ec81853df2d7dd7d534fda",
+      "senado_bytes": 123795,
+      "senado_sha256": "db9fd1e55e3c2c559d7c8826292d1d451cc02e550e74c0ef9d4a3f8866039f16"
+    },
+    "dec10543_2020": {
+      "urn": "urn:lex:br:federal:decreto:2020-11-13;10543",
+      "short_name": "Decreto 10.543/2020 (Assinaturas Eletrônicas)",
+      "html_bytes": 42732,
+      "html_sha256": "3342d5854a08c6c476123136dd44f16b37968819a0e26c20a5d25bf7e0f4ab57",
+      "senado_bytes": 5241,
+      "senado_sha256": "5e6617e4cd2847695397d00a318632b32c3931b0cb937362d4b27b6facb07d6e"
+    },
+    "dec11531_2023": {
+      "urn": "urn:lex:br:federal:decreto:2023-05-16;11531",
+      "short_name": "Decreto 11.531/2023 (Convênios e Transferegov)",
+      "html_bytes": 93308,
+      "html_sha256": "964f5c869f1a720deb1db6e2eb1728110ed433a5007d8ca9a794b8cc695633d9",
+      "senado_bytes": 13954,
+      "senado_sha256": "5523b7b132bacab9eebec8e7101c2da4096aa995b87349251f3e41a0551965eb"
+    },
+    "dec3048_1999": {
+      "urn": "urn:lex:br:federal:decreto:1999-05-06;3048",
+      "short_name": "Decreto 3.048/1999 (Regulamento da Previdência Social)",
+      "html_bytes": 3715075,
+      "html_sha256": "05ac349e3c3b408c2d66bf2c34789f880e02147d82f5c9916565d7348f2af042",
+      "senado_bytes": 334582,
+      "senado_sha256": "650a8e62297bd2dc16a5886018c8888f8ef58490a31bc0eda324cf3409071fb2"
+    },
+    "dec11430_2023": {
+      "urn": "urn:lex:br:federal:decreto:2023-03-08;11430",
+      "short_name": "Decreto 11.430/2023 (Cotas para Mulheres — Lei 14.133)",
+      "html_bytes": 52658,
+      "html_sha256": "9ac727a584cfef75baa2d7ebe47082e65d2ee7cbe810a5b36a58ed3f16ed2256",
+      "senado_bytes": 6316,
+      "senado_sha256": "19e60a01355959b2d311d69a8a744d603578201ed865fa6ea543fdedc4f2425d"
+    },
+    "dec7983_2013": {
+      "urn": "urn:lex:br:federal:decreto:2013-04-08;7983",
+      "short_name": "Decreto 7.983/2013 (SINAPI / Obras Públicas)",
+      "html_bytes": 67387,
+      "html_sha256": "b9f1225dbb6b4ac96175f80da7e8ca57eb093f7f656547de7b0856b5b249a067",
+      "senado_bytes": 11016,
+      "senado_sha256": "0eccf540f5c708c82379deb6b0ad6f053c8e0da020028f9dff5837416395ef33"
+    },
+    "dec7892_2013": {
+      "urn": "urn:lex:br:federal:decreto:2013-01-23;7892",
+      "short_name": "Decreto 7.892/2013 (Antigo SRP)",
+      "html_bytes": 91263,
+      "html_sha256": "f424ca69581290f5904fec67d31cf4246df53715c262f1d67a48bba19e44cde8",
+      "senado_bytes": 8761,
+      "senado_sha256": "3419f115c37450f6b280710c8dc6555f21a8825216e99bc436b93459350ccbed"
+    },
+    "dec8538_2015": {
+      "urn": "urn:lex:br:federal:decreto:2015-10-06;8538",
+      "short_name": "Decreto 8.538/2015 (Tratamento Favorecido ME/EPP)",
+      "html_bytes": 66457,
+      "html_sha256": "d2d6542e5d65395dd8ce40e84b43e43786c2fa306176b9f7d222b943bfdecadd",
+      "senado_bytes": 4897,
+      "senado_sha256": "05dc5605b0563ce62ba37959dddbbbe7447e6e2fe03fc1e7d21f0c1b4b6b7144"
+    },
+    "dec10411_2020": {
+      "urn": "urn:lex:br:federal:decreto:2020-06-30;10411",
+      "short_name": "Decreto 10.411/2020 (Análise de Impacto Regulatório)",
+      "html_bytes": 77572,
+      "html_sha256": "73734a2e08c42792d727b93fb296f5a103f68cdf5fbeb3ad0a85ee1919ded514",
+      "senado_bytes": 10326,
+      "senado_sha256": "24cf994a01605531f801a489c279089813f87417f7bda9854127aca163a74788"
+    }
+  }
+}

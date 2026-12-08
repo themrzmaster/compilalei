@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lean-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan and Lean 4
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Build Lean 4 proofs
+        run: lake build
+
+      - name: Audit axioms (zero sorry, zero native_decide)
+        run: ./tools/audit.sh
+
+  python-and-js-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check Python syntax
+        run: python3 -m py_compile tools/*.py
+
+      - name: Check JS syntax
+        run: |
+          node --check web/app.js
+          node --check extension/content.js
+          node --check extension/popup.js
+
+      - name: Check extension manifest and index
+        run: |
+          python3 -c 'import json; json.load(open("extension/manifest.json")); idx = json.load(open("extension/data/index.json")); assert idx["total_faults"] > 0; print("Extension index OK:", idx["total_faults"], "faults")'
