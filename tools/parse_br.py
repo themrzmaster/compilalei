@@ -632,7 +632,7 @@ def parse_norm(norm_meta: dict) -> dict:
         "kind": norm_meta["kind"],
         "short_name": norm_meta["short_name"],
         "title": norm_meta["title"],
-        "status": norm_meta["status"],
+        "status": norm_meta.get("status", "vigente"),
         "stats": {
             "total_provisions": len(provisions),
             "by_level": dict(counts_level),

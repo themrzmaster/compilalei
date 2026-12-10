@@ -163,15 +163,17 @@ def main() -> None:
                 "slug": slug,
                 "lean_module": f"{MOD_PREFIX[kind]}{num}_{args.year}",
                 "kind": kind,
-                "number": num,
+                "number": str(num),
                 "year": args.year,
                 "enacted": enacted,
+                "status": "vigente",
                 "urn": f"urn:lex:br:federal:{URN_KIND[kind]}:{enacted};{num}",
                 "short_name": make_short_name(kind, num, args.year),
                 "title": f"{doc.get('normaNome', make_short_name(kind, num, args.year))}: {ementa}".strip(": "),
                 "senado_id": str(doc["id"]),
                 "camara_html_url": camara_url,
                 "source_url": camara_url,
+                "aliases": [],
             }
             added.append(entry)
             existing_slugs.add(slug)

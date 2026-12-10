@@ -20,7 +20,7 @@ Quatro exemplos reais que você pode conferir no texto oficial:
 1. **LC 214/2025, art. 149, § 2º, inciso II (Reforma Tributária):** a LC 227/2026 deu nova redação ao inciso mantendo a referência aos custos de adaptação *"a que se refere o § 3º deste artigo"*. A própria LC 227/2026 revogou o § 3º.
 2. **LC 214/2025, art. 182, parágrafo único:** a LC 227/2026 criou o inciso XVII (*operações de proteção patrimonial mutualista*), mas o parágrafo único continuou fechando o regime específico financeiro aos *"incisos I a XVI"*.
 3. **LC 227/2026, art. 66, § 1º (Comitê Gestor do IBS):** declara nulo o auto de infração lavrado sem observar o *"parágrafo único do art. 330 da LC 214/2025"*. A mesma LC 227/2026 renumerou esse parágrafo único para `§ 1º`.
-4. **Lei 14.133/2021, art. 184, § 4º (Licitações):** a derrubada parcial de vetos em 2025 ativou o § 4º remetendo ao § 1º do mesmo artigo, que continuou vetado. Além disso, a revogação da Lei 8.666/1993 pela Lei 14.133 deixou **69** leis e decretos federais apontando para a lei revogada.
+4. **Lei 14.133/2021, art. 184, § 4º (Licitações):** a derrubada parcial de vetos em julho de 2025 ativou o § 4º remetendo ao § 1º do mesmo artigo, que continuou vetado. Além disso, a revogação da Lei 8.666/1993, da Lei do Pregão (10.520/2002) e do RDC (12.462/2011) pela Lei 14.133 deixou **69** dispositivos (em 22 leis e decretos federais) ainda apontando para essas normas revogadas.
 
 O dossiê técnico da Reforma Tributária fica em `web/dossie.html` (servido em `/dossie`). O registro dos falsos positivos descartados na revisão manual está em [results/audit_log.md](results/audit_log.md).
 
