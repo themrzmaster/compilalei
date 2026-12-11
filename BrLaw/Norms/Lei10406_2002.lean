@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of CC/2002 (urn:lex:br:federal:lei:2002-01-10;10406).
-    Articles/Annexes: 2093, total provisions: 3869. -/
+    Articles/Annexes: 2093, total provisions: 3870. -/
 
 namespace BrLaw.Norms.Lei10406_2002
 
@@ -1135,7 +1135,8 @@ def art206 : Art :=
       ("par5", .vigente),
       ("par5/incI", .vigente),
       ("par5/incII", .vigente),
-      ("par5/incIII", .vigente)
+      ("par5/incIII", .vigente),
+      ("par6", .vigente)
     ] }
 
 def art206_A : Art :=

@@ -4,7 +4,7 @@ Este documento registra os números reais após a triagem contra os textos ofici
 
 ## Resumo do Corpus
 
-- Normas analisadas: **170** (leis, códigos, LCs, decretos-leis e decretos federais)
+- Normas analisadas: **172** (leis, códigos, LCs, decretos-leis e decretos federais)
 - Achados formais e mecânicos mantidos: **603** (`tier_1_public`: **401** | `tier_2_corpus`: **202**)
 - Artefatos descartados na triagem formal automática: **24**
 - Achados semânticos mantidos após revisão jurídica: **16** (`tier_1_public`: **6** | `tier_2_corpus`: **10**)

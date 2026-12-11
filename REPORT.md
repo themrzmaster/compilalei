@@ -1,13 +1,13 @@
 # lean-br-law — Tier 1 Federal Formal Verification Report
 
-Snapshot fetched: `2026-12-08T11:19:04.270883+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
+Snapshot fetched: `2026-12-11T02:24:12.589129+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
 Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, zero custom axioms).
 
 ## Headline Figures
 
-- **Norms formalized:** 170 flagship Brazilian federal codes & landmark statutes
-- **Total provisions parsed:** 86,341
-- **Cross-references kernel-proved `.vigente`:** 16,782 (of which **2,567 cross-statute**)
+- **Norms formalized:** 172 flagship Brazilian federal codes & landmark statutes
+- **Total provisions parsed:** 86,439
+- **Cross-references kernel-proved `.vigente`:** 16,816 (of which **2,589 cross-statute**)
 - **Total faults detected:** 603 (**518 kernel-proved** in Lean 4 + 85 mechanical)
 - **Layer 3 statutory definitions kernel-grounded (`BrLaw/Rules/Definitions.lean`):** 643 definitions, **51 cross-statute term collisions**
 
@@ -22,14 +22,14 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | `duplicateDesignation` | 24 | Kernel-proved | Two or more provisions share the exact same canonical LC 95/1998 path |
 | `extinctCurrencyOrIndex` | 85 | Mechanical | Live provision references extinct Brazilian currency/index (`cruzeiros`, `BTN`, `UFIR`, etc.) |
 
-## Corpus Coverage (170 Brazilian Federal Norms)
+## Corpus Coverage (172 Brazilian Federal Norms)
 
 | Norm | URN | Arts/Anexos | Provisions | Vigente | Inactive | Proved Refs | Faults |
 |---|---|---:|---:|---:|---:|---:|---:|
 | **CF/1988** | `urn:lex:br:federal:constituicao:1988-10-05;1988` | 428 | 3,498 | 3,438 | 60 | 783 | 10 |
 | **LC 214/2025** | `urn:lex:br:federal:lei.complementar:2025-01-16;214` | 604 | 4,314 | 4,255 | 59 | 1,910 | 7 |
 | **LC 227/2026 (CG-IBS)** | `urn:lex:br:federal:lei.complementar:2026-01-13;227` | 182 | 1,360 | 1,359 | 1 | 489 | 1 |
-| **CC/2002** | `urn:lex:br:federal:lei:2002-01-10;10406` | 2,093 | 3,869 | 3,757 | 112 | 272 | 3 |
+| **CC/2002** | `urn:lex:br:federal:lei:2002-01-10;10406` | 2,093 | 3,870 | 3,758 | 112 | 272 | 3 |
 | **CPC/2015** | `urn:lex:br:federal:lei:2015-03-16;13105` | 1,075 | 3,925 | 3,892 | 33 | 315 | 6 |
 | **CP/1940** | `urn:lex:br:federal:decreto.lei:1940-12-07;2848` | 433 | 1,362 | 1,303 | 59 | 150 | 2 |
 | **CPP/1941** | `urn:lex:br:federal:decreto.lei:1941-10-03;3689` | 853 | 2,133 | 2,050 | 83 | 341 | 20 |
@@ -91,7 +91,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Estatuto da Pessoa Idosa (10.741/2003)** | `urn:lex:br:federal:lei:2003-10-01;10741` | 118 | 317 | 316 | 1 | 11 | 0 |
 | **Lei do Inquilinato (8.245/1991)** | `urn:lex:br:federal:lei:1991-10-18;8245` | 91 | 325 | 319 | 6 | 52 | 0 |
 | **Estatuto da Pessoa com Deficiência (13.146/2015)** | `urn:lex:br:federal:lei:2015-07-06;13146` | 130 | 427 | 422 | 5 | 64 | 0 |
-| **Lei do Petróleo / ANP (9.478/1997)** | `urn:lex:br:federal:lei:1997-08-06;9478` | 109 | 540 | 506 | 34 | 133 | 1 |
+| **Lei do Petróleo / ANP (9.478/1997)** | `urn:lex:br:federal:lei:1997-08-06;9478` | 109 | 541 | 507 | 34 | 133 | 1 |
 | **Organizações Criminosas (12.850/2013)** | `urn:lex:br:federal:lei:2013-08-02;12850` | 36 | 165 | 165 | 0 | 18 | 2 |
 | **Energia Elétrica / ANEEL (9.427/1996)** | `urn:lex:br:federal:lei:1996-12-26;9427` | 38 | 236 | 221 | 15 | 45 | 8 |
 | **Telecomunicações / ANATEL (9.472/1997)** | `urn:lex:br:federal:lei:1997-07-16;9472` | 227 | 680 | 646 | 34 | 63 | 3 |
@@ -196,7 +196,9 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Decreto 7.892/2013 (Antigo SRP)** | `urn:lex:br:federal:decreto:2013-01-23;7892` | 29 | 141 | 140 | 1 | 14 | 11 |
 | **Decreto 8.538/2015 (Tratamento Favorecido ME/EPP)** | `urn:lex:br:federal:decreto:2015-10-06;8538` | 17 | 102 | 102 | 0 | 25 | 7 |
 | **Decreto 10.411/2020 (Análise de Impacto Regulatório)** | `urn:lex:br:federal:decreto:2020-06-30;10411` | 25 | 139 | 137 | 2 | 16 | 0 |
-| **Total** | | **21,594** | **86,341** | **82,412** | **3,929** | **16,782** | **603** |
+| **LC 235/2026** | `urn:lex:br:federal:lei.complementar:2026-08-27;235` | 17 | 92 | 92 | 0 | 26 | 0 |
+| **LC 229/2026** | `urn:lex:br:federal:lei.complementar:2026-03-30;229` | 4 | 4 | 4 | 0 | 8 | 0 |
+| **Total** | | **21,615** | **86,439** | **82,510** | **3,929** | **16,816** | **603** |
 
 ## Cross-Statute Legal Definition Collisions (Layer 3)
 

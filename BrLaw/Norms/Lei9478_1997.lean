@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of Lei do Petróleo / ANP (9.478/1997) (urn:lex:br:federal:lei:1997-08-06;9478).
-    Articles/Annexes: 109, total provisions: 540. -/
+    Articles/Annexes: 109, total provisions: 541. -/
 
 namespace BrLaw.Norms.Lei9478_1997
 
@@ -182,6 +182,7 @@ def art8 : Art :=
       ("incXXXVI", .vigente),
       ("incXXXVII", .vigente),
       ("incXXXVIII", .vigente),
+      ("incXXXIX", .vigente),
       ("par1", .vigente),
       ("par1/incI", .vigente),
       ("par1/incII", .vigente),

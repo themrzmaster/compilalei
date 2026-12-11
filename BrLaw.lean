@@ -80,6 +80,10 @@ import BrLaw.Norms.LC214_2025
 import BrLaw.Norms.LC214_2025Refs
 import BrLaw.Norms.LC227_2026
 import BrLaw.Norms.LC227_2026Refs
+import BrLaw.Norms.LC229_2026
+import BrLaw.Norms.LC229_2026Refs
+import BrLaw.Norms.LC235_2026
+import BrLaw.Norms.LC235_2026Refs
 import BrLaw.Norms.LC24_1975
 import BrLaw.Norms.LC24_1975Refs
 import BrLaw.Norms.LC63_1990

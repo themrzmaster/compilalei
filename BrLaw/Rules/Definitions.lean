@@ -1560,7 +1560,7 @@ theorem cov_124_lei9478_1997_art6_ok : cov_124_lei9478_1997_art6.ok = true := by
 def cov_125_lei9478_1997_art8 : Coverage :=
   { art := BrLaw.Norms.Lei9478_1997.art8
     items := [
-      { loc := { art := BrLaw.Norms.Lei9478_1997.art8, path := "par4", idx := some 49 }, rules := [{ kind := .definicao, who := "titular efetivo", what := "Considera-se titular efetivo a pessoa natural ou jurídica que, em última instância, detenha ou controle, direta ou indiretamente, a pessoa jurídica interessada, nos termos da regul", scope := "Lei do Petróleo / ANP (9.478/1997)", quote := "Considera-se titular efetivo a pessoa natural ou jurídica que, em última instância, detenha ou controle, direta ou indiretamente, a pessoa jurídica interessada, nos termos da regul" }] }
+      { loc := { art := BrLaw.Norms.Lei9478_1997.art8, path := "par4", idx := some 50 }, rules := [{ kind := .definicao, who := "titular efetivo", what := "Considera-se titular efetivo a pessoa natural ou jurídica que, em última instância, detenha ou controle, direta ou indiretamente, a pessoa jurídica interessada, nos termos da regul", scope := "Lei do Petróleo / ANP (9.478/1997)", quote := "Considera-se titular efetivo a pessoa natural ou jurídica que, em última instância, detenha ou controle, direta ou indiretamente, a pessoa jurídica interessada, nos termos da regul" }] }
     ] }
 
 theorem cov_125_lei9478_1997_art8_ok : cov_125_lei9478_1997_art8.ok = true := by decide

@@ -1,9 +1,294 @@
 {
-  "updated_at": "2026-12-08T11:29:13.612372+00:00",
-  "bills_checked": 8,
-  "bills_passed": 8,
-  "bills_failed": 0,
+  "updated_at": "2026-12-11T02:28:13.276113+00:00",
+  "bills_checked": 9,
+  "bills_passed": 7,
+  "bills_failed": 2,
   "items": [
+    {
+      "id": 2664212,
+      "label": "PLP 344/2026",
+      "sigla": "PLP",
+      "numero": "344",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 187, de 16 de dezembro de 2021, para considerar, para fins de certificação das entidades beneficentes de saúde, os serviços prestados ao Sistema Único de Saúde por meio de instrumento celebrado com a Agência Brasileira de Apoio à Gestão do SUS.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214067",
+      "passed": true,
+      "targets": [
+        "LC 187/2021"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc187_2021",
+          "target_short": "LC 187/2021",
+          "ops_count": 10,
+          "ops": [
+            {
+              "kind": "inserir",
+              "path": "art9-A"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9-A/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9-A/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9-A/par1"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9-A/par2"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9-A/par3"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9-A/par4"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9-A/par5"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_344_2026_lc187_2021.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2663719,
+      "label": "PLP 341/2026",
+      "sigla": "PLP",
+      "numero": "341",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213027",
+      "passed": true,
+      "targets": [
+        "LRF (LC 101/2000)"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc101_2000",
+          "target_short": "LRF (LC 101/2000)",
+          "ops_count": 48,
+          "ops": [
+            {
+              "kind": "inserir",
+              "path": "art48-B"
+            },
+            {
+              "kind": "inserir",
+              "path": "art48-B/par1"
+            },
+            {
+              "kind": "inserir",
+              "path": "art48-B/par1/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art48-B/par1/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art48-B/par1/incIII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art48-B/par1/incIV"
+            },
+            {
+              "kind": "inserir",
+              "path": "art48-B/par1/incV"
+            },
+            {
+              "kind": "inserir",
+              "path": "art48-B/par1/incVI"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_341_2026_lc101_2000.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2663695,
+      "label": "PLP 340/2026",
+      "sigla": "PLP",
+      "numero": "340",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, e as Leis nº 11.540, de 12 de novembro de 2007, e nº 10.184, de 12 de fevereiro de 2001, para aperfeiçoar medidas de gestão fiscal, preservar a utilização de créditos tributários legítimos, assegurar previsibilidade às transferências federativas, proteger o financiamento da ciência, tecnologia e inovação e resguardar a competitividade das exportações brasileiras",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212981",
+      "passed": false,
+      "targets": [
+        "Arcabouço Fiscal (LC 200/2023)"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc200_2023",
+          "target_short": "Arcabouço Fiscal (LC 200/2023)",
+          "ops_count": 15,
+          "ops": [
+            {
+              "kind": "revogar",
+              "path": "art2"
+            },
+            {
+              "kind": "revogar",
+              "path": "art6-F"
+            },
+            {
+              "kind": "revogar",
+              "path": "art4"
+            },
+            {
+              "kind": "revogar",
+              "path": "art14"
+            },
+            {
+              "kind": "alterar",
+              "path": "art4"
+            },
+            {
+              "kind": "inserir",
+              "path": "art4/par4"
+            },
+            {
+              "kind": "inserir",
+              "path": "art4/par4/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art4/par4/incII"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_340_2026_lc200_2023.lean",
+          "lean_output": "[{ kind := BillLint.LintKind.collateralRefToRevogado,\n   site := \"art3\",\n   targetPath := \"art4\",\n   message := \"'art3' cita 'arts. 4º, 5º e 9º' (art4), que ficou REVOGADO.\" },\n { kind := BillLint.LintKind.collateralRefToRevogado,\n   site := \"art3/par1/incI\",\n   targetPath := \"art4\",\n   message := \"'art3/par1/incI' cita 'art. 4º' (art4), que ficou REVOGADO.\" },\n { kind := BillLint.LintKind.collate",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 2662773,
+      "label": "PLP 338/2026",
+      "sigla": "PLP",
+      "numero": "338",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para conceder redução a zero das alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) na aquisição de automóveis novos e motocicletas novas por instrutores de trânsito devidamente registrados nos órgãos competentes, destinados ao exercício da atividade profissional.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211517",
+      "passed": false,
+      "targets": [
+        "LC 214/2025"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc214_2025",
+          "target_short": "LC 214/2025",
+          "ops_count": 15,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art143"
+            },
+            {
+              "kind": "alterar",
+              "path": "art143/incVII"
+            },
+            {
+              "kind": "alterar",
+              "path": "art149"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/incIII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par7"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par7/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par7/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par7/incIII"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_338_2026_lc214_2025.lean",
+          "lean_output": "[{ kind := BillLint.LintKind.collateralRefToRevogado,\n   site := \"art149/par2/incII\",\n   targetPath := \"art149/par3\",\n   message := \"'art149/par2/incII' cita '§ 3º deste artigo' (art149/par3), que ficou REVOGADO.\" }]",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 2662753,
+      "label": "PLP 337/2026",
+      "sigla": "PLP",
+      "numero": "337",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para aperfeiçoar o tratamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável ao produtor rural, às cooperativas, aos insumos agropecuários e às obrigações acessórias correlatas.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211507",
+      "passed": true,
+      "targets": [
+        "LC 214/2025"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc214_2025",
+          "target_short": "LC 214/2025",
+          "ops_count": 53,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art26"
+            },
+            {
+              "kind": "inserir",
+              "path": "art26/par12"
+            },
+            {
+              "kind": "inserir",
+              "path": "art26/par13"
+            },
+            {
+              "kind": "inserir",
+              "path": "art26/par14"
+            },
+            {
+              "kind": "alterar",
+              "path": "art39"
+            },
+            {
+              "kind": "inserir",
+              "path": "art39/par12"
+            },
+            {
+              "kind": "alterar",
+              "path": "art60"
+            },
+            {
+              "kind": "inserir",
+              "path": "art60/par8"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_337_2026_lc214_2025.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
     {
       "id": 2662330,
       "label": "PLP 334/2026",
@@ -116,63 +401,6 @@
       ]
     },
     {
-      "id": 2660024,
-      "label": "PLP 321/2026",
-      "sigla": "PLP",
-      "numero": "321",
-      "ano": "2026",
-      "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205402",
-      "passed": true,
-      "targets": [
-        "LC 214/2025"
-      ],
-      "reports": [
-        {
-          "target_slug": "lc214_2025",
-          "target_short": "LC 214/2025",
-          "ops_count": 16,
-          "ops": [
-            {
-              "kind": "alterar",
-              "path": "art170"
-            },
-            {
-              "kind": "alterar",
-              "path": "art170/par2"
-            },
-            {
-              "kind": "alterar",
-              "path": "art170/par2/incI"
-            },
-            {
-              "kind": "alterar",
-              "path": "art170/par2/incII"
-            },
-            {
-              "kind": "inserir",
-              "path": "art170-A"
-            },
-            {
-              "kind": "inserir",
-              "path": "art170-A/par1"
-            },
-            {
-              "kind": "inserir",
-              "path": "art170-A/par2"
-            },
-            {
-              "kind": "inserir",
-              "path": "art170-A/par3"
-            }
-          ],
-          "lean_module": "BillLint/Live_PLP_321_2026_lc214_2025.lean",
-          "lean_output": "[]",
-          "passed": true
-        }
-      ]
-    },
-    {
       "id": 2634751,
       "label": "PLP 73/2025",
       "sigla": "PLP",
@@ -216,129 +444,6 @@
             }
           ],
           "lean_module": "BillLint/Live_PLP_73_2025_lc101_2000.lean",
-          "lean_output": "[]",
-          "passed": true
-        }
-      ]
-    },
-    {
-      "id": 2596819,
-      "label": "PLP 271/2025",
-      "sigla": "PLP",
-      "numero": "271",
-      "ano": "2025",
-      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o benefício do Repetro às exportações de produtos finais fabricados no Brasil.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3068055",
-      "passed": true,
-      "targets": [
-        "LC 214/2025"
-      ],
-      "reports": [
-        {
-          "target_slug": "lc214_2025",
-          "target_short": "LC 214/2025",
-          "ops_count": 3,
-          "ops": [
-            {
-              "kind": "alterar",
-              "path": "art93"
-            },
-            {
-              "kind": "alterar",
-              "path": "art93/incIV"
-            },
-            {
-              "kind": "inserir",
-              "path": "art93/par5-A"
-            }
-          ],
-          "lean_module": "BillLint/Live_PLP_271_2025_lc214_2025.lean",
-          "lean_output": "[]",
-          "passed": true
-        }
-      ]
-    },
-    {
-      "id": 2662627,
-      "label": "PL 6154/2026",
-      "sigla": "PL",
-      "numero": "6154",
-      "ano": "2026",
-      "ementa": "Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211346",
-      "passed": true,
-      "targets": [
-        "LC 8/1970"
-      ],
-      "reports": [
-        {
-          "target_slug": "lc8_1970",
-          "target_short": "LC 8/1970",
-          "ops_count": 3,
-          "ops": [
-            {
-              "kind": "alterar",
-              "path": "art7"
-            },
-            {
-              "kind": "inserir",
-              "path": "art7/par3"
-            },
-            {
-              "kind": "inserir",
-              "path": "art7/par4"
-            }
-          ],
-          "lean_module": "BillLint/Live_PL_6154_2026_lc8_1970.lean",
-          "lean_output": "[]",
-          "passed": true
-        }
-      ]
-    },
-    {
-      "id": 2662619,
-      "label": "PL 6153/2026",
-      "sigla": "PL",
-      "numero": "6153",
-      "ano": "2026",
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211337",
-      "passed": true,
-      "targets": [
-        "CP/1940"
-      ],
-      "reports": [
-        {
-          "target_slug": "dl2848_1940",
-          "target_short": "CP/1940",
-          "ops_count": 6,
-          "ops": [
-            {
-              "kind": "alterar",
-              "path": "art181"
-            },
-            {
-              "kind": "alterar",
-              "path": "art181/incI"
-            },
-            {
-              "kind": "alterar",
-              "path": "art181/incII"
-            },
-            {
-              "kind": "inserir",
-              "path": "art181/incIII"
-            },
-            {
-              "kind": "inserir",
-              "path": "art181/incIV"
-            },
-            {
-              "kind": "inserir",
-              "path": "art181/incV"
-            }
-          ],
-          "lean_module": "BillLint/Live_PL_6153_2026_dl2848_1940.lean",
           "lean_output": "[]",
           "passed": true
         }

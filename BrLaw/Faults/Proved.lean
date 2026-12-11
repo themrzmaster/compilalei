@@ -40,6 +40,8 @@ import BrLaw.Norms.LC192_2022
 import BrLaw.Norms.LC200_2023
 import BrLaw.Norms.LC214_2025
 import BrLaw.Norms.LC227_2026
+import BrLaw.Norms.LC229_2026
+import BrLaw.Norms.LC235_2026
 import BrLaw.Norms.LC24_1975
 import BrLaw.Norms.LC63_1990
 import BrLaw.Norms.LC64_1990
