@@ -1,9 +1,66 @@
 {
-  "updated_at": "2026-12-11T02:28:13.276113+00:00",
+  "updated_at": "2026-12-12T02:15:38.226611+00:00",
   "bills_checked": 9,
-  "bills_passed": 7,
-  "bills_failed": 2,
+  "bills_passed": 6,
+  "bills_failed": 3,
   "items": [
+    {
+      "id": 2664813,
+      "label": "PLP 345/2026",
+      "sigla": "PLP",
+      "numero": "345",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215113",
+      "passed": false,
+      "targets": [
+        "LC 214/2025"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc214_2025",
+          "target_short": "LC 214/2025",
+          "ops_count": 14,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art149"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par7"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par7/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par7/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par8"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par8/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par8/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art149/par8/incIII"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_345_2026_lc214_2025.lean",
+          "lean_output": "[{ kind := BillLint.LintKind.collateralRefToRevogado,\n   site := \"art149/par2/incII\",\n   targetPath := \"art149/par3\",\n   message := \"'art149/par2/incII' cita '§ 3º deste artigo' (art149/par3), que ficou REVOGADO.\" }]",
+          "passed": false
+        }
+      ]
+    },
     {
       "id": 2664212,
       "label": "PLP 344/2026",
@@ -354,47 +411,6 @@
             }
           ],
           "lean_module": "BillLint/Live_PLP_331_2026_lc123_2006.lean",
-          "lean_output": "[]",
-          "passed": true
-        }
-      ]
-    },
-    {
-      "id": 2660937,
-      "label": "PLP 325/2026",
-      "sigla": "PLP",
-      "numero": "325",
-      "ano": "2026",
-      "ementa": "Institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207788",
-      "passed": true,
-      "targets": [
-        "LC 214/2025"
-      ],
-      "reports": [
-        {
-          "target_slug": "lc214_2025",
-          "target_short": "LC 214/2025",
-          "ops_count": 4,
-          "ops": [
-            {
-              "kind": "alterar",
-              "path": "art175"
-            },
-            {
-              "kind": "alterar",
-              "path": "art175/par1"
-            },
-            {
-              "kind": "revogar",
-              "path": "art6"
-            },
-            {
-              "kind": "revogar",
-              "path": "art175/par6"
-            }
-          ],
-          "lean_module": "BillLint/Live_PLP_325_2026_lc214_2025.lean",
           "lean_output": "[]",
           "passed": true
         }

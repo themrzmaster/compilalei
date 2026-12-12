@@ -1,20 +1,9 @@
 {
-  "synced_at": "2026-12-11T02:24:12.189050+00:00",
+  "synced_at": "2026-12-12T02:13:46.935213+00:00",
   "year": 2026,
-  "candidates_checked": 36,
-  "added_count": 2,
+  "candidates_checked": 34,
+  "added_count": 0,
   "dry_run": false,
-  "added": [
-    {
-      "slug": "lc235_2026",
-      "short_name": "LC 235/2026",
-      "title": "Lei Complementar nº 235 de 27/08/2026: Dispõe sobre regras para renúncias de receita com o objetivo de mitigar os impactos econômicos causados pelo choque no me"
-    },
-    {
-      "slug": "lc229_2026",
-      "short_name": "LC 229/2026",
-      "title": "Lei Complementar nº 229 de 30/03/2026: Dispõe sobre regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026."
-    }
-  ],
+  "added": [],
   "total_norms": 172
 }
