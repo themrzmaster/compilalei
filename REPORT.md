@@ -1,6 +1,6 @@
 # lean-br-law — Tier 1 Federal Formal Verification Report
 
-Snapshot fetched: `2026-12-13T00:58:09.118331+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
+Snapshot fetched: `2026-12-14T00:37:11.849287+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
 Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, zero custom axioms).
 
 ## Headline Figures
