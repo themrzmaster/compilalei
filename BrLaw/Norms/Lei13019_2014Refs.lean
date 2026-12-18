@@ -10,7 +10,7 @@ import BrLaw.Norms.Lei8429_1992
 namespace BrLaw.Norms.Lei13019_2014Refs
 
 def refs_0 : List Ref := [
-  { citing := { art := BrLaw.Norms.Lei13019_2014.art2, path := "incII", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art37, path := "par9", idx := some 39 }, phrase := "§ 9º do art. 37" },
+  { citing := { art := BrLaw.Norms.Lei13019_2014.art2, path := "incII", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art37, path := "par9", idx := some 40 }, phrase := "§ 9º do art. 37" },
   { citing := { art := BrLaw.Norms.Lei13019_2014.art3, path := "incIV", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art199, path := "par1", idx := some 0 }, phrase := "§ 1º do art. 199" },
   { citing := { art := BrLaw.Norms.Lei13019_2014.art11, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.Lei13019_2014.art10, path := "", idx := none }, phrase := "art. 10" },
   { citing := { art := BrLaw.Norms.Lei13019_2014.art20, path := "", idx := none }, target := { art := BrLaw.Norms.Lei13019_2014.art19, path := "", idx := none }, phrase := "art. 19" },

@@ -4,8 +4,8 @@ Este documento registra os números reais após a triagem contra os textos ofici
 
 ## Resumo do Corpus
 
-- Normas analisadas: **172** (leis, códigos, LCs, decretos-leis e decretos federais)
-- Achados formais e mecânicos mantidos: **603** (`tier_1_public`: **401** | `tier_2_corpus`: **202**)
+- Normas analisadas: **174** (leis, códigos, LCs, decretos-leis e decretos federais)
+- Achados formais e mecânicos mantidos: **615** (`tier_1_public`: **405** | `tier_2_corpus`: **210**)
 - Artefatos descartados na triagem formal automática: **24**
 - Achados semânticos mantidos após revisão jurídica: **16** (`tier_1_public`: **6** | `tier_2_corpus`: **10**)
 - Candidatos semânticos descartados na revisão manual da Fase 0: **14**
@@ -16,10 +16,10 @@ Este documento registra os números reais após a triagem contra os textos ofici
 | Categoria | Quantidade |
 |---|---:|
 | `refToInactive` | 301 |
-| `heldUnconstitutional` | 34 |
+| `heldUnconstitutional` | 37 |
 | `parUnicoVsPar1` | 30 |
 | `danglingRef` | 22 |
-| `heldUnconstitutionalPartial` | 10 |
+| `heldUnconstitutionalPartial` | 11 |
 | `duplicateDesignation` | 4 |
 | Semânticos (`tier_1_public`) | 6 |
 

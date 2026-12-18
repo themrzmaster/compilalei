@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of CF/1988 (urn:lex:br:federal:constituicao:1988-10-05;1988).
-    Articles/Annexes: 428, total provisions: 3498. -/
+    Articles/Annexes: 434, total provisions: 3606. -/
 
 namespace BrLaw.Norms.CF88
 
@@ -351,7 +351,8 @@ def art17 : Art :=
       ("par6", .vigente),
       ("par7", .vigente),
       ("par8", .vigente),
-      ("par9", .vigente)
+      ("par9", .vigente),
+      ("par10", .vigente)
     ] }
 
 def art18 : Art :=
@@ -710,6 +711,7 @@ def art37 : Art :=
       ("incVIII", .vigente),
       ("incIX", .vigente),
       ("incX", .vigente),
+      ("incX-A", .vigente),
       ("incXI", .vigente),
       ("incXII", .vigente),
       ("incXIII", .vigente),
@@ -748,7 +750,8 @@ def art37 : Art :=
       ("par15", .vigente),
       ("par16", .vigente),
       ("par17", .vigente),
-      ("par18", .vigente)
+      ("par18", .vigente),
+      ("par19", .vigente)
     ] }
 
 def art38 : Art :=
@@ -1519,10 +1522,25 @@ def art100 : Art :=
       ("par3", .vigente),
       ("par4", .vigente),
       ("par5", .vigente),
+      ("par5-A", .vigente),
+      ("par5-B", .vigente),
+      ("par5-B/incI", .vigente),
+      ("par5-B/incII", .vigente),
+      ("par5-C", .vigente),
+      ("par5-D", .vigente),
+      ("par5-E", .vigente),
+      ("par5-E/incI", .vigente),
+      ("par5-E/incII", .vigente),
+      ("par5-E/incIII", .vigente),
+      ("par5-E/incIV", .vigente),
+      ("par5-E/incV", .vigente),
+      ("par5-E/incVI", .vigente),
+      ("par5-E/incVII", .vigente),
+      ("par5-F", .vigente),
       ("par6", .vigente),
       ("par7", .vigente),
       ("par8", .vigente),
-      ("par9", .vigente),
+      ("par9", .inconstitucional),
       ("par10", .inconstitucional),
       ("par11", .vigente),
       ("par11/incI", .vigente),
@@ -1533,7 +1551,7 @@ def art100 : Art :=
       ("par12", .vigente),
       ("par13", .vigente),
       ("par14", .vigente),
-      ("par15", .vigente),
+      ("par15", .inconstitucional),
       ("par16", .vigente),
       ("par17", .vigente),
       ("par18", .vigente),
@@ -2277,7 +2295,8 @@ def art149 : Art :=
       ("par2/incIII/ali_a", .vigente),
       ("par2/incIII/ali_b", .vigente),
       ("par3", .vigente),
-      ("par4", .vigente)
+      ("par4", .vigente),
+      ("par5", .vigente)
     ] }
 
 def art149_A : Art :=
@@ -2700,6 +2719,37 @@ def art164_A : Art :=
       ("paru", .vigente)
     ] }
 
+def art164_B : Art :=
+  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "art164-B", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par1/incI", .vigente),
+      ("par1/incII", .vigente),
+      ("par2", .vigente),
+      ("par2/incI", .vigente),
+      ("par2/incII", .vigente),
+      ("par3", .vigente),
+      ("par3/incI", .vigente),
+      ("par3/incII", .vigente),
+      ("par3/incIII", .vigente),
+      ("par3/incIV", .vigente),
+      ("par3/incV", .vigente),
+      ("par3/incV/ali_a", .vigente),
+      ("par3/incV/ali_b", .vigente),
+      ("par3/incV/ali_c", .vigente),
+      ("par4", .vigente)
+    ] }
+
+def art164_C : Art :=
+  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "art164-C", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par1/incI", .vigente),
+      ("par1/incII", .vigente),
+      ("par1/incIII", .vigente),
+      ("par2", .vigente)
+    ] }
+
 def art165 : Art :=
   { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "art165", status := .vigente,
     subs := [
@@ -2739,6 +2789,54 @@ def art165 : Art :=
       ("par22", .vigente)
     ] }
 
+def art165_A : Art :=
+  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "art165-A", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente),
+      ("par2/incI", .vigente),
+      ("par2/incII", .vigente),
+      ("par2/incIII", .vigente),
+      ("par2/incIV", .vigente),
+      ("par2/incV", .vigente),
+      ("par3", .vigente),
+      ("par3/incI", .vigente),
+      ("par3/incII", .vigente),
+      ("par3/incIII", .vigente),
+      ("par3/incIV", .vigente),
+      ("par4", .vigente),
+      ("par4/incI", .vigente),
+      ("par4/incII", .vigente),
+      ("par4/incIII", .vigente),
+      ("par4/incIV", .vigente),
+      ("par4/incV", .vigente),
+      ("par5", .vigente),
+      ("par6", .vigente),
+      ("par7", .vigente)
+    ] }
+
+def art165_B : Art :=
+  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "art165-B", status := .vigente,
+    subs := [
+      ("incI", .vigente),
+      ("incII", .vigente),
+      ("incIII", .vigente),
+      ("incIV", .vigente),
+      ("incV", .vigente),
+      ("incVI", .vigente),
+      ("incVII", .vigente),
+      ("incVIII", .vigente),
+      ("incIX", .vigente),
+      ("incX", .vigente),
+      ("par1", .vigente),
+      ("par1/incI", .vigente),
+      ("par1/incII", .vigente),
+      ("par1/incIII", .vigente),
+      ("par1/incIV", .vigente),
+      ("par2", .vigente),
+      ("par3", .vigente)
+    ] }
+
 def art166 : Art :=
   { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "art166", status := .vigente,
     subs := [
@@ -2776,7 +2874,18 @@ def art166 : Art :=
       ("par17", .vigente),
       ("par18", .vigente),
       ("par19", .vigente),
-      ("par20", .vigente)
+      ("par20", .vigente),
+      ("par21", .vigente),
+      ("par21/incI", .vigente),
+      ("par21/incII", .vigente),
+      ("par21/incIII", .vigente),
+      ("par21/incIV", .vigente),
+      ("par21/incV", .vigente),
+      ("par21/incVI", .vigente),
+      ("par22", .vigente),
+      ("par23", .vigente),
+      ("par24", .vigente),
+      ("par25", .vigente)
     ] }
 
 def art166_A : Art :=
@@ -2972,6 +3081,16 @@ def art175 : Art :=
       ("paru/incII", .vigente),
       ("paru/incIII", .vigente),
       ("paru/incIV", .vigente)
+    ] }
+
+def art175_A : Art :=
+  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "art175-A", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente),
+      ("par3", .vigente),
+      ("par4", .vigente),
+      ("par5", .vigente)
     ] }
 
 def art176 : Art :=
@@ -3177,7 +3296,13 @@ def art195 : Art :=
       ("par16", .vigente),
       ("par17", .vigente),
       ("par18", .vigente),
-      ("par19", .vigente)
+      ("par19", .vigente),
+      ("par20", .vigente),
+      ("par21", .vigente),
+      ("par22", .vigente),
+      ("par23", .vigente),
+      ("par24", .vigente),
+      ("par25", .vigente)
     ] }
 
 def art196 : Art :=
@@ -4361,7 +4486,7 @@ def adct_art75 : Art :=
     subs := [
       ("par1", .vigente),
       ("par2", .vigente),
-      ("par3", .vigente)
+      ("par3", .inconstitucional)
     ] }
 
 def adct_art76 : Art :=
@@ -4418,7 +4543,7 @@ def adct_art78 : Art :=
       ("par1", .vigente),
       ("par2", .vigente),
       ("par3", .vigente),
-      ("par4", .vigente)
+      ("par4", .inconstitucional)
     ] }
 
 def adct_art79 : Art :=
@@ -4575,7 +4700,7 @@ def adct_art97 : Art :=
     subs := [
       ("par1", .vigente),
       ("par1/incI", .vigente),
-      ("par1/incII", .vigente),
+      ("par1/incII", .inconstitucionalParcial),
       ("par2", .vigente),
       ("par2/incI", .vigente),
       ("par2/incI/ali_a", .vigente),
@@ -4615,7 +4740,7 @@ def adct_art97 : Art :=
       ("par11", .vigente),
       ("par12", .vigente),
       ("par12/incI", .vigente),
-      ("par12/incII", .vigente),
+      ("par12/incII", .inconstitucional),
       ("par13", .vigente),
       ("par14", .vigente),
       ("par15", .vigente),
@@ -4661,7 +4786,7 @@ def adct_art101 : Art :=
       ("par2/incIV", .vigente),
       ("par3", .vigente),
       ("par4", .revogado),
-      ("par5", .vigente),
+      ("par5", .inconstitucional),
       ("par6", .vigente)
     ] }
 
@@ -4742,14 +4867,14 @@ def adct_art107_A : Art :=
   { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "adct/art107-A", status := .vigente,
     subs := [
       ("incI", .vigente),
-      ("incII", .vigente),
-      ("incIII", .vigente),
+      ("incII", .inconstitucional),
+      ("incIII", .inconstitucional),
       ("par1", .vigente),
       ("par2", .vigente),
-      ("par3", .vigente),
+      ("par3", .inconstitucional),
       ("par4", .vigente),
-      ("par5", .vigente),
-      ("par6", .vigente),
+      ("par5", .inconstitucional),
+      ("par6", .inconstitucional),
       ("par7", .vigente),
       ("par8", .vigente),
       ("par8/incI", .vigente),
@@ -4895,16 +5020,16 @@ def adct_art119 : Art :=
     ] }
 
 def adct_art120 : Art :=
-  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "adct/art120", status := .inconstitucional,
+  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "adct/art120", status := .vigente,
     subs := [
-      ("paru", .inconstitucional),
-      ("paru/incI", .inconstitucional),
-      ("paru/incI/ali_a", .inconstitucional),
-      ("paru/incI/ali_b", .inconstitucional),
-      ("paru/incI/ali_c", .inconstitucional),
-      ("paru/incII", .inconstitucional),
-      ("paru/incIII", .inconstitucional),
-      ("paru/incIII/ali_a", .inconstitucional),
+      ("paru", .vigente),
+      ("paru/incI", .vigente),
+      ("paru/incI/ali_a", .vigente),
+      ("paru/incI/ali_b", .vigente),
+      ("paru/incI/ali_c", .vigente),
+      ("paru/incII", .vigente),
+      ("paru/incIII", .vigente),
+      ("paru/incIII/ali_a", .vigente),
       ("paru/incIII/ali_b", .inconstitucional)
     ] }
 
@@ -4943,12 +5068,19 @@ def adct_art126 : Art :=
   { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "adct/art126", status := .vigente,
     subs := [
       ("incI", .vigente),
-      ("incI/ali_a", .vigente),
-      ("incI/ali_b", .vigente),
+      ("incI/ali_a", .revogado),
+      ("incI/ali_b", .revogado),
       ("incII", .vigente),
       ("incIII", .vigente),
       ("incIII/ali_a", .vigente),
       ("incIII/ali_b", .vigente)
+    ] }
+
+def adct_art126_A : Art :=
+  { norma := "cf88", urn := "urn:lex:br:federal:constituicao:1988-10-05;1988", kind := .cf, id := "adct/art126-A", status := .vigente,
+    subs := [
+      ("incI", .vigente),
+      ("incII", .vigente)
     ] }
 
 def adct_art127 : Art :=

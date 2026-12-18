@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of Estatuto da Pessoa Idosa (10.741/2003) (urn:lex:br:federal:lei:2003-10-01;10741).
-    Articles/Annexes: 118, total provisions: 317. -/
+    Articles/Annexes: 118, total provisions: 318. -/
 
 namespace BrLaw.Norms.Lei10741_2003
 
@@ -103,7 +103,8 @@ def art15 : Art :=
       ("par5/incI", .vigente),
       ("par5/incII", .vigente),
       ("par6", .vigente),
-      ("par7", .vigente)
+      ("par7", .vigente),
+      ("par8", .vigente)
     ] }
 
 def art16 : Art :=

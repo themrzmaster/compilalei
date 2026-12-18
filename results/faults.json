@@ -22,17 +22,105 @@
     "source_check": "camara_oficial"
   },
   {
-    "cid": "b2246b8f98da",
+    "cid": "868cf22e5262",
     "family": "outdated",
     "kind": "heldUnconstitutional",
     "proved_eligible": true,
     "citing_norm": "cf88",
-    "citing_path": "adct/art120",
+    "citing_path": "art100/par15",
     "target_norm": "cf88",
-    "target_path": "adct/art120",
+    "target_path": "art100/par15",
+    "phrase": "ADIs nºs 4.357 e 4.425",
+    "detail": "Held wholly unconstitutional by STF (ADIs nºs 4.357 e 4.425) while still printed in compiled code: (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009, e declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pelas ADIs nºs 4.357 e 4.425, publicadas no DOU de",
+    "quote": "Sem prejuízo do disposto neste artigo, lei complementar a esta Constituição Federal poderá estabelecer regime especial para pagamento de crédito de precatórios de Estados, Distrito Federal e Municípios, dispondo sobre vinculações à receita ",
+    "evidence": {
+      "case_id": "ADIs nºs 4.357 e 4.425",
+      "source": "inline_camara",
+      "partial": false
+    },
+    "introduced_by": "STF (ADIs nºs 4.357 e 4.425)",
+    "blame_category": "decisao_stf",
+    "verified_tier": "tier_1_public",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "3cffdc1f9dfc",
+    "family": "outdated",
+    "kind": "heldUnconstitutional",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "adct/art78/par4",
+    "target_norm": "cf88",
+    "target_path": "adct/art78/par4",
+    "phrase": "ADI nº 2.356",
+    "detail": "Held wholly unconstitutional by STF (ADI nº 2.356) while still printed in compiled code: (Artigo acrescido pela Emenda Constitucional nº 30, de 2000, e declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 2.356, publicada no DOU de 26/8/2024, e p",
+    "quote": "O Presidente do Tribunal competente deverá, vencido o prazo ou em caso de omissão no orçamento, ou preterição ao direito de precedência, a requerimento do credor, requisitar ou determinar o seqüestro de recursos financeiros da entidade exec",
+    "evidence": {
+      "case_id": "ADI nº 2.356",
+      "source": "inline_camara",
+      "partial": false
+    },
+    "introduced_by": "STF (ADI nº 2.356)",
+    "blame_category": "decisao_stf",
+    "verified_tier": "tier_1_public",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "c94361db06f7",
+    "family": "outdated",
+    "kind": "heldUnconstitutionalPartial",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "adct/art97/par1/incII",
+    "target_norm": "cf88",
+    "target_path": "adct/art97/par1/incII",
+    "phrase": "ADIs nºs 4.357 e 4.425",
+    "detail": "Partially held unconstitutional (expression struck down) by STF (ADIs nºs 4.357 e 4.425) while still printed in compiled code: (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009) (Expressão “índice oficial de remuneração básica da caderneta de poupança” declarada inconstitucional, em controle concentrado, pelo Sup",
+    "quote": "pela adoção do regime especial pelo prazo de até 15 (quinze) anos, caso em que o percentual a ser depositado na conta especial a que se refere o § 2º deste artigo corresponderá, anualmente, ao saldo total dos precatórios devidos, acrescido ",
+    "evidence": {
+      "case_id": "ADIs nºs 4.357 e 4.425",
+      "source": "inline_camara",
+      "partial": true
+    },
+    "introduced_by": "STF (ADIs nºs 4.357 e 4.425)",
+    "blame_category": "decisao_stf",
+    "verified_tier": "tier_1_public",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "7a9f2e0d77ee",
+    "family": "outdated",
+    "kind": "heldUnconstitutional",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "adct/art97/par12/incII",
+    "target_norm": "cf88",
+    "target_path": "adct/art97/par12/incII",
+    "phrase": "ADIs nºs 4.357 e 4.425",
+    "detail": "Held wholly unconstitutional by STF (ADIs nºs 4.357 e 4.425) while still printed in compiled code: (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009, e declarado inconstitucional, por arrastamento, em controle concentrado, pelo Supremo Tribunal Federal, pelas ADIs nºs 4.357 e 4.425, pu",
+    "quote": "30 (trinta) salários mínimos para Municípios.",
+    "evidence": {
+      "case_id": "ADIs nºs 4.357 e 4.425",
+      "source": "inline_camara",
+      "partial": false
+    },
+    "introduced_by": "STF (ADIs nºs 4.357 e 4.425)",
+    "blame_category": "decisao_stf",
+    "verified_tier": "tier_1_public",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "717a99846212",
+    "family": "outdated",
+    "kind": "heldUnconstitutional",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "adct/art120/paru/incIII/ali_b",
+    "target_norm": "cf88",
+    "target_path": "adct/art120/paru/incIII/ali_b",
     "phrase": "ADI nº 7.212",
-    "detail": "Held wholly unconstitutional by STF (ADI nº 7.212) while still printed in compiled code: (Artigo acrescido pela Emenda Constitucional nº 123, de 2022) (Artigo 3º da Emenda Constitucional nº 123, de 2022, que acresceu o art. 120 ao Ato das Disposições Constitucionais Transitórias, declarad",
-    "quote": "Fica reconhecido, no ano de 2022, o estado de emergência decorrente da elevação extraordinária e imprevisível dos preços do petróleo, combustíveis e seus derivados e dos impactos sociais dela decorrentes.",
+    "detail": "Held wholly unconstitutional by STF (ADI nº 7.212) while still printed in compiled code: (Artigo acrescido pela Emenda Constitucional nº 123, de 2022, e declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 7.212, publicada no DOU de 13/8/2024) (V",
+    "quote": "à renúncia de receita que possa ocorrer.",
     "evidence": {
       "case_id": "ADI nº 7.212",
       "source": "inline_camara",
@@ -1004,6 +1092,46 @@
     "source_check": "camara_oficial"
   },
   {
+    "cid": "6d662e3d5c81",
+    "family": "reference",
+    "kind": "refToInactive",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "art100/par14",
+    "target_norm": "cf88",
+    "target_path": "art100/par9",
+    "phrase": "§ 9º deste artigo",
+    "detail": "Cites 'cf88:art100/par9' whose status is 'inconstitucional'",
+    "quote": "A cessão de precatórios, observado o disposto no § 9º deste artigo, somente produzirá efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de origem e ao ente federativo devedor.",
+    "evidence": {
+      "target_status": "inconstitucional"
+    },
+    "introduced_by": "EC 113/2021",
+    "blame_category": "revogacao_posterior",
+    "verified_tier": "tier_2_corpus",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "d4636602f5ea",
+    "family": "reference",
+    "kind": "refToInactive",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "art100/par29",
+    "target_norm": "cf88",
+    "target_path": "art100/par9",
+    "phrase": "§§ 9º e 21 deste artigo",
+    "detail": "Cites 'cf88:art100/par9' whose status is 'inconstitucional'",
+    "quote": "É facultado ao credor de precatório dos Estados, do Distrito Federal e dos Municípios que não tenha sido pago em razão do disposto nos §§ 20 ou 23 deste artigo, sem prejuízo dos procedimentos previstos nos §§ 9º e 21 deste artigo, optar pelo recebimento, mediante acordos diretos perante Juízos Auxil",
+    "evidence": {
+      "target_status": "inconstitucional"
+    },
+    "introduced_by": "EC 113/2021",
+    "blame_category": "revogacao_posterior",
+    "verified_tier": "tier_2_corpus",
+    "source_check": "camara_oficial"
+  },
+  {
     "cid": "3dc88852b570",
     "family": "reference",
     "kind": "refToInactive",
@@ -1018,7 +1146,7 @@
     "evidence": {
       "target_status": "revogado"
     },
-    "introduced_by": "EC 28",
+    "introduced_by": "EC 28/2000",
     "blame_category": "revogacao_posterior",
     "verified_tier": "tier_1_public",
     "source_check": "camara_oficial"
@@ -1078,6 +1206,46 @@
     "source_check": "camara_oficial"
   },
   {
+    "cid": "1642b48f3bf2",
+    "family": "reference",
+    "kind": "refToInactive",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "adct/art97",
+    "target_norm": "cf88",
+    "target_path": "art100/par15",
+    "phrase": "§ 15 do art. 100",
+    "detail": "Cites 'cf88:art100/par15' whose status is 'inconstitucional'",
+    "quote": "Até que seja editada a lei complementar de que trata o § 15 do art. 100 da Constituição Federal, os Estados, o Distrito Federal e os Municípios que, na data de publicação desta Emenda Constitucional, estejam em mora na quitação de precatórios vencidos, relativos às suas administrações direta e indir",
+    "evidence": {
+      "target_status": "inconstitucional"
+    },
+    "introduced_by": "EC 62/2009",
+    "blame_category": "revogacao_posterior",
+    "verified_tier": "tier_2_corpus",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "f6de27a8303d",
+    "family": "reference",
+    "kind": "refToInactive",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "adct/art97/par9/incII",
+    "target_norm": "cf88",
+    "target_path": "art100/par9",
+    "phrase": "§ 9º do art. 100",
+    "detail": "Cites 'cf88:art100/par9' whose status is 'inconstitucional'",
+    "quote": "admitirão a habilitação de precatórios, ou parcela de cada precatório indicada pelo seu detentor, em relação aos quais não esteja pendente, no âmbito do Poder Judiciário, recurso ou impugnação de qualquer natureza, permitida por iniciativa do Poder Executivo a compensação com débitos líquidos e cert",
+    "evidence": {
+      "target_status": "inconstitucional"
+    },
+    "introduced_by": "EC 113/2021",
+    "blame_category": "revogacao_posterior",
+    "verified_tier": "tier_2_corpus",
+    "source_check": "camara_oficial"
+  },
+  {
     "cid": "e0fd2bce1f35",
     "family": "reference",
     "kind": "refToInactive",
@@ -1113,6 +1281,26 @@
     "introduced_by": "EC 132/2023",
     "blame_category": "renumeracao_par_unico",
     "verified_tier": "tier_1_public",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "c618edf17331",
+    "family": "reference",
+    "kind": "refToInactive",
+    "proved_eligible": true,
+    "citing_norm": "cf88",
+    "citing_path": "adct/art107-A/par7",
+    "target_norm": "cf88",
+    "target_path": "adct/art107-A/par3",
+    "phrase": "§ 3º deste artigo",
+    "detail": "Cites 'cf88:adct/art107-A/par3' whose status is 'inconstitucional'",
+    "quote": "Na situação prevista no § 3º deste artigo, para os precatórios não incluídos na proposta orçamentária de 2022, os valores necessários à sua quitação serão providenciados pela abertura de créditos adicionais durante o exercício de 2022.",
+    "evidence": {
+      "target_status": "inconstitucional"
+    },
+    "introduced_by": "EC 114/2021",
+    "blame_category": "revogacao_posterior",
+    "verified_tier": "tier_2_corpus",
     "source_check": "camara_oficial"
   },
   {
@@ -4699,6 +4887,26 @@
     "introduced_by": "EC 132/2023",
     "blame_category": "renumeracao_par_unico",
     "verified_tier": "tier_1_public",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "d51477fc63b6",
+    "family": "reference",
+    "kind": "refToInactive",
+    "proved_eligible": true,
+    "citing_norm": "lc200_2023",
+    "citing_path": "art3/par2/incVI",
+    "target_norm": "cf88",
+    "target_path": "adct/art107-A/par3",
+    "phrase": "§ 3º do art. 107-A",
+    "detail": "Cites 'cf88:adct/art107-A/par3' whose status is 'inconstitucional'",
+    "quote": "as despesas para cumprimento do disposto no § 20 do art. 100 da Constituição Federal e no § 3º do art. 107-A do Ato das Disposições Constitucionais Transitórias;",
+    "evidence": {
+      "target_status": "inconstitucional"
+    },
+    "introduced_by": "EC 114/2021",
+    "blame_category": "revogacao_posterior",
+    "verified_tier": "tier_2_corpus",
     "source_check": "camara_oficial"
   },
   {
@@ -9218,24 +9426,6 @@
     "source_check": "camara_oficial"
   },
   {
-    "cid": "73419c973a56",
-    "family": "reference",
-    "kind": "danglingRef",
-    "proved_eligible": true,
-    "citing_norm": "lei13097_2015",
-    "citing_path": "art29",
-    "target_norm": "lei13097_2015",
-    "target_path": "art3/incI",
-    "phrase": "inciso I do art. 3",
-    "detail": "Cites 'lei13097_2015:art3/incI' which does not exist (nearest existing: 'art3')",
-    "quote": "Fica vedado à pessoa jurídica descontar os créditos da Contribuição para o PIS/Pasep e da Cofins de que tratam os arts. 30 e 31 desta Lei, o inciso I do art. 3º da Lei no 10.637, de 30 de dezembro de 2002, e o inciso I do art. 3o da Lei nº 10.833, de 29 de dezembro de 2003, em relação aos produtos d",
-    "evidence": {},
-    "introduced_by": "LC 214/2025",
-    "blame_category": "emenda_posterior",
-    "verified_tier": "tier_1_public",
-    "source_check": "camara_oficial"
-  },
-  {
     "cid": "ba06265e030b",
     "family": "reference",
     "kind": "refToInactive",
@@ -10846,6 +11036,26 @@
     "source_check": "camara_oficial"
   },
   {
+    "cid": "197938eafb3a",
+    "family": "reference",
+    "kind": "refToInactive",
+    "proved_eligible": true,
+    "citing_norm": "dec6514_2008",
+    "citing_path": "art24/par4",
+    "target_norm": "lei9605_1998",
+    "target_path": "art29/par2",
+    "phrase": "§ 2º do art. 29",
+    "detail": "Cites 'lei9605_1998:art29/par2' whose status is 'revogado'",
+    "quote": "No caso de guarda doméstica de espécime silvestre não considerada ameaçada de extinção, pode a autoridade competente, considerando as circunstâncias, deixar de aplicar a multa, em analogia ao disposto no § 2º do art. 29 da Lei nº 9.605, de 1998.",
+    "evidence": {
+      "target_status": "revogado"
+    },
+    "introduced_by": "Lei 15.587/2026",
+    "blame_category": "revogacao_posterior",
+    "verified_tier": "tier_2_corpus",
+    "source_check": "camara_oficial"
+  },
+  {
     "cid": "2528100be8b5",
     "family": "reference",
     "kind": "refToInactive",
@@ -11943,6 +12153,42 @@
     "introduced_by": "Lei 14.133",
     "blame_category": "revogacao_posterior",
     "verified_tier": "tier_2_corpus",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "529de55d3274",
+    "family": "reference",
+    "kind": "danglingRef",
+    "proved_eligible": true,
+    "citing_norm": "lei15588_2026",
+    "citing_path": "art19",
+    "target_norm": "lei15588_2026",
+    "target_path": "anexo_XVII",
+    "phrase": "Anexo XVII",
+    "detail": "Cites 'lei15588_2026:anexo_XVII' which does not exist (nearest existing: 'NONE')",
+    "quote": "As alíquotas do IS aplicáveis aos veículos, às aeronaves, às embarcações, aos produtos fumígenos, às bebidas alcoólicas e às bebidas açucaradas relacionados no Anexo XVII à Lei Complementar nº 214, de 16 de janeiro de 2025, serão apuradas mediante a multiplicação das respectivas alíquotas iniciais, ",
+    "evidence": {},
+    "introduced_by": "Redação original (Lei 15.588/2026)",
+    "blame_category": "redacao_original",
+    "verified_tier": "tier_2_corpus",
+    "source_check": "camara_oficial"
+  },
+  {
+    "cid": "b1f37817a3c1",
+    "family": "reference",
+    "kind": "danglingRef",
+    "proved_eligible": true,
+    "citing_norm": "lei15588_2026",
+    "citing_path": "art19/par2/incI",
+    "target_norm": "lei15588_2026",
+    "target_path": "art3/paru",
+    "phrase": "art. 3º, parágrafo único",
+    "detail": "Cites 'lei15588_2026:art3/paru' which does not exist (nearest existing: 'art3')",
+    "quote": "aplicam-se as disposições previstas nos art. 3º, parágrafo único, e art. 6º do Decreto nº 12.549, de 10 de julho de 2025; e",
+    "evidence": {},
+    "introduced_by": "Redação original (Lei 15.588/2026)",
+    "blame_category": "redacao_original",
+    "verified_tier": "tier_1_public",
     "source_check": "camara_oficial"
   }
 ]

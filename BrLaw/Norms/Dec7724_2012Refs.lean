@@ -10,7 +10,7 @@ namespace BrLaw.Norms.Dec7724_2012Refs
 
 def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Dec7724_2012.art1, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art5, path := "incXXXIII", idx := some 34 }, phrase := "inciso XXXIII do caput do art. 5º" },
-  { citing := { art := BrLaw.Norms.Dec7724_2012.art1, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par3/incII", idx := some 29 }, phrase := "inciso II do § 3º do art. 37" },
+  { citing := { art := BrLaw.Norms.Dec7724_2012.art1, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par3/incII", idx := some 30 }, phrase := "inciso II do § 3º do art. 37" },
   { citing := { art := BrLaw.Norms.Dec7724_2012.art1, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art216, path := "par2", idx := some 6 }, phrase := "§ 2º do art. 216" },
   { citing := { art := BrLaw.Norms.Dec7724_2012.art5, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art173, path := "", idx := none }, phrase := "art. 173" },
   { citing := { art := BrLaw.Norms.Dec7724_2012.art6, path := "incII", idx := some 1 }, target := { art := BrLaw.Norms.Lei12527_2011.art7, path := "par1", idx := some 10 }, phrase := "§1º do art. 7º" },

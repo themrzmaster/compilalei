@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of Lei 13.097/2015 (urn:lex:br:federal:lei:2015-01-19;13097).
-    Articles/Annexes: 173, total provisions: 395. -/
+    Articles/Annexes: 173, total provisions: 397. -/
 
 namespace BrLaw.Norms.Lei13097_2015
 
@@ -180,7 +180,10 @@ def art28 : Art :=
 
 def art29 : Art :=
   { norma := "lei13097_2015", urn := "urn:lex:br:federal:lei:2015-01-19;13097", kind := .lei, id := "art29", status := .vigente,
-    subs := [] }
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente)
+    ] }
 
 def art30 : Art :=
   { norma := "lei13097_2015", urn := "urn:lex:br:federal:lei:2015-01-19;13097", kind := .lei, id := "art30", status := .vigente,

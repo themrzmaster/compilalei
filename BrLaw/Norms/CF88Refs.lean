@@ -7,6 +7,7 @@ import BrLaw.Norms.Lei10406_2002
 import BrLaw.Norms.Lei12351_2010
 import BrLaw.Norms.Lei12858_2013
 import BrLaw.Norms.Lei8212_1991
+import BrLaw.Norms.Lei9504_1997
 
 /-! Cross-references from CF/1988, each proved `.vigente` by Lean's kernel. -/
 
@@ -19,10 +20,10 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art7, path := "par3", idx := some 38 }, target := { art := BrLaw.Norms.CF88.art7, path := "incXV", idx := some 14 }, phrase := "incisos XIII, XIV e XV do caput deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art12, path := "par5", idx := some 22 }, target := { art := BrLaw.Norms.CF88.art12, path := "par4/incII", idx := some 19 }, phrase := "inciso II do § 4º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art15, path := "incIV", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art5, path := "incVIII", idx := some 7 }, phrase := "art. 5º, VIII" },
-  { citing := { art := BrLaw.Norms.CF88.art15, path := "incV", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art37, path := "par4", idx := some 31 }, phrase := "art. 37, § 4º" },
+  { citing := { art := BrLaw.Norms.CF88.art15, path := "incV", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art37, path := "par4", idx := some 32 }, phrase := "art. 37, § 4º" },
   { citing := { art := BrLaw.Norms.CF88.art17, path := "par5", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art17, path := "par3", idx := some 6 }, phrase := "§ 3º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art20, path := "incIV", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art26, path := "incII", idx := some 1 }, phrase := "art. 26, II" },
-  { citing := { art := BrLaw.Norms.CF88.art22, path := "incXXVII", idx := some 26 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXXI", idx := some 23 }, phrase := "art. 37, XXI" },
+  { citing := { art := BrLaw.Norms.CF88.art22, path := "incXXVII", idx := some 26 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXXI", idx := some 24 }, phrase := "art. 37, XXI" },
   { citing := { art := BrLaw.Norms.CF88.art22, path := "incXXVII", idx := some 26 }, target := { art := BrLaw.Norms.CF88.art173, path := "par1/incIII", idx := some 3 }, phrase := "art. 173, § 1º, III" },
   { citing := { art := BrLaw.Norms.CF88.art28, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art77, path := "", idx := none }, phrase := "art. 77" },
   { citing := { art := BrLaw.Norms.CF88.art28, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art38, path := "incI", idx := some 0 }, phrase := "art. 38, I" },
@@ -38,18 +39,18 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art36, path := "par3", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art34, path := "incVI", idx := some 7 }, phrase := "art. 34, VI" },
   { citing := { art := BrLaw.Norms.CF88.art36, path := "par3", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art35, path := "incIV", idx := some 3 }, phrase := "art. 35, IV" },
   { citing := { art := BrLaw.Norms.CF88.art37, path := "incX", idx := some 9 }, target := { art := BrLaw.Norms.CF88.art39, path := "par4", idx := some 6 }, phrase := "§ 4º do art. 39" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "incXV", idx := some 14 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 10 }, phrase := "incisos XI e XIV deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "incXV", idx := some 14 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXIV", idx := some 13 }, phrase := "incisos XI e XIV deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "par3/incII", idx := some 29 }, target := { art := BrLaw.Norms.CF88.art5, path := "incX", idx := some 9 }, phrase := "art. 5º, X" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "par10", idx := some 40 }, target := { art := BrLaw.Norms.CF88.art40, path := "", idx := none }, phrase := "art. 40" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "par10", idx := some 40 }, target := { art := BrLaw.Norms.CF88.art42, path := "", idx := none }, phrase := "arts. 42 e 142" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "par10", idx := some 40 }, target := { art := BrLaw.Norms.CF88.art142, path := "", idx := none }, phrase := "arts. 42 e 142" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "par11", idx := some 41 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 10 }, phrase := "inciso XI do caput deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "par12", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 10 }, phrase := "inciso XI do caput deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art37, path := "par15", idx := some 45 }, target := { art := BrLaw.Norms.CF88.art40, path := "", idx := none }, phrase := "art. 40" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "incXV", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 11 }, phrase := "incisos XI e XIV deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "incXV", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXIV", idx := some 14 }, phrase := "incisos XI e XIV deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "par3/incII", idx := some 30 }, target := { art := BrLaw.Norms.CF88.art5, path := "incX", idx := some 9 }, phrase := "art. 5º, X" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "par10", idx := some 41 }, target := { art := BrLaw.Norms.CF88.art40, path := "", idx := none }, phrase := "art. 40" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "par10", idx := some 41 }, target := { art := BrLaw.Norms.CF88.art42, path := "", idx := none }, phrase := "arts. 42 e 142" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "par10", idx := some 41 }, target := { art := BrLaw.Norms.CF88.art142, path := "", idx := none }, phrase := "arts. 42 e 142" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "par11", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 11 }, phrase := "inciso XI do caput deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "par12", idx := some 43 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 11 }, phrase := "inciso XI do caput deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art37, path := "par15", idx := some 46 }, target := { art := BrLaw.Norms.CF88.art40, path := "", idx := none }, phrase := "art. 40" },
   { citing := { art := BrLaw.Norms.CF88.art39, path := "par3", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art7, path := "incIV", idx := some 3 }, phrase := "art. 7º, IV" },
   { citing := { art := BrLaw.Norms.CF88.art39, path := "par4", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art37, path := "incX", idx := some 9 }, phrase := "art. 37, X" },
-  { citing := { art := BrLaw.Norms.CF88.art39, path := "par5", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 10 }, phrase := "art. 37, XI" },
+  { citing := { art := BrLaw.Norms.CF88.art39, path := "par5", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 11 }, phrase := "art. 37, XI" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par2", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art201, path := "par2", idx := some 8 }, phrase := "§ 2º do art. 201" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par4-B", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art51, path := "incIV", idx := some 3 }, phrase := "inciso IV do caput do art. 51" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par4-B", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art52, path := "incXIII", idx := some 18 }, phrase := "inciso XIII do caput do art. 52" },
@@ -58,7 +59,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par7", idx := some 13 }, target := { art := BrLaw.Norms.CF88.art201, path := "par2", idx := some 8 }, phrase := "§ 2º do art. 201" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par7", idx := some 13 }, target := { art := BrLaw.Norms.CF88.art40, path := "par4-B", idx := some 8 }, phrase := "§ 4º-B deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par9", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art201, path := "", idx := none }, phrase := "art. 201" },
-  { citing := { art := BrLaw.Norms.CF88.art40, path := "par11", idx := some 17 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 10 }, phrase := "art. 37, XI" },
+  { citing := { art := BrLaw.Norms.CF88.art40, path := "par11", idx := some 17 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 11 }, phrase := "art. 37, XI" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par15", idx := some 21 }, target := { art := BrLaw.Norms.CF88.art202, path := "", idx := none }, phrase := "art. 202" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par18", idx := some 24 }, target := { art := BrLaw.Norms.CF88.art201, path := "", idx := none }, phrase := "art. 201" },
   { citing := { art := BrLaw.Norms.CF88.art40, path := "par22/incV", idx := some 33 }, target := { art := BrLaw.Norms.CF88.art249, path := "", idx := none }, phrase := "art. 249" },
@@ -66,7 +67,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art42, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art40, path := "par9", idx := some 15 }, phrase := "art. 40, § 9º" },
   { citing := { art := BrLaw.Norms.CF88.art42, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art142, path := "", idx := none }, phrase := "art. 142" },
   { citing := { art := BrLaw.Norms.CF88.art42, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art142, path := "par3/incX", idx := some 12 }, phrase := "art. 142, § 3º, inciso X" },
-  { citing := { art := BrLaw.Norms.CF88.art42, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 15 }, phrase := "art. 37, inciso XVI" },
+  { citing := { art := BrLaw.Norms.CF88.art42, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 16 }, phrase := "art. 37, inciso XVI" },
   { citing := { art := BrLaw.Norms.CF88.art48, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art49, path := "", idx := none }, phrase := "arts. 49, 51 e 52" },
   { citing := { art := BrLaw.Norms.CF88.art48, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art51, path := "", idx := none }, phrase := "arts. 49, 51 e 52" },
   { citing := { art := BrLaw.Norms.CF88.art48, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art52, path := "", idx := none }, phrase := "arts. 49, 51 e 52" },
@@ -106,28 +107,30 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art99, path := "par3", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art99, path := "par1", idx := some 0 }, phrase := "§ 1º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art100, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art100, path := "par2", idx := some 1 }, phrase := "§ 2º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art100, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art100, path := "par3", idx := some 2 }, phrase := "§ 3º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par8", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art100, path := "par3", idx := some 2 }, phrase := "§ 3º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par14", idx := some 18 }, target := { art := BrLaw.Norms.CF88.art100, path := "par9", idx := some 8 }, phrase := "§ 9º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par18", idx := some 22 }, target := { art := BrLaw.Norms.CF88.art20, path := "par1", idx := some 11 }, phrase := "§ 1º do art. 20" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par18/incIII", idx := some 25 }, target := { art := BrLaw.Norms.CF88.art201, path := "par9", idx := some 18 }, phrase := "§ 9º do art. 201" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par19", idx := some 26 }, target := { art := BrLaw.Norms.CF88.art52, path := "", idx := none }, phrase := "art. 52" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par19", idx := some 26 }, target := { art := BrLaw.Norms.CF88.art167, path := "incIV", idx := some 3 }, phrase := "inciso IV do art. 167" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par19-A", idx := some 27 }, target := { art := BrLaw.Norms.CF88.art100, path := "par19", idx := some 26 }, phrase := "§ 19 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par20", idx := some 28 }, target := { art := BrLaw.Norms.CF88.art100, path := "par5", idx := some 4 }, phrase := "§ 5º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par22", idx := some 34 }, target := { art := BrLaw.Norms.CF88.art100, path := "par21", idx := some 29 }, phrase := "§ 21 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art100, path := "par24", idx := some 47 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art100, path := "par25", idx := some 48 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 49 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art100, path := "par28", idx := some 55 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par24", idx := some 47 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, phrase := "§ 23 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 49 }, target := { art := BrLaw.Norms.CF88.art100, path := "par11", idx := some 10 }, phrase := "§§ 11 e 21 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 49 }, target := { art := BrLaw.Norms.CF88.art100, path := "par21", idx := some 29 }, phrase := "§§ 11 e 21 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 49 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, phrase := "§ 23 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par27", idx := some 50 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, phrase := "§ 23 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par27/incI", idx := some 51 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, phrase := "§ 23 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par28", idx := some 55 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 37 }, phrase := "§ 23 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par29", idx := some 56 }, target := { art := BrLaw.Norms.CF88.art100, path := "par9", idx := some 8 }, phrase := "§§ 9º e 21 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art100, path := "par29", idx := some 56 }, target := { art := BrLaw.Norms.CF88.art100, path := "par21", idx := some 29 }, phrase := "§§ 9º e 21 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par5-B", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art100, path := "par5", idx := some 4 }, phrase := "§ 5º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par5-B/incI", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art100, path := "par5", idx := some 4 }, phrase := "§ 5º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par5-D", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art100, path := "par5", idx := some 4 }, phrase := "§ 5º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par5-E", idx := some 11 }, target := { art := BrLaw.Norms.CF88.art100, path := "par5-D", idx := some 10 }, phrase := "§ 5º-D deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par8", idx := some 22 }, target := { art := BrLaw.Norms.CF88.art100, path := "par3", idx := some 2 }, phrase := "§ 3º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par18", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art20, path := "par1", idx := some 11 }, phrase := "§ 1º do art. 20" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par18/incIII", idx := some 40 }, target := { art := BrLaw.Norms.CF88.art201, path := "par9", idx := some 18 }, phrase := "§ 9º do art. 201" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par19", idx := some 41 }, target := { art := BrLaw.Norms.CF88.art52, path := "", idx := none }, phrase := "art. 52" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par19", idx := some 41 }, target := { art := BrLaw.Norms.CF88.art167, path := "incIV", idx := some 3 }, phrase := "inciso IV do art. 167" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par19-A", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art100, path := "par19", idx := some 41 }, phrase := "§ 19 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par20", idx := some 43 }, target := { art := BrLaw.Norms.CF88.art100, path := "par5", idx := some 4 }, phrase := "§ 5º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par22", idx := some 49 }, target := { art := BrLaw.Norms.CF88.art100, path := "par21", idx := some 44 }, phrase := "§ 21 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, target := { art := BrLaw.Norms.CF88.art100, path := "par24", idx := some 62 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, target := { art := BrLaw.Norms.CF88.art100, path := "par25", idx := some 63 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, target := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 64 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, target := { art := BrLaw.Norms.CF88.art100, path := "par28", idx := some 70 }, phrase := "§§ 24, 25, 26 e 28 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par24", idx := some 62 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, phrase := "§ 23 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 64 }, target := { art := BrLaw.Norms.CF88.art100, path := "par11", idx := some 25 }, phrase := "§§ 11 e 21 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 64 }, target := { art := BrLaw.Norms.CF88.art100, path := "par21", idx := some 44 }, phrase := "§§ 11 e 21 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par26", idx := some 64 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, phrase := "§ 23 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par27", idx := some 65 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, phrase := "§ 23 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par27/incI", idx := some 66 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, phrase := "§ 23 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par28", idx := some 70 }, target := { art := BrLaw.Norms.CF88.art100, path := "par23", idx := some 52 }, phrase := "§ 23 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art100, path := "par29", idx := some 71 }, target := { art := BrLaw.Norms.CF88.art100, path := "par21", idx := some 44 }, phrase := "§§ 9º e 21 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art102, path := "incI/ali_c", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art52, path := "incI", idx := some 0 }, phrase := "art. 52, I" },
   { citing := { art := BrLaw.Norms.CF88.art103_B, path := "par4/incII", idx := some 18 }, target := { art := BrLaw.Norms.CF88.art37, path := "", idx := none }, phrase := "art. 37" },
   { citing := { art := BrLaw.Norms.CF88.art104, path := "paru/incII", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art94, path := "", idx := none }, phrase := "art. 94" },
@@ -153,21 +156,21 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art135, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art39, path := "par4", idx := some 6 }, phrase := "art. 39, § 4º" },
   { citing := { art := BrLaw.Norms.CF88.art138, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art137, path := "incI", idx := some 0 }, phrase := "art. 137, I" },
   { citing := { art := BrLaw.Norms.CF88.art139, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art137, path := "incI", idx := some 0 }, phrase := "art. 137, I" },
-  { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incII", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 15 }, phrase := "art. 37, inciso XVI" },
-  { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incIII", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 15 }, phrase := "art. 37, inciso XVI" },
+  { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incII", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 16 }, phrase := "art. 37, inciso XVI" },
+  { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incIII", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 16 }, phrase := "art. 37, inciso XVI" },
   { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incVIII", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art7, path := "", idx := none }, phrase := "art. 7º" },
   { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incVIII", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art37, path := "", idx := none }, phrase := "art. 37" },
-  { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incVIII", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 15 }, phrase := "art. 37, inciso XVI" },
+  { citing := { art := BrLaw.Norms.CF88.art142, path := "par3/incVIII", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXVI", idx := some 16 }, phrase := "art. 37, inciso XVI" },
   { citing := { art := BrLaw.Norms.CF88.art144, path := "par8-A/incII/ali_b", idx := some 31 }, target := { art := BrLaw.Norms.CF88.art144, path := "par8", idx := some 26 }, phrase := "§ 8º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art144, path := "par8-A/incII/ali_d", idx := some 33 }, target := { art := BrLaw.Norms.CF88.art144, path := "par8-A/incI", idx := some 28 }, phrase := "inciso I deste parágrafo" },
-  { citing := { art := BrLaw.Norms.CF88.art144, path := "par9", idx := some 36 }, target := { art := BrLaw.Norms.CF88.art39, path := "par4", idx := some 6 }, phrase := "§ 4º do art. 39" },
-  { citing := { art := BrLaw.Norms.CF88.art144, path := "par12/incI", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art144, path := "par11", idx := some 40 }, phrase := "§ 11 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art144, path := "par12/incII", idx := some 43 }, target := { art := BrLaw.Norms.CF88.art144, path := "par11", idx := some 40 }, phrase := "§ 11 deste artigo" }
+  { citing := { art := BrLaw.Norms.CF88.art144, path := "par9", idx := some 36 }, target := { art := BrLaw.Norms.CF88.art39, path := "par4", idx := some 6 }, phrase := "§ 4º do art. 39" }
 ]
 
 theorem refs_0_ok : refs_0.all Ref.ok = true := by decide
 
 def refs_1 : List Ref := [
+  { citing := { art := BrLaw.Norms.CF88.art144, path := "par12/incI", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art144, path := "par11", idx := some 40 }, phrase := "§ 11 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art144, path := "par12/incII", idx := some 43 }, target := { art := BrLaw.Norms.CF88.art144, path := "par11", idx := some 40 }, phrase := "§ 11 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art144_A, path := "par2", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art144, path := "par7", idx := some 25 }, phrase := "§ 7º do art. 144" },
   { citing := { art := BrLaw.Norms.CF88.art144_A, path := "par5", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art144, path := "", idx := none }, phrase := "caput do art. 144" },
   { citing := { art := BrLaw.Norms.CF88.art144_B, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art144, path := "par5-A", idx := some 22 }, phrase := "§ 5º-A do art. 144" },
@@ -185,6 +188,8 @@ def refs_1 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art146, path := "par3/incII", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art195, path := "", idx := none }, phrase := "arts. 156-A e 195" },
   { citing := { art := BrLaw.Norms.CF88.art148, path := "incII", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art150, path := "incIII", idx := some 2 }, phrase := "art. 150, III" },
   { citing := { art := BrLaw.Norms.CF88.art149, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art195, path := "par6", idx := some 13 }, phrase := "art. 195, § 6º" },
+  { citing := { art := BrLaw.Norms.CF88.art149, path := "par5", idx := some 12 }, target := { art := BrLaw.Norms.CF88.art177, path := "par4/incI", idx := some 12 }, phrase := "inciso I do § 4º do art. 177" },
+  { citing := { art := BrLaw.Norms.CF88.art149, path := "par5", idx := some 12 }, target := { art := BrLaw.Norms.CF88.art149, path := "par2", idx := some 4 }, phrase := "§ 2º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art149_A, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art150, path := "incI", idx := some 0 }, phrase := "art. 150, I" },
   { citing := { art := BrLaw.Norms.CF88.art149_B, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art156_A, path := "", idx := none }, phrase := "arts. 156-A e 195" },
   { citing := { art := BrLaw.Norms.CF88.art149_B, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art195, path := "", idx := none }, phrase := "arts. 156-A e 195" },
@@ -193,6 +198,7 @@ def refs_1 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art149_C, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art156_A, path := "", idx := none }, phrase := "art. 156-A" },
   { citing := { art := BrLaw.Norms.CF88.art149_C, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art195, path := "incV", idx := some 7 }, phrase := "art. 195, V" },
   { citing := { art := BrLaw.Norms.CF88.art149_C, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art150, path := "incVI", idx := some 8 }, phrase := "art. 150, VI" },
+  { citing := { art := BrLaw.Norms.CF88.art150, path := "par6", idx := some 19 }, target := { art := BrLaw.Norms.CF88.art155, path := "par2/incXII", idx := some 39 }, phrase := "art. 155, § 2º, XII" },
   { citing := { art := BrLaw.Norms.CF88.art153, path := "par5", idx := some 21 }, target := { art := BrLaw.Norms.CF88.art153, path := "incV", idx := some 4 }, phrase := "inciso V do caput deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art153, path := "par6", idx := some 24 }, target := { art := BrLaw.Norms.CF88.art153, path := "incVIII", idx := some 7 }, phrase := "inciso VIII do caput deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art155, path := "par2/incX/ali_c", idx := some 36 }, target := { art := BrLaw.Norms.CF88.art153, path := "par5", idx := some 21 }, phrase := "art. 153, § 5º" },
@@ -238,18 +244,26 @@ def refs_1 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art163, path := "paru", idx := some 14 }, target := { art := BrLaw.Norms.CF88.art167_A, path := "", idx := none }, phrase := "art. 167-A" },
   { citing := { art := BrLaw.Norms.CF88.art163, path := "paru", idx := some 14 }, target := { art := BrLaw.Norms.CF88.art163, path := "incVIII", idx := some 7 }, phrase := "inciso VIII do caput deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art164_A, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art163, path := "incVIII", idx := some 7 }, phrase := "inciso VIII do caput do art. 163" },
+  { citing := { art := BrLaw.Norms.CF88.art164_B, path := "par1/incII", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art164_B, path := "par1/incI", idx := some 1 }, phrase := "inciso I deste parágrafo" },
+  { citing := { art := BrLaw.Norms.CF88.art164_B, path := "par2", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art164_B, path := "par1", idx := some 0 }, phrase := "§ 1º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art164_B, path := "par3", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art164_B, path := "par2", idx := some 3 }, phrase := "§ 2º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art164_B, path := "par3/incIII", idx := some 9 }, target := { art := BrLaw.Norms.CF88.art169, path := "", idx := none }, phrase := "art. 169" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par9/incIII", idx := some 17 }, target := { art := BrLaw.Norms.CF88.art166, path := "", idx := none }, phrase := "art. 166" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par11", idx := some 19 }, target := { art := BrLaw.Norms.CF88.art165, path := "par10", idx := some 18 }, phrase := "§ 10 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par13", idx := some 24 }, target := { art := BrLaw.Norms.CF88.art165, path := "par10", idx := some 18 }, phrase := "§§ 10, 11 e 12 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par13", idx := some 24 }, target := { art := BrLaw.Norms.CF88.art165, path := "par11", idx := some 19 }, phrase := "§§ 10, 11 e 12 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par13", idx := some 24 }, target := { art := BrLaw.Norms.CF88.art165, path := "par12", idx := some 23 }, phrase := "§§ 10, 11 e 12 deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art165, path := "par16", idx := some 27 }, target := { art := BrLaw.Norms.CF88.art37, path := "par16", idx := some 46 }, phrase := "§ 16 do art. 37" },
+  { citing := { art := BrLaw.Norms.CF88.art165, path := "par16", idx := some 27 }, target := { art := BrLaw.Norms.CF88.art37, path := "par16", idx := some 47 }, phrase := "§ 16 do art. 37" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par17", idx := some 28 }, target := { art := BrLaw.Norms.CF88.art165, path := "par11/incI", idx := some 20 }, phrase := "inciso I do § 11 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par19", idx := some 30 }, target := { art := BrLaw.Norms.CF88.adct_art107_A, path := "", idx := none }, phrase := "art. 107-A" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par20", idx := some 31 }, target := { art := BrLaw.Norms.CF88.art165, path := "par18", idx := some 29 }, phrase := "§§ 18 e 19 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par20", idx := some 31 }, target := { art := BrLaw.Norms.CF88.art165, path := "par19", idx := some 30 }, phrase := "§§ 18 e 19 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par21", idx := some 32 }, target := { art := BrLaw.Norms.CF88.art100, path := "", idx := none }, phrase := "art. 100" },
   { citing := { art := BrLaw.Norms.CF88.art165, path := "par22", idx := some 33 }, target := { art := BrLaw.Norms.CF88.adct_art107_A, path := "", idx := none }, phrase := "art. 107-A" },
+  { citing := { art := BrLaw.Norms.CF88.art165_A, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art165, path := "par1", idx := some 3 }, phrase := "§ 1º do art. 165" },
+  { citing := { art := BrLaw.Norms.CF88.art165_A, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art167, path := "par1", idx := some 14 }, phrase := "§ 1º do art. 167" },
+  { citing := { art := BrLaw.Norms.CF88.art165_A, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art165_A, path := "par4/incV", idx := some 17 }, phrase := "inciso V do § 4º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art165_A, path := "par5", idx := some 18 }, target := { art := BrLaw.Norms.CF88.art70, path := "paru", idx := some 0 }, phrase := "parágrafo único do art. 70" },
   { citing := { art := BrLaw.Norms.CF88.art166, path := "par1/incII", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art58, path := "", idx := none }, phrase := "art. 58" },
   { citing := { art := BrLaw.Norms.CF88.art166, path := "par6", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art165, path := "par9", idx := some 14 }, phrase := "art. 165, § 9º" },
   { citing := { art := BrLaw.Norms.CF88.art166, path := "par9-A", idx := some 19 }, target := { art := BrLaw.Norms.CF88.art166, path := "par9", idx := some 18 }, phrase := "§ 9º deste artigo" },
@@ -271,6 +285,20 @@ def refs_1 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art166, path := "par18", idx := some 32 }, target := { art := BrLaw.Norms.CF88.art166, path := "par12", idx := some 22 }, phrase := "§§ 11 e 12 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art166, path := "par19", idx := some 33 }, target := { art := BrLaw.Norms.CF88.art166, path := "par9-A", idx := some 19 }, phrase := "§ 9º-A deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art166, path := "par20", idx := some 34 }, target := { art := BrLaw.Norms.CF88.art166, path := "par12", idx := some 22 }, phrase := "§ 12 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par21/incII", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art166, path := "par9", idx := some 18 }, phrase := "§§ 9º e 12 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par21/incII", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art166, path := "par12", idx := some 22 }, phrase := "§§ 9º e 12 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par21/incII", idx := some 37 }, target := { art := BrLaw.Norms.CF88.art166, path := "par3/incIII", idx := some 10 }, phrase := "inciso III do § 3º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par21/incIV", idx := some 39 }, target := { art := BrLaw.Norms.Lei9504_1997.art16_C, path := "", idx := none }, phrase := "art. 16-C" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par21/incV", idx := some 40 }, target := { art := BrLaw.Norms.CF88.art195, path := "", idx := none }, phrase := "art. 195" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par22", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art198, path := "", idx := none }, phrase := "art. 198" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par22", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art212, path := "", idx := none }, phrase := "art. 212" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par22", idx := some 42 }, target := { art := BrLaw.Norms.CF88.art166, path := "par21/incI", idx := some 36 }, phrase := "inciso I do § 21 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par23", idx := some 43 }, target := { art := BrLaw.Norms.CF88.art166, path := "par21", idx := some 35 }, phrase := "§ 21 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par24", idx := some 44 }, target := { art := BrLaw.Norms.CF88.art166, path := "par21/incII", idx := some 37 }, phrase := "inciso II do § 21 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par25", idx := some 45 }, target := { art := BrLaw.Norms.CF88.art239, path := "", idx := none }, phrase := "art. 239" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par25", idx := some 45 }, target := { art := BrLaw.Norms.CF88.art195, path := "", idx := none }, phrase := "caput do art. 195" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par25", idx := some 45 }, target := { art := BrLaw.Norms.CF88.art195, path := "incV", idx := some 7 }, phrase := "inciso V do caput do art. 195" },
+  { citing := { art := BrLaw.Norms.CF88.art166, path := "par25", idx := some 45 }, target := { art := BrLaw.Norms.CF88.art166, path := "par21/incV", idx := some 40 }, phrase := "inciso V do § 21 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art166_A, path := "par1", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art166, path := "par16", idx := some 30 }, phrase := "§ 16 do art. 166" },
   { citing := { art := BrLaw.Norms.CF88.art166_A, path := "par2", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art166_A, path := "incI", idx := some 0 }, phrase := "inciso I do caput deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art166_A, path := "par2/incIII", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art166_A, path := "par5", idx := some 13 }, phrase := "§ 5º deste artigo" },
@@ -282,7 +310,7 @@ def refs_1 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art167, path := "incIV", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art158, path := "", idx := none }, phrase := "arts. 158 e 159" },
   { citing := { art := BrLaw.Norms.CF88.art167, path := "incIV", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art159, path := "", idx := none }, phrase := "arts. 158 e 159" },
   { citing := { art := BrLaw.Norms.CF88.art167, path := "incIV", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art167, path := "par4", idx := some 17 }, phrase := "§ 4º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art167, path := "incVIII", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art165, path := "", idx := none }, phrase := "art. 165" },
+  { citing := { art := BrLaw.Norms.CF88.art167, path := "incVIII", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art165, path := "par5", idx := some 7 }, phrase := "art. 165, § 5º" },
   { citing := { art := BrLaw.Norms.CF88.art167, path := "incXI", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art195, path := "incI", idx := some 0 }, phrase := "art. 195, I" },
   { citing := { art := BrLaw.Norms.CF88.art167, path := "incXI", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art201, path := "", idx := none }, phrase := "art. 201" },
   { citing := { art := BrLaw.Norms.CF88.art167, path := "incXII", idx := some 11 }, target := { art := BrLaw.Norms.CF88.art40, path := "par22", idx := some 28 }, phrase := "§ 22 do art. 40" },
@@ -290,7 +318,12 @@ def refs_1 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art167, path := "par3", idx := some 16 }, target := { art := BrLaw.Norms.CF88.art62, path := "", idx := none }, phrase := "art. 62" },
   { citing := { art := BrLaw.Norms.CF88.art167, path := "par4", idx := some 17 }, target := { art := BrLaw.Norms.CF88.art159, path := "incII", idx := some 7 }, phrase := "inciso II do caput do art. 159" },
   { citing := { art := BrLaw.Norms.CF88.art167, path := "par5", idx := some 18 }, target := { art := BrLaw.Norms.CF88.art167, path := "incVI", idx := some 5 }, phrase := "inciso VI deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.art167, path := "par6", idx := some 19 }, target := { art := BrLaw.Norms.CF88.art167, path := "incIII", idx := some 2 }, phrase := "inciso III do caput deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art167, path := "par6", idx := some 19 }, target := { art := BrLaw.Norms.CF88.art167, path := "incIII", idx := some 2 }, phrase := "inciso III do caput deste artigo" }
+]
+
+theorem refs_1_ok : refs_1.all Ref.ok = true := by decide
+
+def refs_2 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art167, path := "par7", idx := some 20 }, target := { art := BrLaw.Norms.CF88.art7, path := "incIV", idx := some 3 }, phrase := "inciso IV do caput do art. 7º" },
   { citing := { art := BrLaw.Norms.CF88.art167_A, path := "incIV/ali_c", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art37, path := "incIX", idx := some 8 }, phrase := "inciso IX do caput do art. 37" },
   { citing := { art := BrLaw.Norms.CF88.art167_A, path := "incVIII", idx := some 11 }, target := { art := BrLaw.Norms.CF88.art7, path := "incIV", idx := some 3 }, phrase := "inciso IV do caput do art. 7º" },
@@ -317,16 +350,14 @@ def refs_1 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art167_G, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art167_B, path := "", idx := none }, phrase := "art. 167-B" },
   { citing := { art := BrLaw.Norms.CF88.art167_G, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art167_A, path := "", idx := none }, phrase := "art. 167-A" },
   { citing := { art := BrLaw.Norms.CF88.art167_G, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art167_A, path := "", idx := none }, phrase := "caput do art. 167-A" },
-  { citing := { art := BrLaw.Norms.CF88.art167_G, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art167, path := "", idx := none }, phrase := "art. 167" }
-]
-
-theorem refs_1_ok : refs_1.all Ref.ok = true := by decide
-
-def refs_2 : List Ref := [
+  { citing := { art := BrLaw.Norms.CF88.art167_G, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art167, path := "", idx := none }, phrase := "art. 167" },
   { citing := { art := BrLaw.Norms.CF88.art167_G, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art159, path := "incI/ali_c", idx := some 3 }, phrase := "alínea “c” do inciso I do caput do art. 159" },
   { citing := { art := BrLaw.Norms.CF88.art167_G, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art167_A, path := "par6", idx := some 24 }, phrase := "§ 6º do art. 167-A" },
   { citing := { art := BrLaw.Norms.CF88.art168, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art165, path := "par9", idx := some 14 }, phrase := "art. 165, § 9º" },
   { citing := { art := BrLaw.Norms.CF88.art174, path := "par4", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art21, path := "incXXV", idx := some 34 }, phrase := "art. 21, XXV" },
+  { citing := { art := BrLaw.Norms.CF88.art175_A, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art100, path := "", idx := none }, phrase := "art. 100" },
+  { citing := { art := BrLaw.Norms.CF88.art175_A, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art175_A, path := "par2", idx := some 1 }, phrase := "§ 2º deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art175_A, path := "par4", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art167, path := "par4", idx := some 17 }, phrase := "§ 4º do art. 167" },
   { citing := { art := BrLaw.Norms.CF88.art177, path := "incV", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art21, path := "incXXIII", idx := some 28 }, phrase := "inciso XXIII do caput do art. 21" },
   { citing := { art := BrLaw.Norms.CF88.art177, path := "par1", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art177, path := "incI", idx := some 0 }, phrase := "incisos I a IV deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art177, path := "par1", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art177, path := "incII", idx := some 1 }, phrase := "incisos I a IV deste artigo" },
@@ -338,6 +369,12 @@ def refs_2 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art195, path := "par9", idx := some 16 }, target := { art := BrLaw.Norms.CF88.art195, path := "incI", idx := some 0 }, phrase := "inciso I do caput deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art195, path := "par16", idx := some 23 }, target := { art := BrLaw.Norms.CF88.art156_A, path := "par1/incI", idx := some 1 }, phrase := "art. 156-A, § 1º, I" },
   { citing := { art := BrLaw.Norms.CF88.art195, path := "par17", idx := some 24 }, target := { art := BrLaw.Norms.CF88.art239, path := "", idx := none }, phrase := "art. 239" },
+  { citing := { art := BrLaw.Norms.CF88.art195, path := "par20", idx := some 27 }, target := { art := BrLaw.Norms.CF88.art203, path := "incV", idx := some 4 }, phrase := "inciso V do caput do art. 203" },
+  { citing := { art := BrLaw.Norms.CF88.art195, path := "par25", idx := some 32 }, target := { art := BrLaw.Norms.CF88.art195, path := "par20", idx := some 27 }, phrase := "§§ 20 a 24 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art195, path := "par25", idx := some 32 }, target := { art := BrLaw.Norms.CF88.art195, path := "par21", idx := some 28 }, phrase := "§§ 20 a 24 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art195, path := "par25", idx := some 32 }, target := { art := BrLaw.Norms.CF88.art195, path := "par22", idx := some 29 }, phrase := "§§ 20 a 24 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art195, path := "par25", idx := some 32 }, target := { art := BrLaw.Norms.CF88.art195, path := "par23", idx := some 30 }, phrase := "§§ 20 a 24 deste artigo" },
+  { citing := { art := BrLaw.Norms.CF88.art195, path := "par25", idx := some 32 }, target := { art := BrLaw.Norms.CF88.art195, path := "par24", idx := some 31 }, phrase := "§§ 20 a 24 deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.art198, path := "par1", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art195, path := "", idx := none }, phrase := "art. 195" },
   { citing := { art := BrLaw.Norms.CF88.art198, path := "par2/incII", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art155, path := "", idx := none }, phrase := "arts. 155 e 156-A" },
   { citing := { art := BrLaw.Norms.CF88.art198, path := "par2/incII", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art156_A, path := "", idx := none }, phrase := "arts. 155 e 156-A" },
@@ -436,8 +473,13 @@ def refs_2 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.art243, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art5, path := "", idx := none }, phrase := "art. 5º" },
   { citing := { art := BrLaw.Norms.CF88.art244, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art227, path := "par2", idx := some 3 }, phrase := "art. 227, § 2º" },
   { citing := { art := BrLaw.Norms.CF88.art247, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art41, path := "par1/incIII", idx := some 3 }, phrase := "inciso III do § 1º do art. 41" },
-  { citing := { art := BrLaw.Norms.CF88.art247, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art169, path := "par7", idx := some 10 }, phrase := "§ 7º do art. 169" },
-  { citing := { art := BrLaw.Norms.CF88.art248, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 10 }, phrase := "art. 37, XI" },
+  { citing := { art := BrLaw.Norms.CF88.art247, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art169, path := "par7", idx := some 10 }, phrase := "§ 7º do art. 169" }
+]
+
+theorem refs_2_ok : refs_2.all Ref.ok = true := by decide
+
+def refs_3 : List Ref := [
+  { citing := { art := BrLaw.Norms.CF88.art248, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 11 }, phrase := "art. 37, XI" },
   { citing := { art := BrLaw.Norms.CF88.adct_art4, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art16, path := "", idx := none }, phrase := "art. 16" },
   { citing := { art := BrLaw.Norms.CF88.adct_art5, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art16, path := "", idx := none }, phrase := "art. 16" },
   { citing := { art := BrLaw.Norms.CF88.adct_art5, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art77, path := "", idx := none }, phrase := "art. 77" },
@@ -472,12 +514,7 @@ def refs_2 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art44, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art176, path := "par1", idx := some 0 }, phrase := "art. 176, § 1º" },
   { citing := { art := BrLaw.Norms.CF88.adct_art44, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art176, path := "par1", idx := some 0 }, phrase := "art. 176, § 1º" },
   { citing := { art := BrLaw.Norms.CF88.adct_art45, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art177, path := "incII", idx := some 1 }, phrase := "art. 177, II" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art45, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art177, path := "par1", idx := some 5 }, phrase := "art. 177, § 1º" }
-]
-
-theorem refs_2_ok : refs_2.all Ref.ok = true := by decide
-
-def refs_3 : List Ref := [
+  { citing := { art := BrLaw.Norms.CF88.adct_art45, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art177, path := "par1", idx := some 5 }, phrase := "art. 177, § 1º" },
   { citing := { art := BrLaw.Norms.CF88.adct_art52, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art192, path := "", idx := none }, phrase := "art. 192" },
   { citing := { art := BrLaw.Norms.CF88.adct_art54_A, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.adct_art54, path := "", idx := none }, phrase := "art. 54" },
   { citing := { art := BrLaw.Norms.CF88.adct_art56, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art195, path := "incI", idx := some 0 }, phrase := "art. 195, I" },
@@ -489,7 +526,7 @@ def refs_3 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art65, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art220, path := "par4", idx := some 5 }, phrase := "art. 220, § 4º" },
   { citing := { art := BrLaw.Norms.CF88.adct_art70, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art125, path := "par1", idx := some 0 }, phrase := "art. 125, § 1º" },
   { citing := { art := BrLaw.Norms.CF88.adct_art71, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art165, path := "par9/incII", idx := some 16 }, phrase := "inciso II do § 9º do art. 165" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art72, path := "incIII", idx := some 2 }, target := { art := BrLaw.Norms.Lei8212_1991.art22, path := "par1", idx := some 7 }, phrase := "§ 1º do Art. 22" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art72, path := "incIII", idx := some 2 }, target := { art := BrLaw.Norms.Lei8212_1991.art22, path := "par1", idx := some 7 }, phrase := "§ 1º do art. 22" },
   { citing := { art := BrLaw.Norms.CF88.adct_art72, path := "incV", idx := some 4 }, target := { art := BrLaw.Norms.CF88.adct_art72, path := "incIII", idx := some 2 }, phrase := "inciso III deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art72, path := "par5", idx := some 10 }, target := { art := BrLaw.Norms.CF88.adct_art72, path := "incII", idx := some 1 }, phrase := "inciso II deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art73, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art59, path := "incV", idx := some 4 }, phrase := "inciso V do Art. 59" },
@@ -560,7 +597,6 @@ def refs_3 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art92_B, path := "par5", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art149_B, path := "", idx := none }, phrase := "caput do art. 149-B" },
   { citing := { art := BrLaw.Norms.CF88.adct_art93, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art159, path := "incIII", idx := some 8 }, phrase := "art. 159, III" },
   { citing := { art := BrLaw.Norms.CF88.adct_art94, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art146, path := "incIII", idx := some 2 }, phrase := "art. 146, III" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art100, path := "par15", idx := some 19 }, phrase := "§ 15 do art. 100" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art100, path := "", idx := none }, phrase := "art. 100" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par1/incI", idx := some 1 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par2", idx := some 3 }, phrase := "§ 2º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par1/incII", idx := some 2 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par2", idx := some 3 }, phrase := "§ 2º deste artigo" },
@@ -573,7 +609,6 @@ def refs_3 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par6", idx := some 15 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par1", idx := some 0 }, phrase := "§§ 1º e 2º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par6", idx := some 15 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par2", idx := some 3 }, phrase := "§§ 1º e 2º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par9", idx := some 21 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par8/incI", idx := some 18 }, phrase := "inciso I do § 8º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par9/incII", idx := some 23 }, target := { art := BrLaw.Norms.CF88.art100, path := "par9", idx := some 8 }, phrase := "§ 9º do art. 100" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par10", idx := some 31 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par2", idx := some 3 }, phrase := "§§ 2º e 6º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par10", idx := some 31 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par6", idx := some 15 }, phrase := "§§ 2º e 6º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art97, path := "par11", idx := some 39 }, target := { art := BrLaw.Norms.CF88.art100, path := "par3", idx := some 2 }, phrase := "§ 3º do art. 100" },
@@ -593,10 +628,13 @@ def refs_3 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par1/incII", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art201, path := "par9", idx := some 18 }, phrase := "§ 9º do art. 201" },
   { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par2", idx := some 3 }, target := { art := BrLaw.Norms.CF88.adct_art101, path := "par1", idx := some 0 }, phrase := "§ 1º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par2/incIII", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art52, path := "", idx := none }, phrase := "caput do art. 52" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par2/incIII", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art167, path := "incIV", idx := some 3 }, phrase := "inciso IV do caput do art. 167" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par2/incIII", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art167, path := "incIV", idx := some 3 }, phrase := "inciso IV do caput do art. 167" }
+]
+
+theorem refs_3_ok : refs_3.all Ref.ok = true := by decide
+
+def refs_4 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par3", idx := some 10 }, target := { art := BrLaw.Norms.CF88.adct_art101, path := "par2", idx := some 3 }, phrase := "§ 2º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par5", idx := some 12 }, target := { art := BrLaw.Norms.CF88.adct_art97, path := "par8/incIII", idx := some 20 }, phrase := "inciso III do § 8º do art. 97" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par5", idx := some 12 }, target := { art := BrLaw.Norms.CF88.adct_art101, path := "par2/incIII", idx := some 8 }, phrase := "inciso III do § 2º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art101, path := "par6", idx := some 13 }, target := { art := BrLaw.Norms.CF88.art100, path := "", idx := none }, phrase := "art. 100" },
   { citing := { art := BrLaw.Norms.CF88.adct_art102, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.adct_art101, path := "", idx := none }, phrase := "art. 101" },
   { citing := { art := BrLaw.Norms.CF88.adct_art102, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art100, path := "par2", idx := some 1 }, phrase := "§ 2º do art. 100" },
@@ -627,12 +665,7 @@ def refs_3 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par3", idx := some 9 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "par8", idx := some 26 }, phrase := "§§ 7º a 9º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par3", idx := some 9 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "par9", idx := some 27 }, phrase := "§§ 7º a 9º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par3", idx := some 9 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "par1", idx := some 5 }, phrase := "§ 1º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par4", idx := some 10 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "par3", idx := some 9 }, phrase := "§ 3º deste artigo" }
-]
-
-theorem refs_3_ok : refs_3.all Ref.ok = true := by decide
-
-def refs_4 : List Ref := [
+  { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par4", idx := some 10 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "par3", idx := some 9 }, phrase := "§ 3º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par6/incI", idx := some 13 }, target := { art := BrLaw.Norms.CF88.art20, path := "par1", idx := some 11 }, phrase := "§ 1º do art. 20" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par6/incI", idx := some 13 }, target := { art := BrLaw.Norms.CF88.art153, path := "par5", idx := some 21 }, phrase := "§ 5º do art. 153" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107, path := "par6/incI", idx := some 13 }, target := { art := BrLaw.Norms.CF88.art157, path := "", idx := none }, phrase := "art. 157" },
@@ -663,13 +696,6 @@ def refs_4 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "incI", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art6, path := "paru", idx := some 0 }, phrase := "parágrafo único do art. 6º" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "incI", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art194, path := "", idx := none }, phrase := "art. 194" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par2", idx := some 4 }, target := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par8", idx := some 10 }, phrase := "§ 8º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par3", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art100, path := "par11", idx := some 10 }, phrase := "§ 11 do art. 100" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par5", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art100, path := "", idx := none }, phrase := "art. 100" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par5", idx := some 7 }, target := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par3", idx := some 5 }, phrase := "§ 3º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par6", idx := some 8 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "", idx := none }, phrase := "art. 107" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par6", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art100, path := "", idx := none }, phrase := "art. 100" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par6", idx := some 8 }, target := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par3", idx := some 5 }, phrase := "§ 3º deste artigo" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par7", idx := some 9 }, target := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par3", idx := some 5 }, phrase := "§ 3º deste artigo" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par8", idx := some 10 }, target := { art := BrLaw.Norms.CF88.art100, path := "", idx := none }, phrase := "art. 100" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par8/incI", idx := some 11 }, target := { art := BrLaw.Norms.CF88.art100, path := "par3", idx := some 2 }, phrase := "§ 3º do art. 100" },
   { citing := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par8/incIV", idx := some 14 }, target := { art := BrLaw.Norms.CF88.adct_art107_A, path := "par8/incIII", idx := some 13 }, phrase := "inciso III deste parágrafo" },
@@ -705,6 +731,9 @@ def refs_4 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art118, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art6, path := "paru", idx := some 0 }, phrase := "parágrafo único do art. 6º" },
   { citing := { art := BrLaw.Norms.CF88.adct_art118, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art203, path := "incVI", idx := some 5 }, phrase := "inciso VI do caput do art. 203" },
   { citing := { art := BrLaw.Norms.CF88.adct_art119, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art212, path := "", idx := none }, phrase := "caput do art. 212" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art120, path := "paru/incI/ali_b", idx := some 3 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "incI", idx := some 0 }, phrase := "inciso I do caput do art. 107" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art120, path := "paru/incI/ali_c", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art167, path := "incIII", idx := some 2 }, phrase := "inciso III do caput do art. 167" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art120, path := "paru/incII", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art167, path := "par3", idx := some 16 }, phrase := "§ 3º do art. 167" },
   { citing := { art := BrLaw.Norms.CF88.adct_art121, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art239, path := "par2", idx := some 1 }, phrase := "§ 2º do art. 239" },
   { citing := { art := BrLaw.Norms.CF88.adct_art121, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.Lei10406_2002.art1275, path := "incIII", idx := some 2 }, phrase := "inciso III do caput do art. 1.275" },
   { citing := { art := BrLaw.Norms.CF88.adct_art121, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.CF88.adct_art107, path := "par6-B", idx := some 23 }, phrase := "§ 6º-B do art. 107" },
@@ -729,12 +758,16 @@ def refs_4 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art125, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art156_A, path := "", idx := none }, phrase := "art. 156-A" },
   { citing := { art := BrLaw.Norms.CF88.adct_art125, path := "par3/incI", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art156_B, path := "par2/incIII", idx := some 7 }, phrase := "art. 156-B, § 2º, III" },
   { citing := { art := BrLaw.Norms.CF88.adct_art125, path := "par3/incII", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art155, path := "incII", idx := some 1 }, phrase := "art. 155, II" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incI/ali_a", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art195, path := "incV", idx := some 7 }, phrase := "art. 195, V" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incI/ali_b", idx := some 2 }, target := { art := BrLaw.Norms.CF88.art153, path := "incVIII", idx := some 7 }, phrase := "art. 153, VIII" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incII", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art195, path := "incI", idx := some 0 }, phrase := "art. 195, I" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incI", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art195, path := "incV", idx := some 7 }, phrase := "inciso V do caput do art. 195" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incII", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art195, path := "incIV", idx := some 6 }, phrase := "inciso IV do caput do art. 195" },
   { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incII", idx := some 3 }, target := { art := BrLaw.Norms.CF88.art239, path := "", idx := none }, phrase := "art. 239" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incIII", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art153, path := "incIV", idx := some 3 }, phrase := "art. 153, IV" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incIII/ali_b", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art153, path := "incVIII", idx := some 7 }, phrase := "art. 153, VIII" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incIII", idx := some 4 }, target := { art := BrLaw.Norms.CF88.art153, path := "incIV", idx := some 3 }, phrase := "inciso IV do caput do art. 153" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incIII/ali_b", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art153, path := "incVIII", idx := some 7 }, phrase := "inciso VIII do caput do art. 153" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126, path := "incIII/ali_b", idx := some 6 }, target := { art := BrLaw.Norms.CF88.adct_art126_A, path := "incII", idx := some 1 }, phrase := "inciso II do caput do art. 126-A" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126_A, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art153, path := "par6/incVI", idx := some 30 }, phrase := "inciso VI do § 6º do art. 153" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126_A, path := "incI", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art153, path := "incVIII", idx := some 7 }, phrase := "inciso VIII do caput do art. 153" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126_A, path := "incII", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art153, path := "incIV", idx := some 3 }, phrase := "inciso IV do caput do art. 153" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art126_A, path := "incII", idx := some 1 }, target := { art := BrLaw.Norms.CF88.adct_art126, path := "incIII/ali_b", idx := some 6 }, phrase := "alínea 'b' do inciso III do caput do art. 126" },
   { citing := { art := BrLaw.Norms.CF88.adct_art127, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art156_A, path := "", idx := none }, phrase := "art. 156-A" },
   { citing := { art := BrLaw.Norms.CF88.adct_art127, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art195, path := "incV", idx := some 7 }, phrase := "art. 195, V" },
   { citing := { art := BrLaw.Norms.CF88.adct_art128, path := "par2", idx := some 5 }, target := { art := BrLaw.Norms.LC160_2017.art3, path := "", idx := none }, phrase := "art. 3º" },
@@ -750,7 +783,12 @@ def refs_4 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "incII/ali_a", idx := some 5 }, target := { art := BrLaw.Norms.CF88.art155, path := "incII", idx := some 1 }, phrase := "art. 155, II" },
   { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "incII/ali_b", idx := some 6 }, target := { art := BrLaw.Norms.CF88.art155, path := "incII", idx := some 1 }, phrase := "art. 155, II" },
   { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "incII/ali_b", idx := some 6 }, target := { art := BrLaw.Norms.CF88.adct_art136, path := "", idx := none }, phrase := "art. 136" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "incIII", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art156_A, path := "", idx := none }, phrase := "art. 156-A" },
+  { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "incIII", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art156_A, path := "", idx := none }, phrase := "art. 156-A" }
+]
+
+theorem refs_4_ok : refs_4.all Ref.ok = true := by decide
+
+def refs_5 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "incIII", idx := some 7 }, target := { art := BrLaw.Norms.CF88.art156, path := "incIII", idx := some 2 }, phrase := "art. 156, III" },
   { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "par1", idx := some 8 }, target := { art := BrLaw.Norms.CF88.art150, path := "incIII", idx := some 2 }, phrase := "art. 150, III" },
   { citing := { art := BrLaw.Norms.CF88.adct_art130, path := "par3/incI", idx := some 11 }, target := { art := BrLaw.Norms.CF88.art153, path := "incIV", idx := some 3 }, phrase := "art. 153, IV" },
@@ -782,12 +820,7 @@ def refs_4 : List Ref := [
   { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par2/incIII/ali_b", idx := some 13 }, target := { art := BrLaw.Norms.CF88.art158, path := "incIV", idx := some 3 }, phrase := "art. 158, IV" },
   { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par3", idx := some 14 }, target := { art := BrLaw.Norms.CF88.art158, path := "incIV", idx := some 3 }, phrase := "art. 158, IV" },
   { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par4", idx := some 15 }, target := { art := BrLaw.Norms.CF88.adct_art132, path := "", idx := none }, phrase := "art. 132" },
-  { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par4", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art156_A, path := "par5/incI", idx := some 20 }, phrase := "art. 156-A, § 5º, I" }
-]
-
-theorem refs_4_ok : refs_4.all Ref.ok = true := by decide
-
-def refs_5 : List Ref := [
+  { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par4", idx := some 15 }, target := { art := BrLaw.Norms.CF88.art156_A, path := "par5/incI", idx := some 20 }, phrase := "art. 156-A, § 5º, I" },
   { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par5/incI", idx := some 17 }, target := { art := BrLaw.Norms.CF88.art212_A, path := "incII", idx := some 1 }, phrase := "art. 212-A, II" },
   { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par5/incI/ali_a", idx := some 18 }, target := { art := BrLaw.Norms.CF88.art212_A, path := "incII", idx := some 1 }, phrase := "art. 212-A, II" },
   { citing := { art := BrLaw.Norms.CF88.adct_art131, path := "par5/incI/ali_b", idx := some 19 }, target := { art := BrLaw.Norms.CF88.art212_A, path := "incII", idx := some 1 }, phrase := "art. 212-A, II" },

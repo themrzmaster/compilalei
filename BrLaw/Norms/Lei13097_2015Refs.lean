@@ -1,5 +1,6 @@
 import BrLaw.Kernel.Basic
 import BrLaw.Norms.Lei10637_2002
+import BrLaw.Norms.Lei10833_2003
 import BrLaw.Norms.Lei11051_2004
 import BrLaw.Norms.Lei11101_2005
 import BrLaw.Norms.Lei11488_2007
@@ -72,10 +73,12 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Lei13097_2015.art28, path := "par1/incI", idx := some 1 }, target := { art := BrLaw.Norms.Lei13097_2015.art14, path := "", idx := none }, phrase := "art. 14" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art28, path := "par1/incI", idx := some 1 }, target := { art := BrLaw.Norms.Lei13097_2015.art18, path := "", idx := none }, phrase := "art. 18" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art29, path := "", idx := none }, target := { art := BrLaw.Norms.Lei10637_2002.art3, path := "incI", idx := some 0 }, phrase := "inciso I do art. 3º" },
+  { citing := { art := BrLaw.Norms.Lei13097_2015.art29, path := "", idx := none }, target := { art := BrLaw.Norms.Lei10833_2003.art3, path := "incI", idx := some 0 }, phrase := "inciso I do art. 3º" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art29, path := "", idx := none }, target := { art := BrLaw.Norms.Lei13097_2015.art14, path := "", idx := none }, phrase := "art. 14" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art29, path := "", idx := none }, target := { art := BrLaw.Norms.Lei13097_2015.art28, path := "", idx := none }, phrase := "art. 28" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art29, path := "", idx := none }, target := { art := BrLaw.Norms.Lei13097_2015.art30, path := "", idx := none }, phrase := "arts. 30 e 31" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art29, path := "", idx := none }, target := { art := BrLaw.Norms.Lei13097_2015.art31, path := "", idx := none }, phrase := "arts. 30 e 31" },
+  { citing := { art := BrLaw.Norms.Lei13097_2015.art29, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.Lei13097_2015.art29, path := "par1", idx := some 0 }, phrase := "§ 1º deste artigo" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art30, path := "", idx := none }, target := { art := BrLaw.Norms.Lei13097_2015.art14, path := "", idx := none }, phrase := "art. 14" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art30, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.Lei13097_2015.art36, path := "", idx := none }, phrase := "art. 36" },
   { citing := { art := BrLaw.Norms.Lei13097_2015.art30, path := "par3", idx := some 4 }, target := { art := BrLaw.Norms.Lei13097_2015.art14, path := "", idx := none }, phrase := "art. 14" },

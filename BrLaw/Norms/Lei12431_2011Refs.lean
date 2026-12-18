@@ -34,7 +34,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Lei12431_2011.art35, path := "", idx := none }, target := { art := BrLaw.Norms.Lei12431_2011.art34, path := "", idx := none }, phrase := "art. 34" },
   { citing := { art := BrLaw.Norms.Lei12431_2011.art36, path := "par7", idx := some 8 }, target := { art := BrLaw.Norms.Lei12431_2011.art39, path := "par4", idx := some 3 }, phrase := "§ 4º do art. 39" },
   { citing := { art := BrLaw.Norms.Lei12431_2011.art37, path := "", idx := none }, target := { art := BrLaw.Norms.Lei12431_2011.art33, path := "paru", idx := some 0 }, phrase := "parágrafo único do art. 33" },
-  { citing := { art := BrLaw.Norms.Lei12431_2011.art39, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art100, path := "par12", idx := some 16 }, phrase := "§ 12 do art. 100" },
+  { citing := { art := BrLaw.Norms.Lei12431_2011.art39, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art100, path := "par12", idx := some 31 }, phrase := "§ 12 do art. 100" },
   { citing := { art := BrLaw.Norms.Lei12431_2011.art42, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.adct_art78, path := "", idx := none }, phrase := "art. 78" },
   { citing := { art := BrLaw.Norms.Lei12431_2011.art42, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.Lei12431_2011.art39, path := "par4", idx := some 3 }, phrase := "§ 4º do art. 39" },
   { citing := { art := BrLaw.Norms.Lei12431_2011.art43, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.Lei10406_2002.art1097, path := "", idx := none }, phrase := "arts. 1.097 a 1.099" },

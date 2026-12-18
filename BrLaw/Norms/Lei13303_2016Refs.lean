@@ -27,7 +27,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Lei13303_2016.art1, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.LC101_2000.art2, path := "incIII", idx := some 2 }, phrase := "inciso III do art. 2º" },
   { citing := { art := BrLaw.Norms.Lei13303_2016.art1, path := "par5", idx := some 4 }, target := { art := BrLaw.Norms.Lei6404_1976.art279, path := "", idx := none }, phrase := "art. 279" },
   { citing := { art := BrLaw.Norms.Lei13303_2016.art2, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art173, path := "", idx := none }, phrase := "caput do art. 173" },
-  { citing := { art := BrLaw.Norms.Lei13303_2016.art2, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXX", idx := some 22 }, phrase := "inciso XX do art. 37" },
+  { citing := { art := BrLaw.Norms.Lei13303_2016.art2, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art37, path := "incXX", idx := some 23 }, phrase := "inciso XX do art. 37" },
   { citing := { art := BrLaw.Norms.Lei13303_2016.art15, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.Lei6404_1976.art246, path := "", idx := none }, phrase := "art. 246" },
   { citing := { art := BrLaw.Norms.Lei13303_2016.art17, path := "incIII", idx := some 8 }, target := { art := BrLaw.Norms.LC64_1990.art1, path := "incI", idx := some 0 }, phrase := "inciso I do caput do art. 1º" },
   { citing := { art := BrLaw.Norms.Lei13303_2016.art18, path := "", idx := none }, target := { art := BrLaw.Norms.Lei6404_1976.art142, path := "", idx := none }, phrase := "art. 142" },

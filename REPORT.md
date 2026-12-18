@@ -1,32 +1,32 @@
 # lean-br-law — Tier 1 Federal Formal Verification Report
 
-Snapshot fetched: `2026-12-14T00:37:11.849287+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
+Snapshot fetched: `2026-12-18T15:38:50.632542+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
 Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, zero custom axioms).
 
 ## Headline Figures
 
-- **Norms formalized:** 172 flagship Brazilian federal codes & landmark statutes
-- **Total provisions parsed:** 86,439
-- **Cross-references kernel-proved `.vigente`:** 16,816 (of which **2,589 cross-statute**)
-- **Total faults detected:** 603 (**518 kernel-proved** in Lean 4 + 85 mechanical)
-- **Layer 3 statutory definitions kernel-grounded (`BrLaw/Rules/Definitions.lean`):** 643 definitions, **51 cross-statute term collisions**
+- **Norms formalized:** 174 flagship Brazilian federal codes & landmark statutes
+- **Total provisions parsed:** 86,803
+- **Cross-references kernel-proved `.vigente`:** 16,916 (of which **2,629 cross-statute**)
+- **Total faults detected:** 615 (**530 kernel-proved** in Lean 4 + 85 mechanical)
+- **Layer 3 statutory definitions kernel-grounded (`BrLaw/Rules/Definitions.lean`):** 648 definitions, **51 cross-statute term collisions**
 
 ## Fault Breakdown
 
 | Fault Kind | Count | Verification | Description |
 |---|---:|---|---|
-| `refToInactive` | 375 | Kernel-proved | Live `.vigente` provision cites a `.revogado`, `.vetado`, or `.inconstitucional` provision or repealed external statute (Lei 8.666/93, CPC/73, etc.) |
-| `heldUnconstitutional` | 34 | Kernel-proved | Provision held unconstitutional by STF (`ADI`/`ADPF`/`Tema RG`) still printed in compiled code |
+| `refToInactive` | 382 | Kernel-proved | Live `.vigente` provision cites a `.revogado`, `.vetado`, or `.inconstitucional` provision or repealed external statute (Lei 8.666/93, CPC/73, etc.) |
+| `heldUnconstitutional` | 37 | Kernel-proved | Provision held unconstitutional by STF (`ADI`/`ADPF`/`Tema RG`) still printed in compiled code |
 | `parUnicoVsPar1` | 33 | Kernel-proved | Live provision cites `Parágrafo único` after target article was renumbered to `§ 1º` |
-| `danglingRef` | 42 | Kernel-proved | Live provision cites a subdivision that does not exist in target article |
+| `danglingRef` | 43 | Kernel-proved | Live provision cites a subdivision that does not exist in target article |
 | `duplicateDesignation` | 24 | Kernel-proved | Two or more provisions share the exact same canonical LC 95/1998 path |
 | `extinctCurrencyOrIndex` | 85 | Mechanical | Live provision references extinct Brazilian currency/index (`cruzeiros`, `BTN`, `UFIR`, etc.) |
 
-## Corpus Coverage (172 Brazilian Federal Norms)
+## Corpus Coverage (174 Brazilian Federal Norms)
 
 | Norm | URN | Arts/Anexos | Provisions | Vigente | Inactive | Proved Refs | Faults |
 |---|---|---:|---:|---:|---:|---:|---:|
-| **CF/1988** | `urn:lex:br:federal:constituicao:1988-10-05;1988` | 428 | 3,498 | 3,438 | 60 | 783 | 10 |
+| **CF/1988** | `urn:lex:br:federal:constituicao:1988-10-05;1988` | 434 | 3,606 | 3,541 | 65 | 815 | 19 |
 | **LC 214/2025** | `urn:lex:br:federal:lei.complementar:2025-01-16;214` | 604 | 4,314 | 4,255 | 59 | 1,910 | 7 |
 | **LC 227/2026 (CG-IBS)** | `urn:lex:br:federal:lei.complementar:2026-01-13;227` | 182 | 1,360 | 1,359 | 1 | 489 | 1 |
 | **CC/2002** | `urn:lex:br:federal:lei:2002-01-10;10406` | 2,093 | 3,870 | 3,758 | 112 | 272 | 3 |
@@ -64,7 +64,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Custeio da Seguridade (8.212/1991)** | `urn:lex:br:federal:lei:1991-07-24;8212` | 115 | 680 | 551 | 129 | 182 | 9 |
 | **Juizados Especiais (9.099/1995)** | `urn:lex:br:federal:lei:1995-09-26;9099` | 99 | 228 | 227 | 1 | 36 | 0 |
 | **Benefícios Previdenciários (8.213/1991)** | `urn:lex:br:federal:lei:1991-07-24;8213` | 191 | 823 | 726 | 97 | 174 | 7 |
-| **Arcabouço Fiscal (LC 200/2023)** | `urn:lex:br:federal:lei.complementar:2023-08-30;200` | 23 | 110 | 109 | 1 | 113 | 3 |
+| **Arcabouço Fiscal (LC 200/2023)** | `urn:lex:br:federal:lei.complementar:2023-08-30;200` | 23 | 110 | 109 | 1 | 112 | 4 |
 | **Estatuto dos Servidores (8.112/1990)** | `urn:lex:br:federal:lei:1990-12-11;8112` | 263 | 862 | 805 | 57 | 111 | 8 |
 | **Direitos Autorais (9.610/1998)** | `urn:lex:br:federal:lei:1998-02-19;9610` | 123 | 381 | 378 | 3 | 42 | 0 |
 | **Direito Financeiro (4.320/1964)** | `urn:lex:br:federal:lei:1964-03-17;4320` | 116 | 283 | 282 | 1 | 10 | 0 |
@@ -74,7 +74,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Lei Orgânica da Saúde / SUS (8.080/1990)** | `urn:lex:br:federal:lei:1990-09-19;8080` | 93 | 389 | 355 | 34 | 17 | 1 |
 | **Mercado de Valores / CVM (6.385/1976)** | `urn:lex:br:federal:lei:1976-12-07;6385` | 43 | 270 | 262 | 8 | 41 | 0 |
 | **Sistema Financeiro Nacional (4.595/1964)** | `urn:lex:br:federal:lei:1964-12-31;4595` | 65 | 274 | 237 | 37 | 37 | 4 |
-| **Crimes Ambientais (9.605/1998)** | `urn:lex:br:federal:lei:1998-02-12;9605` | 87 | 293 | 277 | 16 | 8 | 0 |
+| **Crimes Ambientais (9.605/1998)** | `urn:lex:br:federal:lei:1998-02-12;9605` | 88 | 313 | 292 | 21 | 11 | 0 |
 | **Execução Fiscal (6.830/1980)** | `urn:lex:br:federal:lei:1980-09-22;6830` | 42 | 163 | 161 | 2 | 13 | 0 |
 | **Propriedade Industrial (9.279/1996)** | `urn:lex:br:federal:lei:1996-05-14;9279` | 248 | 632 | 626 | 6 | 120 | 0 |
 | **Crimes contra Ordem Tributária (8.137/1990)** | `urn:lex:br:federal:lei:1990-12-27;8137` | 24 | 78 | 61 | 17 | 13 | 6 |
@@ -88,7 +88,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Lei de Acesso à Informação (12.527/2011)** | `urn:lex:br:federal:lei:2011-11-18;12527` | 49 | 244 | 231 | 13 | 18 | 4 |
 | **Vigilância Sanitária / ANVISA (9.782/1999)** | `urn:lex:br:federal:lei:1999-01-26;9782` | 52 | 194 | 181 | 13 | 40 | 1 |
 | **Estatuto da Cidade (10.257/2001)** | `urn:lex:br:federal:lei:2001-07-10;10257` | 62 | 299 | 287 | 12 | 40 | 0 |
-| **Estatuto da Pessoa Idosa (10.741/2003)** | `urn:lex:br:federal:lei:2003-10-01;10741` | 118 | 317 | 316 | 1 | 11 | 0 |
+| **Estatuto da Pessoa Idosa (10.741/2003)** | `urn:lex:br:federal:lei:2003-10-01;10741` | 118 | 318 | 317 | 1 | 11 | 0 |
 | **Lei do Inquilinato (8.245/1991)** | `urn:lex:br:federal:lei:1991-10-18;8245` | 91 | 325 | 319 | 6 | 52 | 0 |
 | **Estatuto da Pessoa com Deficiência (13.146/2015)** | `urn:lex:br:federal:lei:2015-07-06;13146` | 130 | 427 | 422 | 5 | 64 | 0 |
 | **Lei do Petróleo / ANP (9.478/1997)** | `urn:lex:br:federal:lei:1997-08-06;9478` | 109 | 541 | 507 | 34 | 133 | 1 |
@@ -159,7 +159,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Lei 12.350/2010** | `urn:lex:br:federal:lei:2010-12-20;12350` | 68 | 355 | 349 | 6 | 97 | 3 |
 | **Lei 12.598/2012** | `urn:lex:br:federal:lei:2012-03-21;12598` | 23 | 126 | 126 | 0 | 28 | 1 |
 | **Lei 12.599/2012** | `urn:lex:br:federal:lei:2012-03-23;12599` | 27 | 102 | 97 | 5 | 8 | 1 |
-| **Lei 13.097/2015** | `urn:lex:br:federal:lei:2015-01-19;13097` | 173 | 395 | 345 | 50 | 121 | 8 |
+| **Lei 13.097/2015** | `urn:lex:br:federal:lei:2015-01-19;13097` | 173 | 397 | 347 | 50 | 123 | 7 |
 | **Lei 12.715/2012** | `urn:lex:br:federal:lei:2012-09-17;12715` | 83 | 317 | 297 | 20 | 84 | 6 |
 | **Lei 13.586/2017** | `urn:lex:br:federal:lei:2017-12-28;13586` | 11 | 73 | 70 | 3 | 34 | 0 |
 | **Lei 12.546/2011** | `urn:lex:br:federal:lei:2011-12-14;12546` | 61 | 309 | 245 | 64 | 215 | 14 |
@@ -185,7 +185,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Decreto 6.759/2009 (Regulamento Aduaneiro)** | `urn:lex:br:federal:decreto:2009-02-05;6759` | 861 | 3,070 | 3,002 | 68 | 520 | 4 |
 | **Decreto 8.726/2016 (Regulamento das OSCs)** | `urn:lex:br:federal:decreto:2016-04-27;8726` | 102 | 598 | 564 | 34 | 95 | 2 |
 | **Decreto 7.212/2010 (RIPI — Regulamento do IPI)** | `urn:lex:br:federal:decreto:2010-06-15;7212` | 656 | 2,672 | 2,583 | 89 | 563 | 11 |
-| **Decreto 6.514/2008 (Infrações Ambientais)** | `urn:lex:br:federal:decreto:2008-07-22;6514` | 183 | 626 | 580 | 46 | 71 | 6 |
+| **Decreto 6.514/2008 (Infrações Ambientais)** | `urn:lex:br:federal:decreto:2008-07-22;6514` | 183 | 626 | 580 | 46 | 70 | 7 |
 | **Decreto 8.945/2016 (Regulamento da Lei das Estatais)** | `urn:lex:br:federal:decreto:2016-12-27;8945` | 79 | 427 | 426 | 1 | 39 | 0 |
 | **Decreto 70.235/1972 (PAF — Processo Administrativo Fiscal)** | `urn:lex:br:federal:decreto:1972-03-06;70235` | 76 | 266 | 240 | 26 | 32 | 0 |
 | **Decreto 10.543/2020 (Assinaturas Eletrônicas)** | `urn:lex:br:federal:decreto:2020-11-13;10543` | 15 | 81 | 80 | 1 | 3 | 0 |
@@ -198,7 +198,9 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Decreto 10.411/2020 (Análise de Impacto Regulatório)** | `urn:lex:br:federal:decreto:2020-06-30;10411` | 25 | 139 | 137 | 2 | 16 | 0 |
 | **LC 235/2026** | `urn:lex:br:federal:lei.complementar:2026-08-27;235` | 17 | 92 | 92 | 0 | 26 | 0 |
 | **LC 229/2026** | `urn:lex:br:federal:lei.complementar:2026-03-30;229` | 4 | 4 | 4 | 0 | 8 | 0 |
-| **Total** | | **21,615** | **86,439** | **82,510** | **3,929** | **16,816** | **603** |
+| **Lei 15.588/2026** | `urn:lex:br:federal:lei:2026-12-15;15588` | 46 | 230 | 230 | 0 | 65 | 2 |
+| **Lei 15.587/2026** | `urn:lex:br:federal:lei:2026-12-15;15587` | 3 | 3 | 3 | 0 | 0 | 0 |
+| **Total** | | **21,671** | **86,803** | **82,864** | **3,939** | **16,916** | **615** |
 
 ## Cross-Statute Legal Definition Collisions (Layer 3)
 
@@ -261,42 +263,42 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | # | Kind | Citing | Target | Detail |
 |---:|---|---|---|---|
 | 1 | `heldUnconstitutional` | `cf88:art100/par10` | `cf88:art100/par10` | Held wholly unconstitutional by STF (ADIN nº 4.357) while still printed in compiled code: (Parágrafo acrescido pela Emenda Constitucional nº |
-| 2 | `heldUnconstitutional` | `cf88:adct/art120` | `cf88:adct/art120` | Held wholly unconstitutional by STF (ADI nº 7.212) while still printed in compiled code: (Artigo acrescido pela Emenda Constitucional nº 123 |
-| 3 | `heldUnconstitutional` | `dl3689_1941:art3-D` | `dl3689_1941:art3-D` | Held wholly unconstitutional by STF (ADIs nºs 6.298, 6.299, 6.300 e 6.305) while still printed in compiled code: (“Caput” do artigo declarad |
-| 4 | `heldUnconstitutional` | `dl3689_1941:art157/par5` | `dl3689_1941:art157/par5` | Held wholly unconstitutional by STF (ADIs nºs 6.298, 6.299, 6.300 e 6.305) while still printed in compiled code: (Parágrafo acrescido pela L |
-| 5 | `heldUnconstitutionalPartial` | `dl5452_1943:art235-C/par1` | `dl5452_1943:art235-C/par1` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.322) while still printed in compiled code: (Primitivo § 2º acresci |
-| 6 | `heldUnconstitutionalPartial` | `dl5452_1943:art235-C/par8` | `dl5452_1943:art235-C/par8` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pe |
-| 7 | `heldUnconstitutional` | `dl5452_1943:art235-C/par9` | `dl5452_1943:art235-C/par9` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 12.619, de 30/4/20 |
-| 8 | `heldUnconstitutional` | `dl5452_1943:art235-D/par1` | `dl5452_1943:art235-D/par1` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.103, de 2/3/201 |
-| 9 | `heldUnconstitutional` | `dl5452_1943:art235-D/par2` | `dl5452_1943:art235-D/par2` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.103, de 2/3/201 |
-| 10 | `heldUnconstitutional` | `dl5452_1943:art235-D/par5` | `dl5452_1943:art235-D/par5` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.103, de 2/3/201 |
-| 11 | `heldUnconstitutional` | `dl5452_1943:art235-E/incIII` | `dl5452_1943:art235-E/incIII` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Inciso acrescido pela Lei nº 13.103, de 2/3/2015,  |
-| 12 | `heldUnconstitutional` | `dl5452_1943:art702/incI/ali_f` | `dl5452_1943:art702/incI/ali_f` | Held wholly unconstitutional by STF (ADI nº 6.188) while still printed in compiled code: (Alínea acrescida pelo Decreto-Lei nº 8.737, de 19/ |
-| 13 | `heldUnconstitutional` | `dl5452_1943:art702/par3` | `dl5452_1943:art702/par3` | Held wholly unconstitutional by STF (ADI nº 6.188) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.467, de 13/7/20 |
-| 14 | `heldUnconstitutional` | `dl5452_1943:art702/par4` | `dl5452_1943:art702/par4` | Held wholly unconstitutional by STF (ADI nº 6.188) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.467, de 13/7/20 |
-| 15 | `heldUnconstitutional` | `dl5452_1943:art790-B` | `dl5452_1943:art790-B` | Held wholly unconstitutional by STF (ADI nº 5.766) while still printed in compiled code: (“Caput” do artigo acrescido pela Lei nº 10.537, de |
-| 16 | `heldUnconstitutional` | `lc101_2000:art9/par3` | `lc101_2000:art9/par3` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (Parágrafo declarado inconstitucional, em controle  |
-| 17 | `heldUnconstitutional` | `lc101_2000:art23/par2` | `lc101_2000:art23/par2` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (Parágrafo declarado inconstitucional, em controle  |
-| 18 | `heldUnconstitutional` | `lc101_2000:art56` | `lc101_2000:art56` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (“Caput” do artigo declarado inconstitucional, em c |
-| 19 | `heldUnconstitutional` | `lc101_2000:art57` | `lc101_2000:art57` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (“Caput” do artigo declarado inconstitucional, em c |
-| 20 | `heldUnconstitutional` | `lei10406_2002:art1790` | `lei10406_2002:art1790` | Held wholly unconstitutional by STF (RE 878.694 / RE 646.721 (Tema 809)) while still printed in compiled code: STF declared unconstitutional |
-| 21 | `heldUnconstitutional` | `lei10826_2003:art6/incIV` | `lei10826_2003:art6/incIV` | Held wholly unconstitutional by STF (ADC nº 38/2015) while still printed in compiled code: (Inciso com redação dada pela Medida Provisória n |
-| 22 | `heldUnconstitutional` | `lei10826_2003:art14/paru` | `lei10826_2003:art14/paru` | Held wholly unconstitutional by STF (ADIn nº 3.112-1) while still printed in compiled code: (Parágrafo único declarado inconstitucional, em  |
-| 23 | `heldUnconstitutional` | `lei10826_2003:art15/paru` | `lei10826_2003:art15/paru` | Held wholly unconstitutional by STF (ADIn nº 3.112-1) while still printed in compiled code: (Parágrafo único declarado inconstitucional, em  |
-| 24 | `heldUnconstitutional` | `lei10826_2003:art21` | `lei10826_2003:art21` | Held wholly unconstitutional by STF (ADIn nº 3.112-1) while still printed in compiled code: (Artigo declarado inconstitucional, em controle  |
-| 25 | `heldUnconstitutional` | `lei13105_2015:art144/incVIII` | `lei13105_2015:art144/incVIII` | Held wholly unconstitutional by STF (ADI nº 5.953) while still printed in compiled code: (Inciso declarado inconstitucional, em controle con |
-| 26 | `heldUnconstitutionalPartial` | `lei13105_2015:art535/par3/incII` | `lei13105_2015:art535/par3/incII` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.492/2016) while still printed in compiled code: (Expressão “de ban |
-| 27 | `heldUnconstitutionalPartial` | `lei13105_2015:art840/incI` | `lei13105_2015:art840/incI` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.492/2016) while still printed in compiled code: (Expressão “na fal |
-| 28 | `heldUnconstitutional` | `lei4737_1965:art111` | `lei4737_1965:art111` | Held wholly unconstitutional by STF (ADIs nºs 7.228, 7.263 e 7.325) while still printed in compiled code: (Artigo com redação dada pela Lei  |
-| 29 | `heldUnconstitutionalPartial` | `lei8069_1990:art247/par2` | `lei8069_1990:art247/par2` | Partially held unconstitutional (expression struck down) by STF (ADIN nº 869-2) while still printed in compiled code: (Expressão "ou a suspe |
-| 30 | `heldUnconstitutional` | `lei8112_1990:art137/paru` | `lei8112_1990:art137/paru` | Held wholly unconstitutional by STF (ADI nº 2.975) while still printed in compiled code: (Parágrafo declarado inconstitucional, em controle  |
-| 31 | `heldUnconstitutional` | `lei9096_1995:art11-A/par3/incIII` | `lei9096_1995:art11-A/par3/incIII` | Held wholly unconstitutional by STF (ADI nº 7.021) while still printed in compiled code: (Inciso declarado inconstitucional, em controle con |
-| 32 | `heldUnconstitutionalPartial` | `lei9096_1995:art38/incIII` | `lei9096_1995:art38/incIII` | Partially held unconstitutional (expression struck down) by STF (ADIN 4.650) while still printed in compiled code: (Expressão “ou pessoa jur |
-| 33 | `heldUnconstitutionalPartial` | `lei9096_1995:art39` | `lei9096_1995:art39` | Partially held unconstitutional (expression struck down) by STF (ADIN 4.650) while still printed in compiled code: (Expressão “e jurídicas”  |
-| 34 | `heldUnconstitutionalPartial` | `lei9096_1995:art39/par5` | `lei9096_1995:art39/par5` | Partially held unconstitutional (expression struck down) by STF (ADIN 4.650) while still printed in compiled code: (Parágrafo acrescido pela |
-| 35 | `heldUnconstitutionalPartial` | `lei9096_1995:art41` | `lei9096_1995:art41` | Partially held unconstitutional (expression struck down) by STF (ADIN nº 1.351-3) while still printed in compiled code: (Expressão “obedecen |
-| 36 | `heldUnconstitutional` | `lei9096_1995:art44/par5-A` | `lei9096_1995:art44/par5-A` | Held wholly unconstitutional by STF (ADI nº 5.617) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.165, de 29/9/20 |
-| 37 | `heldUnconstitutional` | `lei9096_1995:art44/par7` | `lei9096_1995:art44/par7` | Held wholly unconstitutional by STF (ADI nº 5.617) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.165, de 29/9/20 |
-| 38 | `heldUnconstitutional` | `lei9430_1996:art74/par17` | `lei9430_1996:art74/par17` | Held wholly unconstitutional by STF (ADI nº 4.905) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 12.249, de 11/6/20 |
-| 39 | `heldUnconstitutional` | `lei9472_1997:art19/incXV` | `lei9472_1997:art19/incXV` | Held wholly unconstitutional by STF (ADI nº 1.668/1997) while still printed in compiled code: (Inciso declarado inconstitucional, em control |
-| 40 | `heldUnconstitutionalPartial` | `lei9472_1997:art55` | `lei9472_1997:art55` | Partially held unconstitutional (expression struck down) by STF (ADI nº 1.668/1997) while still printed in compiled code: (Expressão "serão  |
+| 2 | `heldUnconstitutional` | `cf88:art100/par15` | `cf88:art100/par15` | Held wholly unconstitutional by STF (ADIs nºs 4.357 e 4.425) while still printed in compiled code: (Parágrafo acrescido pela Emenda Constitu |
+| 3 | `heldUnconstitutional` | `cf88:adct/art78/par4` | `cf88:adct/art78/par4` | Held wholly unconstitutional by STF (ADI nº 2.356) while still printed in compiled code: (Artigo acrescido pela Emenda Constitucional nº 30, |
+| 4 | `heldUnconstitutionalPartial` | `cf88:adct/art97/par1/incII` | `cf88:adct/art97/par1/incII` | Partially held unconstitutional (expression struck down) by STF (ADIs nºs 4.357 e 4.425) while still printed in compiled code: (Parágrafo ac |
+| 5 | `heldUnconstitutional` | `cf88:adct/art97/par12/incII` | `cf88:adct/art97/par12/incII` | Held wholly unconstitutional by STF (ADIs nºs 4.357 e 4.425) while still printed in compiled code: (Parágrafo acrescido pela Emenda Constitu |
+| 6 | `heldUnconstitutional` | `cf88:adct/art120/paru/incIII/ali_b` | `cf88:adct/art120/paru/incIII/ali_b` | Held wholly unconstitutional by STF (ADI nº 7.212) while still printed in compiled code: (Artigo acrescido pela Emenda Constitucional nº 123 |
+| 7 | `heldUnconstitutional` | `dl3689_1941:art3-D` | `dl3689_1941:art3-D` | Held wholly unconstitutional by STF (ADIs nºs 6.298, 6.299, 6.300 e 6.305) while still printed in compiled code: (“Caput” do artigo declarad |
+| 8 | `heldUnconstitutional` | `dl3689_1941:art157/par5` | `dl3689_1941:art157/par5` | Held wholly unconstitutional by STF (ADIs nºs 6.298, 6.299, 6.300 e 6.305) while still printed in compiled code: (Parágrafo acrescido pela L |
+| 9 | `heldUnconstitutionalPartial` | `dl5452_1943:art235-C/par1` | `dl5452_1943:art235-C/par1` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.322) while still printed in compiled code: (Primitivo § 2º acresci |
+| 10 | `heldUnconstitutionalPartial` | `dl5452_1943:art235-C/par8` | `dl5452_1943:art235-C/par8` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pe |
+| 11 | `heldUnconstitutional` | `dl5452_1943:art235-C/par9` | `dl5452_1943:art235-C/par9` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 12.619, de 30/4/20 |
+| 12 | `heldUnconstitutional` | `dl5452_1943:art235-D/par1` | `dl5452_1943:art235-D/par1` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.103, de 2/3/201 |
+| 13 | `heldUnconstitutional` | `dl5452_1943:art235-D/par2` | `dl5452_1943:art235-D/par2` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.103, de 2/3/201 |
+| 14 | `heldUnconstitutional` | `dl5452_1943:art235-D/par5` | `dl5452_1943:art235-D/par5` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.103, de 2/3/201 |
+| 15 | `heldUnconstitutional` | `dl5452_1943:art235-E/incIII` | `dl5452_1943:art235-E/incIII` | Held wholly unconstitutional by STF (ADI nº 5.322) while still printed in compiled code: (Inciso acrescido pela Lei nº 13.103, de 2/3/2015,  |
+| 16 | `heldUnconstitutional` | `dl5452_1943:art702/incI/ali_f` | `dl5452_1943:art702/incI/ali_f` | Held wholly unconstitutional by STF (ADI nº 6.188) while still printed in compiled code: (Alínea acrescida pelo Decreto-Lei nº 8.737, de 19/ |
+| 17 | `heldUnconstitutional` | `dl5452_1943:art702/par3` | `dl5452_1943:art702/par3` | Held wholly unconstitutional by STF (ADI nº 6.188) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.467, de 13/7/20 |
+| 18 | `heldUnconstitutional` | `dl5452_1943:art702/par4` | `dl5452_1943:art702/par4` | Held wholly unconstitutional by STF (ADI nº 6.188) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.467, de 13/7/20 |
+| 19 | `heldUnconstitutional` | `dl5452_1943:art790-B` | `dl5452_1943:art790-B` | Held wholly unconstitutional by STF (ADI nº 5.766) while still printed in compiled code: (“Caput” do artigo acrescido pela Lei nº 10.537, de |
+| 20 | `heldUnconstitutional` | `lc101_2000:art9/par3` | `lc101_2000:art9/par3` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (Parágrafo declarado inconstitucional, em controle  |
+| 21 | `heldUnconstitutional` | `lc101_2000:art23/par2` | `lc101_2000:art23/par2` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (Parágrafo declarado inconstitucional, em controle  |
+| 22 | `heldUnconstitutional` | `lc101_2000:art56` | `lc101_2000:art56` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (“Caput” do artigo declarado inconstitucional, em c |
+| 23 | `heldUnconstitutional` | `lc101_2000:art57` | `lc101_2000:art57` | Held wholly unconstitutional by STF (ADI nº 2.238) while still printed in compiled code: (“Caput” do artigo declarado inconstitucional, em c |
+| 24 | `heldUnconstitutional` | `lei10406_2002:art1790` | `lei10406_2002:art1790` | Held wholly unconstitutional by STF (RE 878.694 / RE 646.721 (Tema 809)) while still printed in compiled code: STF declared unconstitutional |
+| 25 | `heldUnconstitutional` | `lei10826_2003:art6/incIV` | `lei10826_2003:art6/incIV` | Held wholly unconstitutional by STF (ADC nº 38/2015) while still printed in compiled code: (Inciso com redação dada pela Medida Provisória n |
+| 26 | `heldUnconstitutional` | `lei10826_2003:art14/paru` | `lei10826_2003:art14/paru` | Held wholly unconstitutional by STF (ADIn nº 3.112-1) while still printed in compiled code: (Parágrafo único declarado inconstitucional, em  |
+| 27 | `heldUnconstitutional` | `lei10826_2003:art15/paru` | `lei10826_2003:art15/paru` | Held wholly unconstitutional by STF (ADIn nº 3.112-1) while still printed in compiled code: (Parágrafo único declarado inconstitucional, em  |
+| 28 | `heldUnconstitutional` | `lei10826_2003:art21` | `lei10826_2003:art21` | Held wholly unconstitutional by STF (ADIn nº 3.112-1) while still printed in compiled code: (Artigo declarado inconstitucional, em controle  |
+| 29 | `heldUnconstitutional` | `lei13105_2015:art144/incVIII` | `lei13105_2015:art144/incVIII` | Held wholly unconstitutional by STF (ADI nº 5.953) while still printed in compiled code: (Inciso declarado inconstitucional, em controle con |
+| 30 | `heldUnconstitutionalPartial` | `lei13105_2015:art535/par3/incII` | `lei13105_2015:art535/par3/incII` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.492/2016) while still printed in compiled code: (Expressão “de ban |
+| 31 | `heldUnconstitutionalPartial` | `lei13105_2015:art840/incI` | `lei13105_2015:art840/incI` | Partially held unconstitutional (expression struck down) by STF (ADI nº 5.492/2016) while still printed in compiled code: (Expressão “na fal |
+| 32 | `heldUnconstitutional` | `lei4737_1965:art111` | `lei4737_1965:art111` | Held wholly unconstitutional by STF (ADIs nºs 7.228, 7.263 e 7.325) while still printed in compiled code: (Artigo com redação dada pela Lei  |
+| 33 | `heldUnconstitutionalPartial` | `lei8069_1990:art247/par2` | `lei8069_1990:art247/par2` | Partially held unconstitutional (expression struck down) by STF (ADIN nº 869-2) while still printed in compiled code: (Expressão "ou a suspe |
+| 34 | `heldUnconstitutional` | `lei8112_1990:art137/paru` | `lei8112_1990:art137/paru` | Held wholly unconstitutional by STF (ADI nº 2.975) while still printed in compiled code: (Parágrafo declarado inconstitucional, em controle  |
+| 35 | `heldUnconstitutional` | `lei9096_1995:art11-A/par3/incIII` | `lei9096_1995:art11-A/par3/incIII` | Held wholly unconstitutional by STF (ADI nº 7.021) while still printed in compiled code: (Inciso declarado inconstitucional, em controle con |
+| 36 | `heldUnconstitutionalPartial` | `lei9096_1995:art38/incIII` | `lei9096_1995:art38/incIII` | Partially held unconstitutional (expression struck down) by STF (ADIN 4.650) while still printed in compiled code: (Expressão “ou pessoa jur |
+| 37 | `heldUnconstitutionalPartial` | `lei9096_1995:art39` | `lei9096_1995:art39` | Partially held unconstitutional (expression struck down) by STF (ADIN 4.650) while still printed in compiled code: (Expressão “e jurídicas”  |
+| 38 | `heldUnconstitutionalPartial` | `lei9096_1995:art39/par5` | `lei9096_1995:art39/par5` | Partially held unconstitutional (expression struck down) by STF (ADIN 4.650) while still printed in compiled code: (Parágrafo acrescido pela |
+| 39 | `heldUnconstitutionalPartial` | `lei9096_1995:art41` | `lei9096_1995:art41` | Partially held unconstitutional (expression struck down) by STF (ADIN nº 1.351-3) while still printed in compiled code: (Expressão “obedecen |
+| 40 | `heldUnconstitutional` | `lei9096_1995:art44/par5-A` | `lei9096_1995:art44/par5-A` | Held wholly unconstitutional by STF (ADI nº 5.617) while still printed in compiled code: (Parágrafo acrescido pela Lei nº 13.165, de 29/9/20 |

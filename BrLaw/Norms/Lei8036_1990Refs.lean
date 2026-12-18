@@ -57,7 +57,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Lei8036_1990.art15, path := "par6", idx := some 5 }, target := { art := BrLaw.Norms.Lei8212_1991.art28, path := "par9", idx := some 15 }, phrase := "§ 9º do art. 28" },
   { citing := { art := BrLaw.Norms.Lei8036_1990.art18, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.DL5452_1943.art477, path := "", idx := none }, phrase := "art. 477" },
   { citing := { art := BrLaw.Norms.Lei8036_1990.art19, path := "", idx := none }, target := { art := BrLaw.Norms.Lei8036_1990.art14, path := "", idx := none }, phrase := "art. 14" },
-  { citing := { art := BrLaw.Norms.Lei8036_1990.art19_A, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par2", idx := some 26 }, phrase := "art. 37, § 2º" },
+  { citing := { art := BrLaw.Norms.Lei8036_1990.art19_A, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par2", idx := some 27 }, phrase := "art. 37, § 2º" },
   { citing := { art := BrLaw.Norms.Lei8036_1990.art20, path := "incI-A", idx := some 1 }, target := { art := BrLaw.Norms.DL5452_1943.art484_A, path := "", idx := none }, phrase := "art. 484-A" },
   { citing := { art := BrLaw.Norms.Lei8036_1990.art20, path := "incII", idx := some 2 }, target := { art := BrLaw.Norms.Lei8036_1990.art19_A, path := "", idx := none }, phrase := "art. 19-A" },
   { citing := { art := BrLaw.Norms.Lei8036_1990.art20, path := "incXVII", idx := some 25 }, target := { art := BrLaw.Norms.Lei8036_1990.art5, path := "incXIII/ali_i", idx := some 21 }, phrase := "alínea i do inciso XIII do art. 5º" },

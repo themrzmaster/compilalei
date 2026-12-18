@@ -2637,6 +2637,38 @@
       "camara_html_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-229-30-marco-2026-798894-normaatualizada-pl.html",
       "source_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-229-30-marco-2026-798894-normaatualizada-pl.html",
       "aliases": []
+    },
+    {
+      "slug": "lei15588_2026",
+      "lean_module": "Lei15588_2026",
+      "kind": "lei",
+      "number": "15588",
+      "year": 2026,
+      "enacted": "2026-12-15",
+      "status": "vigente",
+      "urn": "urn:lex:br:federal:lei:2026-12-15;15588",
+      "short_name": "Lei 15.588/2026",
+      "title": "Lei nº 15.588 de 15/12/2026: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+      "senado_id": "44661902",
+      "camara_html_url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15588-15-dezembro-2026-800522-normaatualizada-pl.html",
+      "source_url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15588-15-dezembro-2026-800522-normaatualizada-pl.html",
+      "aliases": []
+    },
+    {
+      "slug": "lei15587_2026",
+      "lean_module": "Lei15587_2026",
+      "kind": "lei",
+      "number": "15587",
+      "year": 2026,
+      "enacted": "2026-12-15",
+      "status": "vigente",
+      "urn": "urn:lex:br:federal:lei:2026-12-15;15587",
+      "short_name": "Lei 15.587/2026",
+      "title": "Lei nº 15.587 de 15/12/2026: Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), para tipificar o crime de tráfico de animais silvestres e aumentar penas de crimes nela previstos.",
+      "senado_id": "44661865",
+      "camara_html_url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15587-15-dezembro-2026-800521-normaatualizada-pl.html",
+      "source_url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15587-15-dezembro-2026-800521-normaatualizada-pl.html",
+      "aliases": []
     }
   ],
   "known_inactive_norms": [

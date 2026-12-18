@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of Crimes Ambientais (9.605/1998) (urn:lex:br:federal:lei:1998-02-12;9605).
-    Articles/Annexes: 87, total provisions: 293. -/
+    Articles/Annexes: 88, total provisions: 313. -/
 
 namespace BrLaw.Norms.Lei9605_1998
 
@@ -198,8 +198,8 @@ def art29 : Art :=
       ("par1", .vigente),
       ("par1/incI", .vigente),
       ("par1/incII", .vigente),
-      ("par1/incIII", .vigente),
-      ("par2", .vigente),
+      ("par1/incIII", .revogado),
+      ("par2", .revogado),
       ("par3", .vigente),
       ("par4", .vigente),
       ("par4/incI", .vigente),
@@ -209,7 +209,27 @@ def art29 : Art :=
       ("par4/incV", .vigente),
       ("par4/incVI", .vigente),
       ("par5", .vigente),
-      ("par6", .vigente)
+      ("par6", .vigente),
+      ("par7", .vigente)
+    ] }
+
+def art29_A : Art :=
+  { norma := "lei9605_1998", urn := "urn:lex:br:federal:lei:1998-02-12;9605", kind := .lei, id := "art29-A", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente),
+      ("par2/incI", .vigente),
+      ("par2/incII", .vigente),
+      ("par2/incIII", .vigente),
+      ("par2/incIV", .vigente),
+      ("par2/incV", .vigente),
+      ("par2/incVI", .vigente),
+      ("par2/incVII", .vigente),
+      ("par2/incVIII", .vigente),
+      ("par2/incIX", .vigente),
+      ("par2/incX", .vigente),
+      ("par3", .vigente),
+      ("par4", .vetado)
     ] }
 
 def art30 : Art :=
@@ -217,7 +237,7 @@ def art30 : Art :=
     subs := [] }
 
 def art31 : Art :=
-  { norma := "lei9605_1998", urn := "urn:lex:br:federal:lei:1998-02-12;9605", kind := .lei, id := "art31", status := .vigente,
+  { norma := "lei9605_1998", urn := "urn:lex:br:federal:lei:1998-02-12;9605", kind := .lei, id := "art31", status := .revogado,
     subs := [] }
 
 def art32 : Art :=
@@ -227,7 +247,11 @@ def art32 : Art :=
       ("par1-A", .vigente),
       ("par1-B", .vigente),
       ("par1-C", .vigente),
-      ("par2", .vigente)
+      ("par1-D", .vigente),
+      ("par1-E", .vigente),
+      ("par2", .vigente),
+      ("par3", .vigente),
+      ("par4", .vetado)
     ] }
 
 def art33 : Art :=

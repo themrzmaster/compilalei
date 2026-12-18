@@ -105,7 +105,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Lei8112_1990.art203, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.Lei8112_1990.art203, path := "par2", idx := some 1 }, phrase := "§ 2º deste artigo" },
   { citing := { art := BrLaw.Norms.Lei8112_1990.art205, path := "", idx := none }, target := { art := BrLaw.Norms.Lei8112_1990.art186, path := "par1", idx := some 7 }, phrase := "art. 186, § 1º" },
   { citing := { art := BrLaw.Norms.Lei8112_1990.art206_A, path := "paru/incIII", idx := some 3 }, target := { art := BrLaw.Norms.Lei8112_1990.art230, path := "", idx := none }, phrase := "art. 230" },
-  { citing := { art := BrLaw.Norms.Lei8112_1990.art215, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 10 }, phrase := "inciso XI do caput do art. 37" },
+  { citing := { art := BrLaw.Norms.Lei8112_1990.art215, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "incXI", idx := some 11 }, phrase := "inciso XI do caput do art. 37" },
   { citing := { art := BrLaw.Norms.Lei8112_1990.art219, path := "incII", idx := some 1 }, target := { art := BrLaw.Norms.Lei8112_1990.art219, path := "incI", idx := some 0 }, phrase := "inciso I do caput deste artigo" },
   { citing := { art := BrLaw.Norms.Lei8112_1990.art219, path := "par4", idx := some 6 }, target := { art := BrLaw.Norms.Lei8112_1990.art219, path := "par3", idx := some 5 }, phrase := "§ 3º deste artigo" },
   { citing := { art := BrLaw.Norms.Lei8112_1990.art222, path := "incIII", idx := some 2 }, target := { art := BrLaw.Norms.Lei8112_1990.art222, path := "incVII", idx := some 6 }, phrase := "inciso VII do caput deste artigo" },

@@ -51,6 +51,7 @@ import BrLaw.Norms.Lei14129_2021
 import BrLaw.Norms.Lei14133_2021
 import BrLaw.Norms.Lei14754_2023
 import BrLaw.Norms.Lei14874_2024
+import BrLaw.Norms.Lei15588_2026
 import BrLaw.Norms.Lei4117_1962
 import BrLaw.Norms.Lei4591_1964
 import BrLaw.Norms.Lei4595_1964
@@ -1282,132 +1283,151 @@ def cov_097_lei14874_2024_art2 : Coverage :=
 
 theorem cov_097_lei14874_2024_art2_ok : cov_097_lei14874_2024_art2.ok = true := by decide
 
-def cov_098_lei4117_1962_art33 : Coverage :=
+def cov_098_lei15588_2026_art2 : Coverage :=
+  { art := BrLaw.Norms.Lei15588_2026.art2
+    items := [
+      { loc := { art := BrLaw.Norms.Lei15588_2026.art2, path := "incIV", idx := some 3 }, rules := [{ kind := .definicao, who := "interface digital", what := "qualquer programa de computador ou aplicação de internet, inclusive dispositivos conectados e assistentes baseados em inteligência artificial, acessível a usuários;", scope := "Lei 15.588/2026", quote := "interface digital: qualquer programa de computador ou aplicação de internet, inclusive dispositivos conectados e assistentes baseados em inteligência artificial, acessível a usuári" }] },
+      { loc := { art := BrLaw.Norms.Lei15588_2026.art2, path := "incV", idx := some 4 }, rules := [{ kind := .definicao, who := "usuário", what := "a pessoa natural ou jurídica que acessa ou utiliza interface digital, a título oneroso ou gratuito;", scope := "Lei 15.588/2026", quote := "usuário: a pessoa natural ou jurídica que acessa ou utiliza interface digital, a título oneroso ou gratuito;" }] },
+      { loc := { art := BrLaw.Norms.Lei15588_2026.art2, path := "incVI", idx := some 5 }, rules := [{ kind := .definicao, who := "agente econômico de grande porte", what := "a pessoa jurídica, domiciliada no País ou no exterior, que, no ano-calendário anterior, tenha auferido, isoladamente ou em conjunto com as demais pessoas jurídicas do grupo econômi", scope := "Lei 15.588/2026", quote := "agente econômico de grande porte: a pessoa jurídica, domiciliada no País ou no exterior, que, no ano-calendário anterior, tenha auferido, isoladamente ou em conjunto com as demais " }] }
+    ] }
+
+theorem cov_098_lei15588_2026_art2_ok : cov_098_lei15588_2026_art2.ok = true := by decide
+
+def cov_099_lei15588_2026_art22 : Coverage :=
+  { art := BrLaw.Norms.Lei15588_2026.art22
+    items := [
+      { loc := { art := BrLaw.Norms.Lei15588_2026.art22, path := "par1/incI", idx := some 9 }, rules := [{ kind := .definicao, who := "volume total de fornecimento de álcool", what := "o somatório, expresso em litros de álcool, dos produtos do teor alcoólico pelo volume de cada bebida alcoólica que compõem o volume total de fornecimento de que trata o inciso II;", scope := "Lei 15.588/2026", quote := "volume total de fornecimento de álcool - o somatório, expresso em litros de álcool, dos produtos do teor alcoólico pelo volume de cada bebida alcoólica que compõem o volume total d" }] },
+      { loc := { art := BrLaw.Norms.Lei15588_2026.art22, path := "par1/incIV", idx := some 16 }, rules := [{ kind := .definicao, who := "teor alcoólico", what := "o percentual em volume - % v/v de álcool etílico contido na bebida, determinado à temperatura de vinte graus Celsius.", scope := "Lei 15.588/2026", quote := "teor alcoólico - o percentual em volume - % v/v de álcool etílico contido na bebida, determinado à temperatura de vinte graus Celsius." }] }
+    ] }
+
+theorem cov_099_lei15588_2026_art22_ok : cov_099_lei15588_2026_art22.ok = true := by decide
+
+def cov_100_lei4117_1962_art33 : Coverage :=
   { art := BrLaw.Norms.Lei4117_1962.art33
     items := [
       { loc := { art := BrLaw.Norms.Lei4117_1962.art33, path := "par2", idx := some 3 }, rules := [{ kind := .definicao, who := "interferência", what := "Considera-se interferência qualquer emissão, irradiação ou indução que obstrua, total ou parcialmente, ou interrompa repetidamente serviços radioelétricos;", scope := "Lei 4.117/1962", quote := "Considera-se interferência qualquer emissão, irradiação ou indução que obstrua, total ou parcialmente, ou interrompa repetidamente serviços radioelétricos;" }] }
     ] }
 
-theorem cov_098_lei4117_1962_art33_ok : cov_098_lei4117_1962_art33.ok = true := by decide
+theorem cov_100_lei4117_1962_art33_ok : cov_100_lei4117_1962_art33.ok = true := by decide
 
-def cov_099_lei4591_1964_art29 : Coverage :=
+def cov_101_lei4591_1964_art29 : Coverage :=
   { art := BrLaw.Norms.Lei4591_1964.art29
     items := [
       { loc := { art := BrLaw.Norms.Lei4591_1964.art29, path := "", idx := none }, rules := [{ kind := .definicao, who := "incorporador", what := "Considera-se incorporador a pessoa física ou jurídica, comerciante ou não, que embora não efetuando a construção, compromisse ou efetive a venda de frações ideais de terreno objeti", scope := "Lei 4.591/1964", quote := "Considera-se incorporador a pessoa física ou jurídica, comerciante ou não, que embora não efetuando a construção, compromisse ou efetive a venda de frações ideais de terreno objeti" }] }
     ] }
 
-theorem cov_099_lei4591_1964_art29_ok : cov_099_lei4591_1964_art29.ok = true := by decide
+theorem cov_101_lei4591_1964_art29_ok : cov_101_lei4591_1964_art29.ok = true := by decide
 
-def cov_100_lei4595_1964_art34 : Coverage :=
+def cov_102_lei4595_1964_art34 : Coverage :=
   { art := BrLaw.Norms.Lei4595_1964.art34
     items := [
       { loc := { art := BrLaw.Norms.Lei4595_1964.art34, path := "par5", idx := some 24 }, rules := [{ kind := .definicao, who := "também realizada com parte relacionada", what := "Considera-se também realizada com parte relacionada qualquer operação que caracterize negócio indireto, simulado ou mediante interposição de terceiro, com o fim de realizar operaçã", scope := "Sistema Financeiro Nacional (4.595/1964)", quote := "Considera-se também realizada com parte relacionada qualquer operação que caracterize negócio indireto, simulado ou mediante interposição de terceiro, com o fim de realizar operaçã" }] }
     ] }
 
-theorem cov_100_lei4595_1964_art34_ok : cov_100_lei4595_1964_art34.ok = true := by decide
+theorem cov_102_lei4595_1964_art34_ok : cov_102_lei4595_1964_art34.ok = true := by decide
 
-def cov_101_lei5172_1966_art37 : Coverage :=
+def cov_103_lei5172_1966_art37 : Coverage :=
   { art := BrLaw.Norms.Lei5172_1966.art37
     items := [
       { loc := { art := BrLaw.Norms.Lei5172_1966.art37, path := "par1", idx := some 0 }, rules := [{ kind := .definicao, who := "caracterizada", what := "Considera-se caracterizada a atividade preponderante referida neste artigo quando mais de 50% (cinqüenta por cento) da receita operacional da pessoa jurídica adquirente, nos 2 (doi", scope := "CTN/1966", quote := "Considera-se caracterizada a atividade preponderante referida neste artigo quando mais de 50% (cinqüenta por cento) da receita operacional da pessoa jurídica adquirente, nos 2 (doi" }] }
     ] }
 
-theorem cov_101_lei5172_1966_art37_ok : cov_101_lei5172_1966_art37.ok = true := by decide
+theorem cov_103_lei5172_1966_art37_ok : cov_103_lei5172_1966_art37.ok = true := by decide
 
-def cov_102_lei6015_1973_art9 : Coverage :=
+def cov_104_lei6015_1973_art9 : Coverage :=
   { art := BrLaw.Norms.Lei6015_1973.art9
     items := [
       { loc := { art := BrLaw.Norms.Lei6015_1973.art9, path := "par2/incI", idx := some 2 }, rules := [{ kind := .definicao, who := "dias úteis", what := "aqueles em que houver expediente; e", scope := "Registros Públicos (6.015/1973)", quote := "dias úteis: aqueles em que houver expediente; e" }] },
       { loc := { art := BrLaw.Norms.Lei6015_1973.art9, path := "par2/incII", idx := some 3 }, rules := [{ kind := .definicao, who := "horas úteis", what := "as horas regulamentares do expediente.", scope := "Registros Públicos (6.015/1973)", quote := "horas úteis: as horas regulamentares do expediente." }] }
     ] }
 
-theorem cov_102_lei6015_1973_art9_ok : cov_102_lei6015_1973_art9.ok = true := by decide
+theorem cov_104_lei6015_1973_art9_ok : cov_104_lei6015_1973_art9.ok = true := by decide
 
-def cov_103_lei6404_1976_art116 : Coverage :=
+def cov_105_lei6404_1976_art116 : Coverage :=
   { art := BrLaw.Norms.Lei6404_1976.art116
     items := [
       { loc := { art := BrLaw.Norms.Lei6404_1976.art116, path := "", idx := none }, rules := [{ kind := .definicao, who := "acionista controlador", what := "Entende-se por acionista controlador a pessoa, natural ou jurídica, ou o grupo de pessoas vinculadas por acordo de voto, ou sob controle comum, que:", scope := "Lei S.A. (6.404/1976)", quote := "Entende-se por acionista controlador a pessoa, natural ou jurídica, ou o grupo de pessoas vinculadas por acordo de voto, ou sob controle comum, que:" }] }
     ] }
 
-theorem cov_103_lei6404_1976_art116_ok : cov_103_lei6404_1976_art116.ok = true := by decide
+theorem cov_105_lei6404_1976_art116_ok : cov_105_lei6404_1976_art116.ok = true := by decide
 
-def cov_104_lei6938_1981_art3 : Coverage :=
+def cov_106_lei6938_1981_art3 : Coverage :=
   { art := BrLaw.Norms.Lei6938_1981.art3
     items := [
       { loc := { art := BrLaw.Norms.Lei6938_1981.art3, path := "incV", idx := some 9 }, rules := [{ kind := .definicao, who := "recursos ambientais", what := "a atmosfera, as águas interiores, superficiais e subterrâneas, os estuários, o mar territorial, o solo, o subsolo, os elementos da biosfera, a fauna e a flora.", scope := "Lei 6.938/1981", quote := "recursos ambientais: a atmosfera, as águas interiores, superficiais e subterrâneas, os estuários, o mar territorial, o solo, o subsolo, os elementos da biosfera, a fauna e a flora." }] }
     ] }
 
-theorem cov_104_lei6938_1981_art3_ok : cov_104_lei6938_1981_art3.ok = true := by decide
+theorem cov_106_lei6938_1981_art3_ok : cov_106_lei6938_1981_art3.ok = true := by decide
 
-def cov_105_lei8036_1990_art15 : Coverage :=
+def cov_107_lei8036_1990_art15 : Coverage :=
   { art := BrLaw.Norms.Lei8036_1990.art15
     items := [
       { loc := { art := BrLaw.Norms.Lei8036_1990.art15, path := "par1", idx := some 0 }, rules := [{ kind := .definicao, who := "empregador", what := "Entende-se por empregador a pessoa física ou a pessoa jurídica de direito privado ou de direito público, da administração pública direta, indireta ou fundacional de qualquer dos Po", scope := "Lei 8.036/1990", quote := "Entende-se por empregador a pessoa física ou a pessoa jurídica de direito privado ou de direito público, da administração pública direta, indireta ou fundacional de qualquer dos Po" }] },
       { loc := { art := BrLaw.Norms.Lei8036_1990.art15, path := "par2", idx := some 1 }, rules := [{ kind := .definicao, who := "trabalhador", what := "Considera-se trabalhador toda pessoa física que prestar serviços a empregador, a locador ou tomador de mão-de-obra, excluídos os eventuais, os autônomos e os servidores públicos ci", scope := "Lei 8.036/1990", quote := "Considera-se trabalhador toda pessoa física que prestar serviços a empregador, a locador ou tomador de mão-de-obra, excluídos os eventuais, os autônomos e os servidores públicos ci" }] }
     ] }
 
-theorem cov_105_lei8036_1990_art15_ok : cov_105_lei8036_1990_art15.ok = true := by decide
+theorem cov_107_lei8036_1990_art15_ok : cov_107_lei8036_1990_art15.ok = true := by decide
 
-def cov_106_lei8069_1990_art18_A : Coverage :=
+def cov_108_lei8069_1990_art18_A : Coverage :=
   { art := BrLaw.Norms.Lei8069_1990.art18_A
     items := [
       { loc := { art := BrLaw.Norms.Lei8069_1990.art18_A, path := "paru/incI", idx := some 1 }, rules := [{ kind := .definicao, who := "castigo físico", what := "ação de natureza disciplinar ou punitiva aplicada com o uso da força física sobre a criança ou o adolescente que resulte em:", scope := "ECA (8.069/1990)", quote := "castigo físico: ação de natureza disciplinar ou punitiva aplicada com o uso da força física sobre a criança ou o adolescente que resulte em:" }] },
       { loc := { art := BrLaw.Norms.Lei8069_1990.art18_A, path := "paru/incII", idx := some 4 }, rules := [{ kind := .definicao, who := "tratamento cruel ou degradante", what := "conduta ou forma cruel de tratamento em relação à criança ou ao adolescente que:", scope := "ECA (8.069/1990)", quote := "tratamento cruel ou degradante: conduta ou forma cruel de tratamento em relação à criança ou ao adolescente que:" }] }
     ] }
 
-theorem cov_106_lei8069_1990_art18_A_ok : cov_106_lei8069_1990_art18_A.ok = true := by decide
+theorem cov_108_lei8069_1990_art18_A_ok : cov_108_lei8069_1990_art18_A.ok = true := by decide
 
-def cov_107_lei8069_1990_art190_A : Coverage :=
+def cov_109_lei8069_1990_art190_A : Coverage :=
   { art := BrLaw.Norms.Lei8069_1990.art190_A
     items := [
       { loc := { art := BrLaw.Norms.Lei8069_1990.art190_A, path := "par2/incI", idx := some 5 }, rules := [{ kind := .definicao, who := "dados de conexão", what := "informações referentes a hora, data, início, término, duração, endereço de Protocolo de Internet (IP) utilizado e terminal de origem da conexão;", scope := "ECA (8.069/1990)", quote := "dados de conexão: informações referentes a hora, data, início, término, duração, endereço de Protocolo de Internet (IP) utilizado e terminal de origem da conexão;" }] },
       { loc := { art := BrLaw.Norms.Lei8069_1990.art190_A, path := "par2/incII", idx := some 6 }, rules := [{ kind := .definicao, who := "dados cadastrais", what := "informações referentes a nome e endereço de assinante ou de usuário registrado ou autenticado para a conexão a quem endereço de IP, identificação de usuário ou código de acesso ten", scope := "ECA (8.069/1990)", quote := "dados cadastrais: informações referentes a nome e endereço de assinante ou de usuário registrado ou autenticado para a conexão a quem endereço de IP, identificação de usuário ou có" }] }
     ] }
 
-theorem cov_107_lei8069_1990_art190_A_ok : cov_107_lei8069_1990_art190_A.ok = true := by decide
+theorem cov_109_lei8069_1990_art190_A_ok : cov_109_lei8069_1990_art190_A.ok = true := by decide
 
-def cov_108_lei8069_1990_art25 : Coverage :=
+def cov_110_lei8069_1990_art25 : Coverage :=
   { art := BrLaw.Norms.Lei8069_1990.art25
     items := [
       { loc := { art := BrLaw.Norms.Lei8069_1990.art25, path := "paru", idx := some 0 }, rules := [{ kind := .definicao, who := "família extensa ou ampliada", what := "Entende-se por família extensa ou ampliada aquela que se estende para além da unidade pais e filhos ou da unidade do casal, formada por parentes próximos com os quais a criança ou ", scope := "ECA (8.069/1990)", quote := "Entende-se por família extensa ou ampliada aquela que se estende para além da unidade pais e filhos ou da unidade do casal, formada por parentes próximos com os quais a criança ou " }] }
     ] }
 
-theorem cov_108_lei8069_1990_art25_ok : cov_108_lei8069_1990_art25.ok = true := by decide
+theorem cov_110_lei8069_1990_art25_ok : cov_110_lei8069_1990_art25.ok = true := by decide
 
-def cov_109_lei8069_1990_art51 : Coverage :=
+def cov_111_lei8069_1990_art51 : Coverage :=
   { art := BrLaw.Norms.Lei8069_1990.art51
     items := [
       { loc := { art := BrLaw.Norms.Lei8069_1990.art51, path := "", idx := none }, rules := [{ kind := .definicao, who := "adoção internacional", what := "Considera-se adoção internacional aquela na qual o pretendente possui residência habitual em país-parte da Convenção de Haia, de 29 de maio de 1993, Relativa à Proteção das Criança", scope := "ECA (8.069/1990)", quote := "Considera-se adoção internacional aquela na qual o pretendente possui residência habitual em país-parte da Convenção de Haia, de 29 de maio de 1993, Relativa à Proteção das Criança" }] }
     ] }
 
-theorem cov_109_lei8069_1990_art51_ok : cov_109_lei8069_1990_art51.ok = true := by decide
+theorem cov_111_lei8069_1990_art51_ok : cov_111_lei8069_1990_art51.ok = true := by decide
 
-def cov_110_lei8069_1990_art68 : Coverage :=
+def cov_112_lei8069_1990_art68 : Coverage :=
   { art := BrLaw.Norms.Lei8069_1990.art68
     items := [
       { loc := { art := BrLaw.Norms.Lei8069_1990.art68, path := "par1", idx := some 0 }, rules := [{ kind := .definicao, who := "trabalho educativo", what := "Entende-se por trabalho educativo a atividade laboral em que as exigências pedagógicas relativas ao desenvolvimento pessoal e social do educando prevalecem sobre o aspecto produtiv", scope := "ECA (8.069/1990)", quote := "Entende-se por trabalho educativo a atividade laboral em que as exigências pedagógicas relativas ao desenvolvimento pessoal e social do educando prevalecem sobre o aspecto produtiv" }] }
     ] }
 
-theorem cov_110_lei8069_1990_art68_ok : cov_110_lei8069_1990_art68.ok = true := by decide
+theorem cov_112_lei8069_1990_art68_ok : cov_112_lei8069_1990_art68.ok = true := by decide
 
-def cov_111_lei8080_1990_art6 : Coverage :=
+def cov_113_lei8080_1990_art6 : Coverage :=
   { art := BrLaw.Norms.Lei8080_1990.art6
     items := [
       { loc := { art := BrLaw.Norms.Lei8080_1990.art6, path := "par4", idx := some 32 }, rules := [{ kind := .definicao, who := "saúde bucal", what := "Entende-se por saúde bucal o conjunto articulado de ações, em todos os níveis de complexidade, que visem a garantir promoção, prevenção, recuperação e reabilitação odontológica, in", scope := "Lei Orgânica da Saúde / SUS (8.080/1990)", quote := "Entende-se por saúde bucal o conjunto articulado de ações, em todos os níveis de complexidade, que visem a garantir promoção, prevenção, recuperação e reabilitação odontológica, in" }] }
     ] }
 
-theorem cov_111_lei8080_1990_art6_ok : cov_111_lei8080_1990_art6.ok = true := by decide
+theorem cov_113_lei8080_1990_art6_ok : cov_113_lei8080_1990_art6.ok = true := by decide
 
-def cov_112_lei8212_1991_art15 : Coverage :=
+def cov_114_lei8212_1991_art15 : Coverage :=
   { art := BrLaw.Norms.Lei8212_1991.art15
     items := [
       { loc := { art := BrLaw.Norms.Lei8212_1991.art15, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "empresa", what := "a firma individual ou sociedade que assume o risco de atividade econômica urbana ou rural, com fins lucrativos ou não, bem como os órgãos e entidades da administração pública diret", scope := "Custeio da Seguridade (8.212/1991)", quote := "empresa - a firma individual ou sociedade que assume o risco de atividade econômica urbana ou rural, com fins lucrativos ou não, bem como os órgãos e entidades da administração púb" }] },
       { loc := { art := BrLaw.Norms.Lei8212_1991.art15, path := "incII", idx := some 1 }, rules := [{ kind := .definicao, who := "empregador doméstico", what := "a pessoa ou família que admite a seu serviço, sem finalidade lucrativa, empregado doméstico.", scope := "Custeio da Seguridade (8.212/1991)", quote := "empregador doméstico - a pessoa ou família que admite a seu serviço, sem finalidade lucrativa, empregado doméstico." }] }
     ] }
 
-theorem cov_112_lei8212_1991_art15_ok : cov_112_lei8212_1991_art15.ok = true := by decide
+theorem cov_114_lei8212_1991_art15_ok : cov_114_lei8212_1991_art15.ok = true := by decide
 
-def cov_113_lei8212_1991_art28 : Coverage :=
+def cov_115_lei8212_1991_art28 : Coverage :=
   { art := BrLaw.Norms.Lei8212_1991.art28
     items := [
       { loc := { art := BrLaw.Norms.Lei8212_1991.art28, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "para o empregado e trabalhador avulso", what := "a remuneração auferida em uma ou mais empresas, assim entendida a totalidade dos rendimentos pagos, devidos ou creditados a qualquer título, durante o mês, destinados a retribuir o", scope := "Custeio da Seguridade (8.212/1991)", quote := "para o empregado e trabalhador avulso: a remuneração auferida em uma ou mais empresas, assim entendida a totalidade dos rendimentos pagos, devidos ou creditados a qualquer título, " }] },
@@ -1417,42 +1437,42 @@ def cov_113_lei8212_1991_art28 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei8212_1991.art28, path := "par9/ali_l", idx := some 35 }, rules := [{ kind := .definicao, who := "o abono do Programa de Integração Social", what := "PIS e do Programa de Assistência ao Servidor Público - PASEP;", scope := "Custeio da Seguridade (8.212/1991)", quote := "o abono do Programa de Integração Social - PIS e do Programa de Assistência ao Servidor Público - PASEP;" }] }
     ] }
 
-theorem cov_113_lei8212_1991_art28_ok : cov_113_lei8212_1991_art28.ok = true := by decide
+theorem cov_115_lei8212_1991_art28_ok : cov_115_lei8212_1991_art28.ok = true := by decide
 
-def cov_114_lei8213_1991_art103_A : Coverage :=
+def cov_116_lei8213_1991_art103_A : Coverage :=
   { art := BrLaw.Norms.Lei8213_1991.art103_A
     items := [
       { loc := { art := BrLaw.Norms.Lei8213_1991.art103_A, path := "par2", idx := some 1 }, rules := [{ kind := .definicao, who := "exercício do direito de anular", what := "Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato.", scope := "Benefícios Previdenciários (8.213/1991)", quote := "Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato." }] }
     ] }
 
-theorem cov_114_lei8213_1991_art103_A_ok : cov_114_lei8213_1991_art103_A.ok = true := by decide
+theorem cov_116_lei8213_1991_art103_A_ok : cov_116_lei8213_1991_art103_A.ok = true := by decide
 
-def cov_115_lei8213_1991_art14 : Coverage :=
+def cov_117_lei8213_1991_art14 : Coverage :=
   { art := BrLaw.Norms.Lei8213_1991.art14
     items := [
       { loc := { art := BrLaw.Norms.Lei8213_1991.art14, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "empresa", what := "a firma individual ou sociedade que assume o risco de atividade econômica urbana ou rural, com fins lucrativos ou não, bem como os órgãos e entidades da administração pública diret", scope := "Benefícios Previdenciários (8.213/1991)", quote := "empresa - a firma individual ou sociedade que assume o risco de atividade econômica urbana ou rural, com fins lucrativos ou não, bem como os órgãos e entidades da administração púb" }] },
       { loc := { art := BrLaw.Norms.Lei8213_1991.art14, path := "incII", idx := some 1 }, rules := [{ kind := .definicao, who := "empregador doméstico", what := "a pessoa ou família que admite a seu serviço, sem finalidade lucrativa, empregado doméstico.", scope := "Benefícios Previdenciários (8.213/1991)", quote := "empregador doméstico - a pessoa ou família que admite a seu serviço, sem finalidade lucrativa, empregado doméstico." }] }
     ] }
 
-theorem cov_115_lei8213_1991_art14_ok : cov_115_lei8213_1991_art14.ok = true := by decide
+theorem cov_117_lei8213_1991_art14_ok : cov_117_lei8213_1991_art14.ok = true := by decide
 
-def cov_116_lei8213_1991_art16 : Coverage :=
+def cov_118_lei8213_1991_art16 : Coverage :=
   { art := BrLaw.Norms.Lei8213_1991.art16
     items := [
       { loc := { art := BrLaw.Norms.Lei8213_1991.art16, path := "par3", idx := some 9 }, rules := [{ kind := .definicao, who := "companheira ou companheiro", what := "Considera-se companheira ou companheiro a pessoa que, sem ser casada, mantém união estável com o segurado ou com a segurada, de acordo com o § 3° do art. 226 da Constituição Federa", scope := "Benefícios Previdenciários (8.213/1991)", quote := "Considera-se companheira ou companheiro a pessoa que, sem ser casada, mantém união estável com o segurado ou com a segurada, de acordo com o § 3° do art. 226 da Constituição Federa" }] }
     ] }
 
-theorem cov_116_lei8213_1991_art16_ok : cov_116_lei8213_1991_art16.ok = true := by decide
+theorem cov_118_lei8213_1991_art16_ok : cov_118_lei8213_1991_art16.ok = true := by decide
 
-def cov_117_lei8245_1991_art48 : Coverage :=
+def cov_119_lei8245_1991_art48 : Coverage :=
   { art := BrLaw.Norms.Lei8245_1991.art48
     items := [
       { loc := { art := BrLaw.Norms.Lei8245_1991.art48, path := "", idx := none }, rules := [{ kind := .definicao, who := "locação para temporada", what := "Considera-se locação para temporada aquela destinada à residência temporária do locatário, para prática de lazer, realização de cursos, tratamento de saúde, feitura de obras em seu", scope := "Lei do Inquilinato (8.245/1991)", quote := "Considera-se locação para temporada aquela destinada à residência temporária do locatário, para prática de lazer, realização de cursos, tratamento de saúde, feitura de obras em seu" }] }
     ] }
 
-theorem cov_117_lei8245_1991_art48_ok : cov_117_lei8245_1991_art48.ok = true := by decide
+theorem cov_119_lei8245_1991_art48_ok : cov_119_lei8245_1991_art48.ok = true := by decide
 
-def cov_118_lei8987_1995_art2 : Coverage :=
+def cov_120_lei8987_1995_art2 : Coverage :=
   { art := BrLaw.Norms.Lei8987_1995.art2
     items := [
       { loc := { art := BrLaw.Norms.Lei8987_1995.art2, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "poder concedente", what := "a União, o Estado, o Distrito Federal ou o Município, em cuja competência se encontre o serviço público, precedido ou não da execução de obra pública, objeto de concessão ou permis", scope := "Concessões (8.987/1995)", quote := "poder concedente: a União, o Estado, o Distrito Federal ou o Município, em cuja competência se encontre o serviço público, precedido ou não da execução de obra pública, objeto de c" }] },
@@ -1460,17 +1480,17 @@ def cov_118_lei8987_1995_art2 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei8987_1995.art2, path := "incIV", idx := some 3 }, rules := [{ kind := .definicao, who := "permissão de serviço público", what := "a delegação, a título precário, mediante licitação, da prestação de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que demonstre capacidade para seu des", scope := "Concessões (8.987/1995)", quote := "permissão de serviço público: a delegação, a título precário, mediante licitação, da prestação de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que dem" }] }
     ] }
 
-theorem cov_118_lei8987_1995_art2_ok : cov_118_lei8987_1995_art2.ok = true := by decide
+theorem cov_120_lei8987_1995_art2_ok : cov_120_lei8987_1995_art2.ok = true := by decide
 
-def cov_119_lei9250_1995_art16_B : Coverage :=
+def cov_121_lei9250_1995_art16_B : Coverage :=
   { art := BrLaw.Norms.Lei9250_1995.art16_B
     items := [
       { loc := { art := BrLaw.Norms.Lei9250_1995.art16_B, path := "par3/incIII", idx := some 14 }, rules := [{ kind := .definicao, who := "lucro contábil da pessoa jurídica", what := "o resultado do exercício antes dos tributos sobre a renda e das respectivas provisões.", scope := "Lei 9.250/1995", quote := "lucro contábil da pessoa jurídica: o resultado do exercício antes dos tributos sobre a renda e das respectivas provisões." }] }
     ] }
 
-theorem cov_119_lei9250_1995_art16_B_ok : cov_119_lei9250_1995_art16_B.ok = true := by decide
+theorem cov_121_lei9250_1995_art16_B_ok : cov_121_lei9250_1995_art16_B.ok = true := by decide
 
-def cov_120_lei9279_1996_art123 : Coverage :=
+def cov_122_lei9279_1996_art123 : Coverage :=
   { art := BrLaw.Norms.Lei9279_1996.art123
     items := [
       { loc := { art := BrLaw.Norms.Lei9279_1996.art123, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "marca de produto ou serviço", what := "aquela usada para distinguir produto ou serviço de outro idêntico, semelhante ou afim, de origem diversa;", scope := "Propriedade Industrial (9.279/1996)", quote := "marca de produto ou serviço: aquela usada para distinguir produto ou serviço de outro idêntico, semelhante ou afim, de origem diversa;" }] },
@@ -1478,9 +1498,9 @@ def cov_120_lei9279_1996_art123 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9279_1996.art123, path := "incIII", idx := some 2 }, rules := [{ kind := .definicao, who := "marca coletiva", what := "aquela usada para identificar produtos ou serviços provindos de membros de uma determinada entidade.", scope := "Propriedade Industrial (9.279/1996)", quote := "marca coletiva: aquela usada para identificar produtos ou serviços provindos de membros de uma determinada entidade." }] }
     ] }
 
-theorem cov_120_lei9279_1996_art123_ok : cov_120_lei9279_1996_art123.ok = true := by decide
+theorem cov_122_lei9279_1996_art123_ok : cov_122_lei9279_1996_art123.ok = true := by decide
 
-def cov_121_lei9432_1997_art2 : Coverage :=
+def cov_123_lei9432_1997_art2 : Coverage :=
   { art := BrLaw.Norms.Lei9432_1997.art2
     items := [
       { loc := { art := BrLaw.Norms.Lei9432_1997.art2, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "afretamento a casco nu", what := "contrato em virtude do qual o afretador tem a posse, o uso e o controle da embarcação, por tempo determinado, incluindo o direito de designar o comandante e a tripulação;", scope := "Lei 9.432/1997", quote := "afretamento a casco nu: contrato em virtude do qual o afretador tem a posse, o uso e o controle da embarcação, por tempo determinado, incluindo o direito de designar o comandante e" }] },
@@ -1500,25 +1520,25 @@ def cov_121_lei9432_1997_art2 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9432_1997.art2, path := "incXV", idx := some 18 }, rules := [{ kind := .definicao, who := "empresa brasileira de investimento na navegação", what := "aquela que tem por objeto fretamento de embarcações para empresas brasileiras ou estrangeiras de navegação.", scope := "Lei 9.432/1997", quote := "empresa brasileira de investimento na navegação: aquela que tem por objeto fretamento de embarcações para empresas brasileiras ou estrangeiras de navegação." }] }
     ] }
 
-theorem cov_121_lei9432_1997_art2_ok : cov_121_lei9432_1997_art2.ok = true := by decide
+theorem cov_123_lei9432_1997_art2_ok : cov_123_lei9432_1997_art2.ok = true := by decide
 
-def cov_122_lei9472_1997_art159 : Coverage :=
+def cov_124_lei9472_1997_art159 : Coverage :=
   { art := BrLaw.Norms.Lei9472_1997.art159
     items := [
       { loc := { art := BrLaw.Norms.Lei9472_1997.art159, path := "paru", idx := some 0 }, rules := [{ kind := .definicao, who := "interferência prejudicial", what := "Considera-se interferência prejudicial qualquer emissão, irradiação ou indução que obstrua, degrade seriamente ou interrompa repetidamente a telecomunicação.", scope := "Telecomunicações / ANATEL (9.472/1997)", quote := "Considera-se interferência prejudicial qualquer emissão, irradiação ou indução que obstrua, degrade seriamente ou interrompa repetidamente a telecomunicação." }] }
     ] }
 
-theorem cov_122_lei9472_1997_art159_ok : cov_122_lei9472_1997_art159.ok = true := by decide
+theorem cov_124_lei9472_1997_art159_ok : cov_124_lei9472_1997_art159.ok = true := by decide
 
-def cov_123_lei9472_1997_art184 : Coverage :=
+def cov_125_lei9472_1997_art184 : Coverage :=
   { art := BrLaw.Norms.Lei9472_1997.art184
     items := [
       { loc := { art := BrLaw.Norms.Lei9472_1997.art184, path := "paru", idx := some 2 }, rules := [{ kind := .definicao, who := "clandestina", what := "Considera-se clandestina a atividade desenvolvida sem a competente concessão, permissão ou autorização de serviço, de uso de radiofrequência e de exploração de satélite, bem como a", scope := "Telecomunicações / ANATEL (9.472/1997)", quote := "Considera-se clandestina a atividade desenvolvida sem a competente concessão, permissão ou autorização de serviço, de uso de radiofrequência e de exploração de satélite, bem como a" }] }
     ] }
 
-theorem cov_123_lei9472_1997_art184_ok : cov_123_lei9472_1997_art184.ok = true := by decide
+theorem cov_125_lei9472_1997_art184_ok : cov_125_lei9472_1997_art184.ok = true := by decide
 
-def cov_124_lei9478_1997_art6 : Coverage :=
+def cov_126_lei9478_1997_art6 : Coverage :=
   { art := BrLaw.Norms.Lei9478_1997.art6
     items := [
       { loc := { art := BrLaw.Norms.Lei9478_1997.art6, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "Petróleo", what := "todo e qualquer hidrocarboneto líquido em seu estado natural, a exemplo do óleo cru e condensado;", scope := "Lei do Petróleo / ANP (9.478/1997)", quote := "Petróleo: todo e qualquer hidrocarboneto líquido em seu estado natural, a exemplo do óleo cru e condensado;" }] },
@@ -1555,17 +1575,17 @@ def cov_124_lei9478_1997_art6 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9478_1997.art6, path := "incXXXVI", idx := some 35 }, rules := [{ kind := .definicao, who := "Área sob Contrato", what := "bloco ou campo objeto de um contrato de concessão, de contrato de cessão onerosa ou de contrato de partilha de produção.", scope := "Lei do Petróleo / ANP (9.478/1997)", quote := "Área sob Contrato: bloco ou campo objeto de um contrato de concessão, de contrato de cessão onerosa ou de contrato de partilha de produção." }] }
     ] }
 
-theorem cov_124_lei9478_1997_art6_ok : cov_124_lei9478_1997_art6.ok = true := by decide
+theorem cov_126_lei9478_1997_art6_ok : cov_126_lei9478_1997_art6.ok = true := by decide
 
-def cov_125_lei9478_1997_art8 : Coverage :=
+def cov_127_lei9478_1997_art8 : Coverage :=
   { art := BrLaw.Norms.Lei9478_1997.art8
     items := [
       { loc := { art := BrLaw.Norms.Lei9478_1997.art8, path := "par4", idx := some 50 }, rules := [{ kind := .definicao, who := "titular efetivo", what := "Considera-se titular efetivo a pessoa natural ou jurídica que, em última instância, detenha ou controle, direta ou indiretamente, a pessoa jurídica interessada, nos termos da regul", scope := "Lei do Petróleo / ANP (9.478/1997)", quote := "Considera-se titular efetivo a pessoa natural ou jurídica que, em última instância, detenha ou controle, direta ou indiretamente, a pessoa jurídica interessada, nos termos da regul" }] }
     ] }
 
-theorem cov_125_lei9478_1997_art8_ok : cov_125_lei9478_1997_art8.ok = true := by decide
+theorem cov_127_lei9478_1997_art8_ok : cov_127_lei9478_1997_art8.ok = true := by decide
 
-def cov_126_lei9504_1997_art39 : Coverage :=
+def cov_128_lei9504_1997_art39 : Coverage :=
   { art := BrLaw.Norms.Lei9504_1997.art39
     items := [
       { loc := { art := BrLaw.Norms.Lei9504_1997.art39, path := "par12/incI", idx := some 20 }, rules := [{ kind := .definicao, who := "carro de som", what := "veículo automotor que usa equipamento de som com potência nominal de amplificação de, no máximo, 10.000 (dez mil) watts;", scope := "Lei das Eleições (9.504/1997)", quote := "carro de som: veículo automotor que usa equipamento de som com potência nominal de amplificação de, no máximo, 10.000 (dez mil) watts;" }] },
@@ -1573,9 +1593,9 @@ def cov_126_lei9504_1997_art39 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9504_1997.art39, path := "par12/incIII", idx := some 22 }, rules := [{ kind := .definicao, who := "trio elétrico", what := "veículo automotor que usa equipamento de som com potência nominal de amplificação maior que 20.000 (vinte mil) watts.", scope := "Lei das Eleições (9.504/1997)", quote := "trio elétrico: veículo automotor que usa equipamento de som com potência nominal de amplificação maior que 20.000 (vinte mil) watts." }] }
     ] }
 
-theorem cov_126_lei9504_1997_art39_ok : cov_126_lei9504_1997_art39.ok = true := by decide
+theorem cov_128_lei9504_1997_art39_ok : cov_128_lei9504_1997_art39.ok = true := by decide
 
-def cov_127_lei9514_1997_art27 : Coverage :=
+def cov_129_lei9514_1997_art27 : Coverage :=
   { art := BrLaw.Norms.Lei9514_1997.art27
     items := [
       { loc := { art := BrLaw.Norms.Lei9514_1997.art27, path := "par3/incI", idx := some 5 }, rules := [{ kind := .definicao, who := "dívida", what := "o saldo devedor da operação de alienação fiduciária, na data do leilão, nele incluídos os juros convencionais, as penalidades e os demais encargos contratuais;", scope := "Lei 9.514/1997", quote := "dívida: o saldo devedor da operação de alienação fiduciária, na data do leilão, nele incluídos os juros convencionais, as penalidades e os demais encargos contratuais;" }] },
@@ -1583,17 +1603,17 @@ def cov_127_lei9514_1997_art27 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9514_1997.art27, path := "par3/incIII", idx := some 7 }, rules := [{ kind := .definicao, who := "encargos do imóvel", what := "os prêmios de seguro e os encargos legais, inclusive tributos e contribuições condominiais.", scope := "Lei 9.514/1997", quote := "encargos do imóvel: os prêmios de seguro e os encargos legais, inclusive tributos e contribuições condominiais." }] }
     ] }
 
-theorem cov_127_lei9514_1997_art27_ok : cov_127_lei9514_1997_art27.ok = true := by decide
+theorem cov_129_lei9514_1997_art27_ok : cov_129_lei9514_1997_art27.ok = true := by decide
 
-def cov_128_lei9605_1998_art70 : Coverage :=
+def cov_130_lei9605_1998_art70 : Coverage :=
   { art := BrLaw.Norms.Lei9605_1998.art70
     items := [
       { loc := { art := BrLaw.Norms.Lei9605_1998.art70, path := "", idx := none }, rules := [{ kind := .definicao, who := "infração administrativa ambiental", what := "Considera-se infração administrativa ambiental toda ação ou omissão que viole as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente.", scope := "Crimes Ambientais (9.605/1998)", quote := "Considera-se infração administrativa ambiental toda ação ou omissão que viole as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente." }] }
     ] }
 
-theorem cov_128_lei9605_1998_art70_ok : cov_128_lei9605_1998_art70.ok = true := by decide
+theorem cov_130_lei9605_1998_art70_ok : cov_130_lei9605_1998_art70.ok = true := by decide
 
-def cov_129_lei9610_1998_art5 : Coverage :=
+def cov_131_lei9610_1998_art5 : Coverage :=
   { art := BrLaw.Norms.Lei9610_1998.art5
     items := [
       { loc := { art := BrLaw.Norms.Lei9610_1998.art5, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "publicação", what := "o oferecimento de obra literária, artística ou científica ao conhecimento do público, com o consentimento do autor, ou de qualquer outro titular de direito de autor, por qualquer f", scope := "Direitos Autorais (9.610/1998)", quote := "publicação - o oferecimento de obra literária, artística ou científica ao conhecimento do público, com o consentimento do autor, ou de qualquer outro titular de direito de autor, p" }] },
@@ -1611,9 +1631,9 @@ def cov_129_lei9610_1998_art5 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9610_1998.art5, path := "incXIV", idx := some 22 }, rules := [{ kind := .definicao, who := "titular originário", what := "o autor de obra intelectual, o intérprete, o executante, o produtor fonográfico e as empresas de radiodifusão.", scope := "Direitos Autorais (9.610/1998)", quote := "titular originário - o autor de obra intelectual, o intérprete, o executante, o produtor fonográfico e as empresas de radiodifusão." }] }
     ] }
 
-theorem cov_129_lei9610_1998_art5_ok : cov_129_lei9610_1998_art5.ok = true := by decide
+theorem cov_131_lei9610_1998_art5_ok : cov_131_lei9610_1998_art5.ok = true := by decide
 
-def cov_130_lei9784_1999_art1 : Coverage :=
+def cov_132_lei9784_1999_art1 : Coverage :=
   { art := BrLaw.Norms.Lei9784_1999.art1
     items := [
       { loc := { art := BrLaw.Norms.Lei9784_1999.art1, path := "par2/incI", idx := some 2 }, rules := [{ kind := .definicao, who := "órgão", what := "a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;", scope := "LPA (9.784/1999)", quote := "órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;" }] },
@@ -1621,17 +1641,17 @@ def cov_130_lei9784_1999_art1 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9784_1999.art1, path := "par2/incIII", idx := some 4 }, rules := [{ kind := .definicao, who := "autoridade", what := "o servidor ou agente público dotado de poder de decisão.", scope := "LPA (9.784/1999)", quote := "autoridade - o servidor ou agente público dotado de poder de decisão." }] }
     ] }
 
-theorem cov_130_lei9784_1999_art1_ok : cov_130_lei9784_1999_art1.ok = true := by decide
+theorem cov_132_lei9784_1999_art1_ok : cov_132_lei9784_1999_art1.ok = true := by decide
 
-def cov_131_lei9784_1999_art54 : Coverage :=
+def cov_133_lei9784_1999_art54 : Coverage :=
   { art := BrLaw.Norms.Lei9784_1999.art54
     items := [
       { loc := { art := BrLaw.Norms.Lei9784_1999.art54, path := "par2", idx := some 1 }, rules := [{ kind := .definicao, who := "exercício do direito de anular", what := "Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato.", scope := "LPA (9.784/1999)", quote := "Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato." }] }
     ] }
 
-theorem cov_131_lei9784_1999_art54_ok : cov_131_lei9784_1999_art54.ok = true := by decide
+theorem cov_133_lei9784_1999_art54_ok : cov_133_lei9784_1999_art54.ok = true := by decide
 
-def cov_132_lei9985_2000_art2 : Coverage :=
+def cov_134_lei9985_2000_art2 : Coverage :=
   { art := BrLaw.Norms.Lei9985_2000.art2
     items := [
       { loc := { art := BrLaw.Norms.Lei9985_2000.art2, path := "incI", idx := some 0 }, rules := [{ kind := .definicao, who := "unidade de conservação", what := "espaço territorial e seus recursos ambientais, incluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituído pelo Poder Público com objetivos de", scope := "Lei 9.985/2000", quote := "unidade de conservação: espaço territorial e seus recursos ambientais, incluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituído pelo Poder " }] },
@@ -1654,7 +1674,7 @@ def cov_132_lei9985_2000_art2 : Coverage :=
       { loc := { art := BrLaw.Norms.Lei9985_2000.art2, path := "incXIX", idx := some 18 }, rules := [{ kind := .definicao, who := "corredores ecológicos", what := "porções de ecossistemas naturais ou seminaturais, ligando unidades de conservação, que possibilitam entre elas o fluxo de genes e o movimento da biota, facilitando a dispersão de e", scope := "Lei 9.985/2000", quote := "corredores ecológicos: porções de ecossistemas naturais ou seminaturais, ligando unidades de conservação, que possibilitam entre elas o fluxo de genes e o movimento da biota, facil" }] }
     ] }
 
-theorem cov_132_lei9985_2000_art2_ok : cov_132_lei9985_2000_art2.ok = true := by decide
+theorem cov_134_lei9985_2000_art2_ok : cov_134_lei9985_2000_art2.ok = true := by decide
 
 def allDefinitionCoverages : List Coverage := [
   cov_000_cf88_adct_art130,
@@ -1755,44 +1775,46 @@ def allDefinitionCoverages : List Coverage := [
   cov_095_lei14754_2023_art3,
   cov_096_lei14754_2023_art5,
   cov_097_lei14874_2024_art2,
-  cov_098_lei4117_1962_art33,
-  cov_099_lei4591_1964_art29,
-  cov_100_lei4595_1964_art34,
-  cov_101_lei5172_1966_art37,
-  cov_102_lei6015_1973_art9,
-  cov_103_lei6404_1976_art116,
-  cov_104_lei6938_1981_art3,
-  cov_105_lei8036_1990_art15,
-  cov_106_lei8069_1990_art18_A,
-  cov_107_lei8069_1990_art190_A,
-  cov_108_lei8069_1990_art25,
-  cov_109_lei8069_1990_art51,
-  cov_110_lei8069_1990_art68,
-  cov_111_lei8080_1990_art6,
-  cov_112_lei8212_1991_art15,
-  cov_113_lei8212_1991_art28,
-  cov_114_lei8213_1991_art103_A,
-  cov_115_lei8213_1991_art14,
-  cov_116_lei8213_1991_art16,
-  cov_117_lei8245_1991_art48,
-  cov_118_lei8987_1995_art2,
-  cov_119_lei9250_1995_art16_B,
-  cov_120_lei9279_1996_art123,
-  cov_121_lei9432_1997_art2,
-  cov_122_lei9472_1997_art159,
-  cov_123_lei9472_1997_art184,
-  cov_124_lei9478_1997_art6,
-  cov_125_lei9478_1997_art8,
-  cov_126_lei9504_1997_art39,
-  cov_127_lei9514_1997_art27,
-  cov_128_lei9605_1998_art70,
-  cov_129_lei9610_1998_art5,
-  cov_130_lei9784_1999_art1,
-  cov_131_lei9784_1999_art54,
-  cov_132_lei9985_2000_art2
+  cov_098_lei15588_2026_art2,
+  cov_099_lei15588_2026_art22,
+  cov_100_lei4117_1962_art33,
+  cov_101_lei4591_1964_art29,
+  cov_102_lei4595_1964_art34,
+  cov_103_lei5172_1966_art37,
+  cov_104_lei6015_1973_art9,
+  cov_105_lei6404_1976_art116,
+  cov_106_lei6938_1981_art3,
+  cov_107_lei8036_1990_art15,
+  cov_108_lei8069_1990_art18_A,
+  cov_109_lei8069_1990_art190_A,
+  cov_110_lei8069_1990_art25,
+  cov_111_lei8069_1990_art51,
+  cov_112_lei8069_1990_art68,
+  cov_113_lei8080_1990_art6,
+  cov_114_lei8212_1991_art15,
+  cov_115_lei8212_1991_art28,
+  cov_116_lei8213_1991_art103_A,
+  cov_117_lei8213_1991_art14,
+  cov_118_lei8213_1991_art16,
+  cov_119_lei8245_1991_art48,
+  cov_120_lei8987_1995_art2,
+  cov_121_lei9250_1995_art16_B,
+  cov_122_lei9279_1996_art123,
+  cov_123_lei9432_1997_art2,
+  cov_124_lei9472_1997_art159,
+  cov_125_lei9472_1997_art184,
+  cov_126_lei9478_1997_art6,
+  cov_127_lei9478_1997_art8,
+  cov_128_lei9504_1997_art39,
+  cov_129_lei9514_1997_art27,
+  cov_130_lei9605_1998_art70,
+  cov_131_lei9610_1998_art5,
+  cov_132_lei9784_1999_art1,
+  cov_133_lei9784_1999_art54,
+  cov_134_lei9985_2000_art2
 ]
 
 theorem allDefinitionCoverages_ok : allDefinitionCoverages.all Coverage.ok = true := by
-  simp [allDefinitionCoverages, cov_000_cf88_adct_art130_ok, cov_001_dec10411_2020_art2_ok, cov_002_dec10543_2020_art3_ok, cov_003_dec11246_2022_art19_ok, cov_004_dec11430_2023_art2_ok, cov_005_dec11531_2023_art2_ok, cov_006_dec3048_1999_art12_ok, cov_007_dec3048_1999_art16_ok, cov_008_dec3048_1999_art18_ok, cov_009_dec3048_1999_art202_ok, cov_010_dec3048_1999_art214_ok, cov_011_dec3048_1999_art347_A_ok, cov_012_dec3048_1999_art64_ok, cov_013_dec3048_1999_art65_ok, cov_014_dec3048_1999_art70_D_ok, cov_015_dec3048_1999_art9_ok, cov_016_dec6514_2008_art42_ok, cov_017_dec6514_2008_art47_ok, cov_018_dec6759_2009_art155_ok, cov_019_dec6759_2009_art184_ok, cov_020_dec6759_2009_art636_A_ok, cov_021_dec6759_2009_art727_ok, cov_022_dec7212_2010_art222_D_ok, cov_023_dec7212_2010_art24_ok, cov_024_dec7724_2012_art3_ok, cov_025_dec7892_2013_art2_ok, cov_026_dec7983_2013_art2_ok, cov_027_dec8538_2015_art1_ok, cov_028_dec8945_2016_art2_ok, cov_029_dec8945_2016_art51_ok, cov_030_dec9203_2017_art2_ok, cov_031_dec9580_2018_art181_ok, cov_032_dec9580_2018_art341_ok, cov_033_dec9580_2018_art402_ok, cov_034_dec9580_2018_art471_ok, cov_035_dec9580_2018_art576_ok, cov_036_dec9580_2018_art730_ok, cov_037_dec9580_2018_art731_ok, cov_038_dec9580_2018_art793_ok, cov_039_dec9580_2018_art851_ok, cov_040_dec9830_2019_art12_ok, cov_041_dec9830_2019_art6_ok, cov_042_dl3689_1941_art157_ok, cov_043_dl3689_1941_art158_A_ok, cov_044_dl5452_1943_art3_ok, cov_045_dl5452_1943_art443_ok, cov_046_dl5452_1943_art452_ok, cov_047_dl5452_1943_art492_ok, cov_048_lc101_2000_art2_ok, cov_049_lc101_2000_art29_ok, cov_050_lc123_2006_art64_ok, cov_051_lc214_2025_art11_ok, cov_052_lc214_2025_art149_ok, cov_053_lc214_2025_art150_ok, cov_054_lc214_2025_art170_ok, cov_055_lc214_2025_art279_ok, cov_056_lc214_2025_art3_ok, cov_057_lc214_2025_art341_F_ok, cov_058_lc214_2025_art367_ok, cov_059_lc214_2025_art385_ok, cov_060_lc227_2026_art147_ok, cov_061_lei10257_2001_art32_ok, cov_062_lei10406_2002_art1142_ok, cov_063_lei10406_2002_art1196_ok, cov_064_lei10406_2002_art1198_ok, cov_065_lei10406_2002_art1557_ok, cov_066_lei10406_2002_art538_ok, cov_067_lei10406_2002_art912_ok, cov_068_lei10973_2004_art13_ok, cov_069_lei10973_2004_art2_ok, cov_070_lei11101_2005_art167_B_ok, cov_071_lei11343_2006_art3_ok, cov_072_lei11952_2009_art2_ok, cov_073_lei12016_2009_art6_ok, cov_074_lei12249_2010_art49_ok, cov_075_lei12350_2010_art2_ok, cov_076_lei12351_2010_art2_ok, cov_077_lei12527_2011_art4_ok, cov_078_lei12598_2012_art2_ok, cov_079_lei12651_2012_art3_ok, cov_080_lei12813_2013_art3_ok, cov_081_lei12850_2013_art10_A_ok, cov_082_lei12865_2013_art6_ok, cov_083_lei12965_2014_art5_ok, cov_084_lei12973_2014_art84_ok, cov_085_lei13019_2014_art2_ok, cov_086_lei13097_2015_art115_ok, cov_087_lei13146_2015_art2_ok, cov_088_lei13146_2015_art3_ok, cov_089_lei13146_2015_art4_ok, cov_090_lei13709_2018_art5_ok, cov_091_lei13800_2019_art2_ok, cov_092_lei14129_2021_art4_ok, cov_093_lei14133_2021_art6_ok, cov_094_lei14754_2023_art12_ok, cov_095_lei14754_2023_art3_ok, cov_096_lei14754_2023_art5_ok, cov_097_lei14874_2024_art2_ok, cov_098_lei4117_1962_art33_ok, cov_099_lei4591_1964_art29_ok, cov_100_lei4595_1964_art34_ok, cov_101_lei5172_1966_art37_ok, cov_102_lei6015_1973_art9_ok, cov_103_lei6404_1976_art116_ok, cov_104_lei6938_1981_art3_ok, cov_105_lei8036_1990_art15_ok, cov_106_lei8069_1990_art18_A_ok, cov_107_lei8069_1990_art190_A_ok, cov_108_lei8069_1990_art25_ok, cov_109_lei8069_1990_art51_ok, cov_110_lei8069_1990_art68_ok, cov_111_lei8080_1990_art6_ok, cov_112_lei8212_1991_art15_ok, cov_113_lei8212_1991_art28_ok, cov_114_lei8213_1991_art103_A_ok, cov_115_lei8213_1991_art14_ok, cov_116_lei8213_1991_art16_ok, cov_117_lei8245_1991_art48_ok, cov_118_lei8987_1995_art2_ok, cov_119_lei9250_1995_art16_B_ok, cov_120_lei9279_1996_art123_ok, cov_121_lei9432_1997_art2_ok, cov_122_lei9472_1997_art159_ok, cov_123_lei9472_1997_art184_ok, cov_124_lei9478_1997_art6_ok, cov_125_lei9478_1997_art8_ok, cov_126_lei9504_1997_art39_ok, cov_127_lei9514_1997_art27_ok, cov_128_lei9605_1998_art70_ok, cov_129_lei9610_1998_art5_ok, cov_130_lei9784_1999_art1_ok, cov_131_lei9784_1999_art54_ok, cov_132_lei9985_2000_art2_ok]
+  simp [allDefinitionCoverages, cov_000_cf88_adct_art130_ok, cov_001_dec10411_2020_art2_ok, cov_002_dec10543_2020_art3_ok, cov_003_dec11246_2022_art19_ok, cov_004_dec11430_2023_art2_ok, cov_005_dec11531_2023_art2_ok, cov_006_dec3048_1999_art12_ok, cov_007_dec3048_1999_art16_ok, cov_008_dec3048_1999_art18_ok, cov_009_dec3048_1999_art202_ok, cov_010_dec3048_1999_art214_ok, cov_011_dec3048_1999_art347_A_ok, cov_012_dec3048_1999_art64_ok, cov_013_dec3048_1999_art65_ok, cov_014_dec3048_1999_art70_D_ok, cov_015_dec3048_1999_art9_ok, cov_016_dec6514_2008_art42_ok, cov_017_dec6514_2008_art47_ok, cov_018_dec6759_2009_art155_ok, cov_019_dec6759_2009_art184_ok, cov_020_dec6759_2009_art636_A_ok, cov_021_dec6759_2009_art727_ok, cov_022_dec7212_2010_art222_D_ok, cov_023_dec7212_2010_art24_ok, cov_024_dec7724_2012_art3_ok, cov_025_dec7892_2013_art2_ok, cov_026_dec7983_2013_art2_ok, cov_027_dec8538_2015_art1_ok, cov_028_dec8945_2016_art2_ok, cov_029_dec8945_2016_art51_ok, cov_030_dec9203_2017_art2_ok, cov_031_dec9580_2018_art181_ok, cov_032_dec9580_2018_art341_ok, cov_033_dec9580_2018_art402_ok, cov_034_dec9580_2018_art471_ok, cov_035_dec9580_2018_art576_ok, cov_036_dec9580_2018_art730_ok, cov_037_dec9580_2018_art731_ok, cov_038_dec9580_2018_art793_ok, cov_039_dec9580_2018_art851_ok, cov_040_dec9830_2019_art12_ok, cov_041_dec9830_2019_art6_ok, cov_042_dl3689_1941_art157_ok, cov_043_dl3689_1941_art158_A_ok, cov_044_dl5452_1943_art3_ok, cov_045_dl5452_1943_art443_ok, cov_046_dl5452_1943_art452_ok, cov_047_dl5452_1943_art492_ok, cov_048_lc101_2000_art2_ok, cov_049_lc101_2000_art29_ok, cov_050_lc123_2006_art64_ok, cov_051_lc214_2025_art11_ok, cov_052_lc214_2025_art149_ok, cov_053_lc214_2025_art150_ok, cov_054_lc214_2025_art170_ok, cov_055_lc214_2025_art279_ok, cov_056_lc214_2025_art3_ok, cov_057_lc214_2025_art341_F_ok, cov_058_lc214_2025_art367_ok, cov_059_lc214_2025_art385_ok, cov_060_lc227_2026_art147_ok, cov_061_lei10257_2001_art32_ok, cov_062_lei10406_2002_art1142_ok, cov_063_lei10406_2002_art1196_ok, cov_064_lei10406_2002_art1198_ok, cov_065_lei10406_2002_art1557_ok, cov_066_lei10406_2002_art538_ok, cov_067_lei10406_2002_art912_ok, cov_068_lei10973_2004_art13_ok, cov_069_lei10973_2004_art2_ok, cov_070_lei11101_2005_art167_B_ok, cov_071_lei11343_2006_art3_ok, cov_072_lei11952_2009_art2_ok, cov_073_lei12016_2009_art6_ok, cov_074_lei12249_2010_art49_ok, cov_075_lei12350_2010_art2_ok, cov_076_lei12351_2010_art2_ok, cov_077_lei12527_2011_art4_ok, cov_078_lei12598_2012_art2_ok, cov_079_lei12651_2012_art3_ok, cov_080_lei12813_2013_art3_ok, cov_081_lei12850_2013_art10_A_ok, cov_082_lei12865_2013_art6_ok, cov_083_lei12965_2014_art5_ok, cov_084_lei12973_2014_art84_ok, cov_085_lei13019_2014_art2_ok, cov_086_lei13097_2015_art115_ok, cov_087_lei13146_2015_art2_ok, cov_088_lei13146_2015_art3_ok, cov_089_lei13146_2015_art4_ok, cov_090_lei13709_2018_art5_ok, cov_091_lei13800_2019_art2_ok, cov_092_lei14129_2021_art4_ok, cov_093_lei14133_2021_art6_ok, cov_094_lei14754_2023_art12_ok, cov_095_lei14754_2023_art3_ok, cov_096_lei14754_2023_art5_ok, cov_097_lei14874_2024_art2_ok, cov_098_lei15588_2026_art2_ok, cov_099_lei15588_2026_art22_ok, cov_100_lei4117_1962_art33_ok, cov_101_lei4591_1964_art29_ok, cov_102_lei4595_1964_art34_ok, cov_103_lei5172_1966_art37_ok, cov_104_lei6015_1973_art9_ok, cov_105_lei6404_1976_art116_ok, cov_106_lei6938_1981_art3_ok, cov_107_lei8036_1990_art15_ok, cov_108_lei8069_1990_art18_A_ok, cov_109_lei8069_1990_art190_A_ok, cov_110_lei8069_1990_art25_ok, cov_111_lei8069_1990_art51_ok, cov_112_lei8069_1990_art68_ok, cov_113_lei8080_1990_art6_ok, cov_114_lei8212_1991_art15_ok, cov_115_lei8212_1991_art28_ok, cov_116_lei8213_1991_art103_A_ok, cov_117_lei8213_1991_art14_ok, cov_118_lei8213_1991_art16_ok, cov_119_lei8245_1991_art48_ok, cov_120_lei8987_1995_art2_ok, cov_121_lei9250_1995_art16_B_ok, cov_122_lei9279_1996_art123_ok, cov_123_lei9432_1997_art2_ok, cov_124_lei9472_1997_art159_ok, cov_125_lei9472_1997_art184_ok, cov_126_lei9478_1997_art6_ok, cov_127_lei9478_1997_art8_ok, cov_128_lei9504_1997_art39_ok, cov_129_lei9514_1997_art27_ok, cov_130_lei9605_1998_art70_ok, cov_131_lei9610_1998_art5_ok, cov_132_lei9784_1999_art1_ok, cov_133_lei9784_1999_art54_ok, cov_134_lei9985_2000_art2_ok]
 
 end BrLaw.Rules.Definitions

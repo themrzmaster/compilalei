@@ -27,7 +27,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Dec9830_2019.art9, path := "par3", idx := some 2 }, target := { art := BrLaw.Norms.Dec9830_2019.art10, path := "", idx := none }, phrase := "art. 10" },
   { citing := { art := BrLaw.Norms.Dec9830_2019.art10, path := "par1", idx := some 3 }, target := { art := BrLaw.Norms.Dec9830_2019.art2, path := "", idx := none }, phrase := "art. 2º" },
   { citing := { art := BrLaw.Norms.Dec9830_2019.art11, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.Dec9830_2019.art2, path := "", idx := none }, phrase := "art. 2º" },
-  { citing := { art := BrLaw.Norms.Dec9830_2019.art14, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par6", idx := some 33 }, phrase := "§ 6º do art. 37" },
+  { citing := { art := BrLaw.Norms.Dec9830_2019.art14, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par6", idx := some 34 }, phrase := "§ 6º do art. 37" },
   { citing := { art := BrLaw.Norms.Dec9830_2019.art14, path := "", idx := none }, target := { art := BrLaw.Norms.DL4657_1942.art28, path := "", idx := none }, phrase := "art. 28" },
   { citing := { art := BrLaw.Norms.Dec9830_2019.art17, path := "", idx := none }, target := { art := BrLaw.Norms.Dec9830_2019.art12, path := "", idx := none }, phrase := "art. 12" },
   { citing := { art := BrLaw.Norms.Dec9830_2019.art24, path := "", idx := none }, target := { art := BrLaw.Norms.Dec9830_2019.art19, path := "", idx := none }, phrase := "art. 19" },

@@ -1,12 +1,12 @@
 {
-  "total_attributed": 603,
+  "total_attributed": 615,
   "rejected_in_triage": 24,
   "by_category": {
-    "decisao_stf": 44,
+    "decisao_stf": 48,
     "renumeracao_par_unico": 30,
-    "revogacao_posterior": 312,
-    "redacao_original": 43,
-    "emenda_posterior": 24,
+    "revogacao_posterior": 319,
+    "redacao_original": 45,
+    "emenda_posterior": 23,
     "erro_compilacao_camara": 2,
     "veto_parcial": 63,
     "obsolescencia_monetaria": 85
@@ -26,7 +26,7 @@
     },
     {
       "source": "LC 214/2025",
-      "count": 18
+      "count": 17
     },
     {
       "source": "Texto histórico (Lei das Eleições (9.504/1997))",

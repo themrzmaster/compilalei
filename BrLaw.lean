@@ -230,6 +230,10 @@ import BrLaw.Norms.Lei14790_2023
 import BrLaw.Norms.Lei14790_2023Refs
 import BrLaw.Norms.Lei14874_2024
 import BrLaw.Norms.Lei14874_2024Refs
+import BrLaw.Norms.Lei15587_2026
+import BrLaw.Norms.Lei15587_2026Refs
+import BrLaw.Norms.Lei15588_2026
+import BrLaw.Norms.Lei15588_2026Refs
 import BrLaw.Norms.Lei4117_1962
 import BrLaw.Norms.Lei4117_1962Refs
 import BrLaw.Norms.Lei4320_1964

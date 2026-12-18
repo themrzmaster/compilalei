@@ -22,7 +22,6 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Dec6514_2008.art19, path := "par1", idx := some 2 }, target := { art := BrLaw.Norms.Dec6514_2008.art112, path := "", idx := none }, phrase := "art. 112" },
   { citing := { art := BrLaw.Norms.Dec6514_2008.art20, path := "par1", idx := some 5 }, target := { art := BrLaw.Norms.Dec6514_2008.art124, path := "", idx := none }, phrase := "art. 124" },
   { citing := { art := BrLaw.Norms.Dec6514_2008.art23, path := "", idx := none }, target := { art := BrLaw.Norms.Lei6938_1981.art17_B, path := "", idx := none }, phrase := "art. 17-B" },
-  { citing := { art := BrLaw.Norms.Dec6514_2008.art24, path := "par4", idx := some 8 }, target := { art := BrLaw.Norms.Lei9605_1998.art29, path := "par2", idx := some 4 }, phrase := "§ 2º do art. 29" },
   { citing := { art := BrLaw.Norms.Dec6514_2008.art50, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.Dec6514_2008.art49, path := "", idx := none }, phrase := "art. 49" },
   { citing := { art := BrLaw.Norms.Dec6514_2008.art54, path := "paru", idx := some 0 }, target := { art := BrLaw.Norms.Dec6514_2008.art18, path := "par1", idx := some 2 }, phrase := "§ 1º do art. 18" },
   { citing := { art := BrLaw.Norms.Dec6514_2008.art60, path := "incI", idx := some 0 }, target := { art := BrLaw.Norms.Dec6514_2008.art46, path := "", idx := none }, phrase := "art. 46" },

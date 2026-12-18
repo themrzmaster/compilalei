@@ -99,7 +99,7 @@ def refs_0 : List Ref := [
   { citing := { art := BrLaw.Norms.Lei9504_1997.art73, path := "par12", idx := some 27 }, target := { art := BrLaw.Norms.LC64_1990.art22, path := "", idx := none }, phrase := "art. 22" },
   { citing := { art := BrLaw.Norms.Lei9504_1997.art73, path := "par14", idx := some 29 }, target := { art := BrLaw.Norms.Lei9504_1997.art73, path := "incVII", idx := some 14 }, phrase := "inciso VII do caput deste artigo" },
   { citing := { art := BrLaw.Norms.Lei9504_1997.art74, path := "", idx := none }, target := { art := BrLaw.Norms.LC64_1990.art22, path := "", idx := none }, phrase := "art. 22" },
-  { citing := { art := BrLaw.Norms.Lei9504_1997.art74, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par1", idx := some 25 }, phrase := "§ 1º do art. 37" },
+  { citing := { art := BrLaw.Norms.Lei9504_1997.art74, path := "", idx := none }, target := { art := BrLaw.Norms.CF88.art37, path := "par1", idx := some 26 }, phrase := "§ 1º do art. 37" },
   { citing := { art := BrLaw.Norms.Lei9504_1997.art78, path := "", idx := none }, target := { art := BrLaw.Norms.Lei9504_1997.art73, path := "", idx := none }, phrase := "art. 73" },
   { citing := { art := BrLaw.Norms.Lei9504_1997.art82, path := "", idx := none }, target := { art := BrLaw.Norms.Lei9504_1997.art83, path := "", idx := none }, phrase := "arts. 83 a 89" },
   { citing := { art := BrLaw.Norms.Lei9504_1997.art82, path := "", idx := none }, target := { art := BrLaw.Norms.Lei9504_1997.art84, path := "", idx := none }, phrase := "arts. 83 a 89" },
