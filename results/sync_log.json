@@ -1,20 +1,9 @@
 {
-  "synced_at": "2026-12-18T15:38:50.382216+00:00",
+  "synced_at": "2026-12-19T14:54:46.330291+00:00",
   "year": 2026,
-  "candidates_checked": 37,
-  "added_count": 2,
+  "candidates_checked": 36,
+  "added_count": 0,
   "dry_run": false,
-  "added": [
-    {
-      "slug": "lei15588_2026",
-      "short_name": "Lei 15.588/2026",
-      "title": "Lei nº 15.588 de 15/12/2026: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que r"
-    },
-    {
-      "slug": "lei15587_2026",
-      "short_name": "Lei 15.587/2026",
-      "title": "Lei nº 15.587 de 15/12/2026: Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), para tipificar o crime de tráfico de animais silvest"
-    }
-  ],
+  "added": [],
   "total_norms": 174
 }
