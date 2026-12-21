@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of LC 214/2025 (urn:lex:br:federal:lei.complementar:2025-01-16;214).
-    Articles/Annexes: 603, total provisions: 4314. -/
+    Articles/Annexes: 605, total provisions: 4321. -/
 
 namespace BrLaw.Norms.LC214_2025
 
@@ -203,6 +203,10 @@ def art10 : Art :=
       ("par6", .vigente),
       ("par7", .vigente)
     ] }
+
+def art10_A : Art :=
+  { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art10-A", status := .vigente,
+    subs := [] }
 
 def art11 : Art :=
   { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art11", status := .vigente,
@@ -1173,6 +1177,7 @@ def art80 : Art :=
       ("par1/incII/ali_n", .vigente),
       ("par1/incII/ali_o", .vigente),
       ("par1/incII/ali_p", .vigente),
+      ("par1/incIII", .vigente),
       ("par1-A", .vigente),
       ("par1-A/incI", .vigente),
       ("par1-A/incII", .vigente),
@@ -2165,6 +2170,10 @@ def art170 : Art :=
       ("par3/incVIII", .vigente),
       ("par4", .vigente)
     ] }
+
+def art170_A : Art :=
+  { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art170-A", status := .vigente,
+    subs := [] }
 
 def art171 : Art :=
   { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art171", status := .vigente,
@@ -3323,7 +3332,9 @@ def art282 : Art :=
 
 def art283 : Art :=
   { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art283", status := .vigente,
-    subs := [] }
+    subs := [
+      ("paru", .vigente)
+    ] }
 
 def art284 : Art :=
   { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art284", status := .vigente,
@@ -3343,7 +3354,8 @@ def art284 : Art :=
       ("par1/incVIII", .vigente),
       ("par2", .vigente),
       ("par3", .vigente),
-      ("par4", .vigente)
+      ("par4", .vigente),
+      ("par5", .vigente)
     ] }
 
 def art285 : Art :=
@@ -3362,7 +3374,10 @@ def art286 : Art :=
 
 def art287 : Art :=
   { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art287", status := .vigente,
-    subs := [] }
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente)
+    ] }
 
 def art288 : Art :=
   { norma := "lc214_2025", urn := "urn:lex:br:federal:lei.complementar:2025-01-16;214", kind := .lc, id := "art288", status := .vigente,

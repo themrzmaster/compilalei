@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T15:06:23.509892+00:00",
+  "fetched_at": "2026-12-21T18:40:58.412560+00:00",
   "norms": {
     "cf88": {
       "urn": "urn:lex:br:federal:constituicao:1988-10-05;1988",
@@ -7,7 +7,7 @@
       "html_bytes": 1846079,
       "html_sha256": "9ea4791f0a58e50ad20cd6934f5a25f8aafa7227c6049460b1ec7cf09d6df9d4",
       "senado_bytes": 485403,
-      "senado_sha256": "20eed4e4586853155564abebe96c29d034d4ed21baa71c2a11af9651ff52e466"
+      "senado_sha256": "aed2b5949b0ca8ac02846134035e796b8f7d6576820ff44d2b2c5eb980c78a8f"
     },
     "dec10411_2020": {
       "urn": "urn:lex:br:federal:decreto:2020-06-30;10411",
@@ -15,7 +15,7 @@
       "html_bytes": 77572,
       "html_sha256": "73734a2e08c42792d727b93fb296f5a103f68cdf5fbeb3ad0a85ee1919ded514",
       "senado_bytes": 10326,
-      "senado_sha256": "bfeb845556dcb79c71b73a80b34af48194b561855d4fe920bfdb213e4c10bb7e"
+      "senado_sha256": "2be52d0bd88f7f632886e7a77f7e19af4fdb0e7f3a6d10272e8451a60f604f2b"
     },
     "dec10543_2020": {
       "urn": "urn:lex:br:federal:decreto:2020-11-13;10543",
@@ -23,7 +23,7 @@
       "html_bytes": 42732,
       "html_sha256": "3342d5854a08c6c476123136dd44f16b37968819a0e26c20a5d25bf7e0f4ab57",
       "senado_bytes": 5241,
-      "senado_sha256": "b2519b7e91b5c660f45ae9d86eaa8abf844fa9c531d924a96894f30a3f0229ee"
+      "senado_sha256": "7570330a4c339f5f2222c112260c0ac138266179aea8281be0810ee76734d7ab"
     },
     "dec11246_2022": {
       "urn": "urn:lex:br:federal:decreto:2022-10-27;11246",
@@ -31,7 +31,7 @@
       "html_bytes": 90723,
       "html_sha256": "dd58fb79988b01131ecb9d16a25d692baf33c8ce43f4a6c0fd84d69b9ab88ad2",
       "senado_bytes": 6233,
-      "senado_sha256": "deea49ed663947a4efcf1d3b26699009d07487def7b1db156a995d51bdece282"
+      "senado_sha256": "f0f9bab2576d29b2340f0ba88d8d58deec644fa5622546aa118acb89b736a168"
     },
     "dec11430_2023": {
       "urn": "urn:lex:br:federal:decreto:2023-03-08;11430",
@@ -39,7 +39,7 @@
       "html_bytes": 52658,
       "html_sha256": "9ac727a584cfef75baa2d7ebe47082e65d2ee7cbe810a5b36a58ed3f16ed2256",
       "senado_bytes": 6316,
-      "senado_sha256": "cdfe3f67970fbef1b668ded77ee4cc1d6c3c4a2e6fd75d396ab2501c88659b04"
+      "senado_sha256": "89cae8e393ed3b8b29afb602d2db2a5e9d266ad9c54bcbaf0537a3c4923f831d"
     },
     "dec11531_2023": {
       "urn": "urn:lex:br:federal:decreto:2023-05-16;11531",
@@ -47,7 +47,7 @@
       "html_bytes": 93308,
       "html_sha256": "964f5c869f1a720deb1db6e2eb1728110ed433a5007d8ca9a794b8cc695633d9",
       "senado_bytes": 13954,
-      "senado_sha256": "c7d93a45ec0533fb1cc6fa57904b0ffe2583bd5866970af1071cf2b399040188"
+      "senado_sha256": "aa62cdeef3007db028b302ccd76b4cb5e86545661e455f58918cf786ef7202f4"
     },
     "dec12002_2024": {
       "urn": "urn:lex:br:federal:decreto:2024-04-22;12002",
@@ -55,7 +55,7 @@
       "html_bytes": 229274,
       "html_sha256": "4598d82f0c4ea6282af05bd1fd5ac9a5e4ef0000c4cedbccd5be6de43a0ae430",
       "senado_bytes": 7134,
-      "senado_sha256": "b84d8c2aa404ef87368f6cf6cc803fd0e71b0791afbdfa56efb83ddaa43686d4"
+      "senado_sha256": "1af21009c75ec8f2d9a51fd476515be174a0c9c6fad02c3757cd2c1a705ee09c"
     },
     "dec3048_1999": {
       "urn": "urn:lex:br:federal:decreto:1999-05-06;3048",
@@ -63,7 +63,7 @@
       "html_bytes": 3715075,
       "html_sha256": "05ac349e3c3b408c2d66bf2c34789f880e02147d82f5c9916565d7348f2af042",
       "senado_bytes": 334582,
-      "senado_sha256": "ea958757bbb5d7dca566fa070dd6cdf88c13e0bbdba9b4346dbe8581c931dc72"
+      "senado_sha256": "d90108f789cbe17225ec587f19dd55e254b138f7f3e2f4d076735be5fd6b262c"
     },
     "dec6514_2008": {
       "urn": "urn:lex:br:federal:decreto:2008-07-22;6514",
@@ -71,7 +71,7 @@
       "html_bytes": 364818,
       "html_sha256": "51f2651076ae76bded350d20f54ddd640223258304b41492e64b6e13ba36585e",
       "senado_bytes": 86765,
-      "senado_sha256": "bd01ad2e96190f9458060c1e3b1e85bf93dddbb442f2f0a685da41eb9b4b3a5a"
+      "senado_sha256": "ceeb02af5662f413ef5ddeaaa1db54088bab080913203232f4ed34ef860e798a"
     },
     "dec6759_2009": {
       "urn": "urn:lex:br:federal:decreto:2009-02-05;6759",
@@ -79,7 +79,7 @@
       "html_bytes": 1349297,
       "html_sha256": "b85fce2c16f14bf83a9c2d8e4a8a578052a93cc03d47cb4e82e599ab173a5260",
       "senado_bytes": 102431,
-      "senado_sha256": "1f8d9c833f138697229aa40d2a8d0e903d389dcaee3aa85fb326f427dda93e0a"
+      "senado_sha256": "de8a02277a5b332f2e6051a83e855f929e7172648116c01343376b54b787c044"
     },
     "dec70235_1972": {
       "urn": "urn:lex:br:federal:decreto:1972-03-06;70235",
@@ -87,7 +87,7 @@
       "html_bytes": 151811,
       "html_sha256": "fb63877607eb15df65f1189423e17cdc53d7549516ec81853df2d7dd7d534fda",
       "senado_bytes": 123795,
-      "senado_sha256": "35cbf5012de3418af9dce15321e7c4ff8d720b87807200f8ef885d1a047e4808"
+      "senado_sha256": "7ed97741b43d524585be498445a74195e1b0f7e0e64108019c69052006d7bcef"
     },
     "dec7212_2010": {
       "urn": "urn:lex:br:federal:decreto:2010-06-15;7212",
@@ -95,7 +95,7 @@
       "html_bytes": 1240445,
       "html_sha256": "3156410f952d935baf8c53c4324929c83f9c8eb5d77bd7767d9e376083621cbb",
       "senado_bytes": 99859,
-      "senado_sha256": "a11c8b364041271a6b764a1c271e155e06616bedd5a844c7790a3598cc162cc4"
+      "senado_sha256": "667787a2394d810d6294fd69e9c4691a89a1eed9e0f6a0bf14d80d684006046a"
     },
     "dec7724_2012": {
       "urn": "urn:lex:br:federal:decreto:2012-05-16;7724",
@@ -103,7 +103,7 @@
       "html_bytes": 185169,
       "html_sha256": "2186b3a3c79136f42fcde40381e04149d7ae00fb10e3d969d349e07eee45e96a",
       "senado_bytes": 27109,
-      "senado_sha256": "94cded57c21b589c4e8bf8f79faff26d710618bee2d47a105f5541be958511ed"
+      "senado_sha256": "213959d83c48591279be8650e1ebc772af3f2694bb3613320b40034ba0123b03"
     },
     "dec7892_2013": {
       "urn": "urn:lex:br:federal:decreto:2013-01-23;7892",
@@ -111,7 +111,7 @@
       "html_bytes": 91263,
       "html_sha256": "f424ca69581290f5904fec67d31cf4246df53715c262f1d67a48bba19e44cde8",
       "senado_bytes": 8761,
-      "senado_sha256": "97e694376d9d4b009ef8c852890adc72799a0aa5c0a176ce94f9eab460e0737e"
+      "senado_sha256": "c7db27529ac51c934fda5dcbfa19d6a15cd57269c8f805beb585951126784e21"
     },
     "dec7983_2013": {
       "urn": "urn:lex:br:federal:decreto:2013-04-08;7983",
@@ -119,7 +119,7 @@
       "html_bytes": 67387,
       "html_sha256": "b9f1225dbb6b4ac96175f80da7e8ca57eb093f7f656547de7b0856b5b249a067",
       "senado_bytes": 11016,
-      "senado_sha256": "77e964fba8542f1e8974795aa67e0ca6188d199bd99b12461ae70ae334cb29b8"
+      "senado_sha256": "8cb878a119510cc269e45ae9d0566b688665f2d7f2555dc74fd2e28e96e8f81d"
     },
     "dec8538_2015": {
       "urn": "urn:lex:br:federal:decreto:2015-10-06;8538",
@@ -127,7 +127,7 @@
       "html_bytes": 66457,
       "html_sha256": "d2d6542e5d65395dd8ce40e84b43e43786c2fa306176b9f7d222b943bfdecadd",
       "senado_bytes": 4897,
-      "senado_sha256": "b22fff436ae8484f9d1741753513d4f6ca9986bb9bd0aafb7fb1f8cb9fd65436"
+      "senado_sha256": "49e7258c001745d5194934fd58f357072852706b3eb7b020f4fa2d331c4b87c6"
     },
     "dec8726_2016": {
       "urn": "urn:lex:br:federal:decreto:2016-04-27;8726",
@@ -135,7 +135,7 @@
       "html_bytes": 284998,
       "html_sha256": "f8f13a0e52c17a763ed0441391ce1852c1c6dfb10f47e5a7e80bf5640badadf1",
       "senado_bytes": 43701,
-      "senado_sha256": "9b981157f5be6a7d65b1b1feee1a2b6455bac830d3ac49aad8ca960cdd9b03e1"
+      "senado_sha256": "39011795157b57f088757dc38d4abd5fd7669aa06a69b174547057a3477e2bcf"
     },
     "dec8945_2016": {
       "urn": "urn:lex:br:federal:decreto:2016-12-27;8945",
@@ -143,7 +143,7 @@
       "html_bytes": 187231,
       "html_sha256": "2540e0aa8d1622320d69a2c4a2fa5dc47f7fe62acdb6361d388539472612c68a",
       "senado_bytes": 9820,
-      "senado_sha256": "ba396e8a62ad6338836f02c107a5742f6e901d3141a80200d8f609a2af2262d1"
+      "senado_sha256": "55d519615e06de98fbfd5dc12fa799d48b6ba2a4d21d38ba4721fcc3b9919308"
     },
     "dec9203_2017": {
       "urn": "urn:lex:br:federal:decreto:2017-11-22;9203",
@@ -151,7 +151,7 @@
       "html_bytes": 65145,
       "html_sha256": "cc9e9c5356e5c1578af402f769c80ee2dd831facae27b0cbb9a5a971d9b38f2a",
       "senado_bytes": 12430,
-      "senado_sha256": "9c0cd686615ea80c9b06f3d86cdfddfa30134e94b0e8a2d547ef985cb5106128"
+      "senado_sha256": "da9cc408e7e512d208073f3a9eeac26512619e36944153c4a9874b5ee316fd67"
     },
     "dec9580_2018": {
       "urn": "urn:lex:br:federal:decreto:2018-11-22;9580",
@@ -159,7 +159,7 @@
       "html_bytes": 2426770,
       "html_sha256": "a00fc69696365e121d223ff26f209b9dccb9894278229e09e03c041f98e03e21",
       "senado_bytes": 6530,
-      "senado_sha256": "a3a1ef44e85baafb49c2c5100d91adc32be5b5100e6553a563274ceb71c0d21b"
+      "senado_sha256": "b5874c04d0bbec454f90dafd2096b4717ab9cfb89e550fa2d80cfb37a88d6a39"
     },
     "dec9830_2019": {
       "urn": "urn:lex:br:federal:decreto:2019-06-10;9830",
@@ -167,7 +167,7 @@
       "html_bytes": 65391,
       "html_sha256": "b0c77af01840042a253a4e843698accdf531c2f49d9183031c2555d23e71bd8f",
       "senado_bytes": 7533,
-      "senado_sha256": "7d515f741754c84d0f86e882368131dec11bb27d363f2d69311c504d81fea9bc"
+      "senado_sha256": "f9bddbebd79e004e2a895fb02c4962b7f3e2a94d517d20318df13adff22048b3"
     },
     "dl201_1967": {
       "urn": "urn:lex:br:federal:decreto.lei:1967-02-27;201",
@@ -175,7 +175,7 @@
       "html_bytes": 55919,
       "html_sha256": "667ed99a25ce6d8be3accff37086954e184385337fe2e5165aacbc0e0febfaf2",
       "senado_bytes": 6317,
-      "senado_sha256": "951300011661b14a32eca9472ca086049dd95af4a3dc27b3d326650d84f2e316"
+      "senado_sha256": "0f630f8fbeacfa4ab928865dde9b3afa1315eb81447c14056358c99a8642e302"
     },
     "dl2848_1940": {
       "urn": "urn:lex:br:federal:decreto.lei:1940-12-07;2848",
@@ -183,7 +183,7 @@
       "html_bytes": 819766,
       "html_sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4",
       "senado_bytes": 316050,
-      "senado_sha256": "90139d461bd87585b929f9ad4998ef14476126e02620d44163849336fad0155b"
+      "senado_sha256": "0048943115e6fa73c6b448f8ff28c3d7c4fbedd31c36931d00a6276dd18105ab"
     },
     "dl3689_1941": {
       "urn": "urn:lex:br:federal:decreto.lei:1941-10-03;3689",
@@ -191,7 +191,7 @@
       "html_bytes": 1914756,
       "html_sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f",
       "senado_bytes": 233675,
-      "senado_sha256": "095caad0e975e770250fa8d23b230d871c343c1fea53439a4b6271805f0a98e6"
+      "senado_sha256": "a61341d5c58c896eff84a233a274503dba2b771e7a5443527caa00ed247d3782"
     },
     "dl37_1966": {
       "urn": "urn:lex:br:federal:decreto.lei:1966-11-18;37",
@@ -199,7 +199,7 @@
       "html_bytes": 296207,
       "html_sha256": "00c8f536cb41df298e06ba50eb8b2be48ea5a304309ce6555c648b4f09cb0466",
       "senado_bytes": 86099,
-      "senado_sha256": "3f0c807846ddd40b9f76c7ba791319c85fe49ec0839d9d3100fd63820626d351"
+      "senado_sha256": "277ecee33d50729155dbf4e0307cde3076566ce6a95424d9572a7d952cd7637b"
     },
     "dl406_1968": {
       "urn": "urn:lex:br:federal:decreto.lei:1968-12-31;406",
@@ -207,7 +207,7 @@
       "html_bytes": 92530,
       "html_sha256": "78901e81da840b16c1971ef13c05ff6b26dc04737408a59d44d940927941ab13",
       "senado_bytes": 12453,
-      "senado_sha256": "4daebe2cd384d74dba8d4134b1acc5eac10a8878936f29dabbb65544be0f597e"
+      "senado_sha256": "7a038530add4f4d8adab5440bf2b392eb9a74bfc9101d4efd4bf136b6ef078f5"
     },
     "dl4657_1942": {
       "urn": "urn:lex:br:federal:decreto.lei:1942-09-04;4657",
@@ -215,7 +215,7 @@
       "html_bytes": 73523,
       "html_sha256": "e2aa961baf8e36b8583c7b0a2b41b57b36f3ec02091ddbed571e4c41adbefca6",
       "senado_bytes": 24909,
-      "senado_sha256": "6cd80469d4ba11a66e653ce64f53d24d284b42a0100167214f4b5bf858e601bd"
+      "senado_sha256": "b31acb3c28809514ef6ec490a09f42b8bdfc47f68b0ffcf7366cb393be6c7963"
     },
     "dl5452_1943": {
       "urn": "urn:lex:br:federal:decreto.lei:1943-05-01;5452",
@@ -223,15 +223,15 @@
       "html_bytes": 1790529,
       "html_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
       "senado_bytes": 857421,
-      "senado_sha256": "fb52b19b924803c6ce15fb42128ad39a65600a9b1b098bd8f52ce1441ad13c39"
+      "senado_sha256": "0eadd338a2123800a76aa27ec461188c992158c0ab976293491616d96b28a99e"
     },
     "lc101_2000": {
       "urn": "urn:lex:br:federal:lei.complementar:2000-05-04;101",
       "short_name": "LRF (LC 101/2000)",
       "html_bytes": 245040,
       "html_sha256": "23a004f105e52e32ed70724b477c66ee0d31c07b39776eb0a6b59d0cca16ac34",
-      "senado_bytes": 98839,
-      "senado_sha256": "befae377e8d34be66af37390db0a7ab170a8cef6c8fc210473130289eaa97e59"
+      "senado_bytes": 99567,
+      "senado_sha256": "b02e71a34f672e1f65bff3c41fbb227f119eea5713926348316add418aaee297"
     },
     "lc105_2001": {
       "urn": "urn:lex:br:federal:lei.complementar:2001-01-10;105",
@@ -239,7 +239,7 @@
       "html_bytes": 58526,
       "html_sha256": "cf8975879f0bfe6dd4848f26aae4a642706c19330149b55867b373115b4052f4",
       "senado_bytes": 7636,
-      "senado_sha256": "b0a387a46ff1ea24cb854e07681f5288f7002589d9936d06c4237fd1d5972d53"
+      "senado_sha256": "4a90983f865a3c7be924739363de87ccf46b0c5d1b57515fbe3b8b4b3f2a64e3"
     },
     "lc109_2001": {
       "urn": "urn:lex:br:federal:lei.complementar:2001-05-29;109",
@@ -247,7 +247,7 @@
       "html_bytes": 121415,
       "html_sha256": "1d1064b779016729e4122e247ea1e4972247629f9366eb8c1c83b6117a5ca71d",
       "senado_bytes": 5541,
-      "senado_sha256": "c21e99d036527416c1e84c0533d93e2b534bdc75d1c55abeafb5d365b778f141"
+      "senado_sha256": "1b7f8ff90be8a9c7136fb6c49762788668fb0dc7442386acd95425319e107dcf"
     },
     "lc116_2003": {
       "urn": "urn:lex:br:federal:lei.complementar:2003-07-31;116",
@@ -255,15 +255,15 @@
       "html_bytes": 131829,
       "html_sha256": "9f3ea2baf131b8f9712267d503a5a2153ec5c9616d8e8bdd002e4797c70b9a90",
       "senado_bytes": 21111,
-      "senado_sha256": "46bef22a7db168b267256995e2c7e5a1252a26de5a766cd1e14290c0f4bbebe7"
+      "senado_sha256": "553b431175a1f128cc8e786d37cbc5e53fe9f0ea0aae73bee47fa4143ae40738"
     },
     "lc123_2006": {
       "urn": "urn:lex:br:federal:lei.complementar:2006-12-14;123",
       "short_name": "Simples (LC 123/2006)",
       "html_bytes": 799161,
       "html_sha256": "7d55536525fee478097973f81723bbb08632ddebfe0a5e3ac854f40f6bdd8b5a",
-      "senado_bytes": 144070,
-      "senado_sha256": "ad66652fff7e4b21e0fa895e47d9319a1d8ef811b667732bd35c83a6be429d28"
+      "senado_bytes": 145205,
+      "senado_sha256": "3745cc7afd3bbadc79dac389fb54b52a9c2adfa81b668f9168fdbdfaf07697b0"
     },
     "lc160_2017": {
       "urn": "urn:lex:br:federal:lei.complementar:2017-08-07;160",
@@ -271,7 +271,7 @@
       "html_bytes": 51569,
       "html_sha256": "1d4edb59079f3c59756bca7ea818979cb5f8eb6ad019999d9d41b0c856193706",
       "senado_bytes": 8689,
-      "senado_sha256": "965660a23eec4c40a3593f0f5768f620629afd7715e0b93b3c03661ace565d0d"
+      "senado_sha256": "94d78e616a964c035f3446cacd6d3d7b6181aeee7773d631357b179cc3cd0294"
     },
     "lc187_2021": {
       "urn": "urn:lex:br:federal:lei.complementar:2021-12-16;187",
@@ -279,7 +279,7 @@
       "html_bytes": 143639,
       "html_sha256": "6ba7e788f311467c9279cb00e2615226ab3fcb6394ab9f58194a7bd43b1f48b0",
       "senado_bytes": 13729,
-      "senado_sha256": "c4ab1d57fe6f98168bd1bc43dfb351d320a4dea8124d050229f8352ca60d477e"
+      "senado_sha256": "6639f686f72ade958d7776a751ae4c43d8568b6e21839eb89628a2051fc36586"
     },
     "lc192_2022": {
       "urn": "urn:lex:br:federal:lei.complementar:2022-03-11;192",
@@ -287,7 +287,7 @@
       "html_bytes": 61355,
       "html_sha256": "8fe77bc775d528b9d30aafd54d45d1d2a05700c33c52e0121f6c9b6e8258d759",
       "senado_bytes": 13281,
-      "senado_sha256": "3880553338ebf3d5750feab257226fe9635f117a055b0af33f0b27b704715fc2"
+      "senado_sha256": "4f8b020c33616e961c65b0068681910d1cd125350d1fc04aa523ba31efcd753f"
     },
     "lc200_2023": {
       "urn": "urn:lex:br:federal:lei.complementar:2023-08-30;200",
@@ -295,15 +295,15 @@
       "html_bytes": 90023,
       "html_sha256": "d6c7a67842f230a3de48a23dc55178ec0b1a26e323e49efa928fff3b9b867a0e",
       "senado_bytes": 25050,
-      "senado_sha256": "29437fcb0c9ec163b2d1a31a1460b0af27bdad243fbfae00ce08c83a51a7cf33"
+      "senado_sha256": "366ee5b7016021790ed5e6e0e868732b1f10ac30972e21033d4769d08c7f46f9"
     },
     "lc214_2025": {
       "urn": "urn:lex:br:federal:lei.complementar:2025-01-16;214",
       "short_name": "LC 214/2025",
-      "html_bytes": 3095827,
-      "html_sha256": "dc87a43e7a4c293bc3c47817754286438db33a7c42472eb0400258e7707a2bde",
-      "senado_bytes": 145715,
-      "senado_sha256": "a77c0e340fd5eceb87f3dcd2f2aff136a3a5e15d415b7b32bad0c9218f952f0b"
+      "html_bytes": 3102970,
+      "html_sha256": "1b46178bcbe3fb623e2460a8a1cd9faf9aa18eba52b508d75946caeb23af435b",
+      "senado_bytes": 151305,
+      "senado_sha256": "9c575a4cebef8d1c2ccde74620b6f6eb69f419c0fd084ad9b104466feeb682b3"
     },
     "lc227_2026": {
       "urn": "urn:lex:br:federal:lei.complementar:2026-01-13;227",
@@ -311,7 +311,7 @@
       "html_bytes": 1098650,
       "html_sha256": "b37439ce472e4b8e43dc4b2bc477b0fad86225ca98ba1a9504a915c2437d24fb",
       "senado_bytes": 38574,
-      "senado_sha256": "d44c87ca34b049f40b3e00a17f129321fffa223db8786a574fd5f78fe2aa1d91"
+      "senado_sha256": "8f35133f3a6769bfc1d2bc11963e993227688ed7243f1cb4d08b3513251159f1"
     },
     "lc229_2026": {
       "urn": "urn:lex:br:federal:lei.complementar:2026-03-30;229",
@@ -319,7 +319,7 @@
       "html_bytes": 34512,
       "html_sha256": "b0aaaa4aac84a2c2adf27716109e26ceefc79fd6e598fa415ccc5115d236036b",
       "senado_bytes": 7553,
-      "senado_sha256": "4d56fff332f1edd7ddcaff3530c36bfb490fa2576b8e6fc0d84ee681ae878cb8"
+      "senado_sha256": "a8bc283fd73ec1a1a02ceebac426c126121d9a869f1b35f4b262ef903b00f172"
     },
     "lc235_2026": {
       "urn": "urn:lex:br:federal:lei.complementar:2026-08-27;235",
@@ -327,7 +327,7 @@
       "html_bytes": 71546,
       "html_sha256": "eebfcd1fc894dce83f07416ef95c960a4a492166683e27912be3f9b504ff3909",
       "senado_bytes": 13296,
-      "senado_sha256": "bc95599382f328c93f10e84d009fec54e793233ea46c377472b5517e2a3a23c7"
+      "senado_sha256": "b1b51106724ad904617a60d61566a80c495677f7281542e231679792a68183fd"
     },
     "lc24_1975": {
       "urn": "urn:lex:br:federal:lei.complementar:1975-01-07;24",
@@ -335,7 +335,7 @@
       "html_bytes": 45686,
       "html_sha256": "ba12889aa6df6a3a6a43fab44da556825d6a155fc0d7466b7e46fa06d0ea075c",
       "senado_bytes": 5602,
-      "senado_sha256": "40a280aab3eda55173d5fe0c5de43bc116503e1318293c8b676a0319c1153e27"
+      "senado_sha256": "c6907148fced153ed543c5438e9d55c946ba195c17123703e6b9545a92eeaf16"
     },
     "lc63_1990": {
       "urn": "urn:lex:br:federal:lei.complementar:1990-01-11;63",
@@ -343,7 +343,7 @@
       "html_bytes": 53635,
       "html_sha256": "e232857beb8167891b7f527e3cd2fb597bacead1333d4eac9c1ca0b58e2724a4",
       "senado_bytes": 8241,
-      "senado_sha256": "fb4505b58969838fa457600b59e6f7b91b3b0a64f3858f473b9bdc1c616c5e0e"
+      "senado_sha256": "ebbd6c3f2d2d561beaa3bd570178a185f26f6471112625283282fad68edc420c"
     },
     "lc64_1990": {
       "urn": "urn:lex:br:federal:lei.complementar:1990-05-18;64",
@@ -351,7 +351,7 @@
       "html_bytes": 102659,
       "html_sha256": "92231bacd758772acf394c956ff25c37776aee09786e4760de1c48f5e73ea053",
       "senado_bytes": 17471,
-      "senado_sha256": "75df92aa58f10efb231a35211f585d52cb069ac714943a58426312c8c03bbf1d"
+      "senado_sha256": "b61734097a8ac9812a60df8f6b26e9dd9e9b2cb5c9827fab6bdc0fd476714d56"
     },
     "lc7_1970": {
       "urn": "urn:lex:br:federal:lei.complementar:1970-09-07;7",
@@ -359,7 +359,7 @@
       "html_bytes": 45404,
       "html_sha256": "dc61c101ddac28759429512e57195dc74ec2477872309c85ed50c5f31f743b14",
       "senado_bytes": 30524,
-      "senado_sha256": "62e3e37cf9a8e20917584d90227aac3eba6265ed3a132c63a3d2de3d20d7adae"
+      "senado_sha256": "36f3a979e274d0183f615a1f1f77d60358bba96db7c504fe93bf943fe07aa4d6"
     },
     "lc87_1996": {
       "urn": "urn:lex:br:federal:lei.complementar:1996-09-13;87",
@@ -367,15 +367,15 @@
       "html_bytes": 193601,
       "html_sha256": "3498199298b3a4ae43e142c5ab87dd0dab22a82a3fe3f520e7e52e6f81aeaa0f",
       "senado_bytes": 44859,
-      "senado_sha256": "573bf1b2571471132cd189a90abf56a71d1f7d77ce055b620d10dd60d9da12a8"
+      "senado_sha256": "f75eb1c5ca8fbbcf61557d78954c3bc88d57c8363c9b78fb7c9e61f42b498ed9"
     },
     "lc8_1970": {
       "urn": "urn:lex:br:federal:lei.complementar:1970-12-03;8",
       "short_name": "LC 8/1970",
       "html_bytes": 22948,
       "html_sha256": "af8fb96e5d24f4f1e88165cc49667d9f02fc4f50fd4ffe02bf11452f9bb0b9f7",
-      "senado_bytes": 30475,
-      "senado_sha256": "202588bd169ffd5065149b6841d1b2c591cfcc25cca4497c96444298afb17075"
+      "senado_bytes": 53745,
+      "senado_sha256": "bff1b6d734af80963bf7dec91ca0edc6206857fc839b61bd2045900f5c698cdc"
     },
     "lc95_1998": {
       "urn": "urn:lex:br:federal:lei.complementar:1998-02-26;95",
@@ -383,7 +383,7 @@
       "html_bytes": 68651,
       "html_sha256": "cf0a285b41a44c09594a305b27961e3e35df36de27df240d4dcee0f63b511c2d",
       "senado_bytes": 6152,
-      "senado_sha256": "5849afcfb9fe69d6487ea2b0e5ea633fb4e6b92fee3516829746424c67c08a29"
+      "senado_sha256": "ffeedb8c7fd1bc9113e6ad3a5232bee088c6a2418bfc6ba88c0448d6f2cc8f9a"
     },
     "lei10147_2000": {
       "urn": "urn:lex:br:federal:lei:2000-12-21;10147",
@@ -391,7 +391,7 @@
       "html_bytes": 46154,
       "html_sha256": "0302c7681410d0f6d616c24421ffa6be177b8cb5bb7b02646428d8f7bd873b88",
       "senado_bytes": 17413,
-      "senado_sha256": "dd12e51115829966190c769888b226f2ad9bfe5c26c36329d2986e15ae80e62f"
+      "senado_sha256": "198421c21e87786d7bf545f16f66646679eeb013a3f50e4c659ad4cbe3cf00f9"
     },
     "lei10214_2001": {
       "urn": "urn:lex:br:federal:lei:2001-03-27;10214",
@@ -399,7 +399,7 @@
       "html_bytes": 43919,
       "html_sha256": "7b8d986cdf01b8197c871e1621f9e12815f2a71eb923dd337e10c7ba8f1aa886",
       "senado_bytes": 6497,
-      "senado_sha256": "5d6e4470dc0be75103e12180073bfab16248c468c4be18cbcbe76ed4589fb5e5"
+      "senado_sha256": "767edd25869f23a41391ebbfdffc5eb3c9d4bb477ef19cf49e178f34fec40899"
     },
     "lei10257_2001": {
       "urn": "urn:lex:br:federal:lei:2001-07-10;10257",
@@ -407,7 +407,7 @@
       "html_bytes": 149478,
       "html_sha256": "b7bf41cf8aefcbcca7445e09f29bd6b57c87c960484f802e6d6a61e00aafef21",
       "senado_bytes": 28541,
-      "senado_sha256": "31c109905fb4378c3f84558267b376cf354c1e12feec4f06bf6290ed9bea4db8"
+      "senado_sha256": "eef49c29d0473434e60b2b6e0a8da839db93c9a7e2f4b442733f6392c3b77056"
     },
     "lei10406_2002": {
       "urn": "urn:lex:br:federal:lei:2002-01-10;10406",
@@ -415,7 +415,7 @@
       "html_bytes": 1572679,
       "html_sha256": "fd56e0293f86adda653a0ca404dd877dbc26215e161bc4f6ed39864eadd855af",
       "senado_bytes": 205523,
-      "senado_sha256": "b4ee287d7170137f81f513a9b654b48eed0e7510482ea56c532452e1ef4a763f"
+      "senado_sha256": "f3b7e80ccc97ecca7faf151618be19b91f3a7d71084153d2301d561d8bceed39"
     },
     "lei10485_2002": {
       "urn": "urn:lex:br:federal:lei:2002-07-03;10485",
@@ -423,7 +423,7 @@
       "html_bytes": 73861,
       "html_sha256": "696b5b7f4d4aafeb29cd5305f96d01eca233ce3b9d4f779e161a71f4c2bad313",
       "senado_bytes": 11593,
-      "senado_sha256": "b322fb41409b3651a8aa253a33b228bb59f712c17d6b461d0f2996c5cfef27b9"
+      "senado_sha256": "f9a5e1139830b60c19f566244ea89bcfdab86eb184fd6f35d455e022fd3a9c89"
     },
     "lei10522_2002": {
       "urn": "urn:lex:br:federal:lei:2002-07-19;10522",
@@ -431,7 +431,7 @@
       "html_bytes": 222223,
       "html_sha256": "f44962f3fae341362f328f18ced0a95bab1819adfddebfe86b331fb1fba331db",
       "senado_bytes": 100335,
-      "senado_sha256": "952ee6d09424a3b69f66ec376961502b41a0d9fcf1ca86138d3cf6f04aa9c005"
+      "senado_sha256": "337273df064bc16e58ba4bf1e7d6be0820350266a6e4648a5b5cee47ca53aea0"
     },
     "lei10637_2002": {
       "urn": "urn:lex:br:federal:lei:2002-12-30;10637",
@@ -439,7 +439,7 @@
       "html_bytes": 196963,
       "html_sha256": "634877970c4f749e2afb7c0e96b7ee798eb131c7a062d7f75e62946d51ae822d",
       "senado_bytes": 71129,
-      "senado_sha256": "d97d5858526dd71bf5063fda3148a27b64a771f0de33de1149123d785522be61"
+      "senado_sha256": "782ea44661e965a2cf8dc92caabbdeb72a38634749ba1506f8f4938ea52be7c6"
     },
     "lei10741_2003": {
       "urn": "urn:lex:br:federal:lei:2003-10-01;10741",
@@ -447,7 +447,7 @@
       "html_bytes": 200894,
       "html_sha256": "3698c7144b21d1a598da5748032b649a58601405d12ddcc3ed5f37eae08ebdfc",
       "senado_bytes": 51291,
-      "senado_sha256": "833ee5a4a4fefce99e49080d73337f2aab81704faf974f5f7fa2030d12a78c48"
+      "senado_sha256": "f91bd350b52181f71bc17c5ae96318f8125494659f4fd09d44e43423ada4634b"
     },
     "lei1079_1950": {
       "urn": "urn:lex:br:federal:lei:1950-04-10;1079",
@@ -455,7 +455,7 @@
       "html_bytes": 118191,
       "html_sha256": "026dd4bc34b311d6cc5e41fc630e7a2ed6305897b0892340970388b5374cc48c",
       "senado_bytes": 6916,
-      "senado_sha256": "0877c1257e44deb62daf0a7ac934a479ad0dfc67f485954be14305cd5e19f77d"
+      "senado_sha256": "df5c7ade56475c840a4d52248e96e01ad862b1bfcdae1c244860e0ff0a5d1736"
     },
     "lei10826_2003": {
       "urn": "urn:lex:br:federal:lei:2003-12-22;10826",
@@ -463,7 +463,7 @@
       "html_bytes": 124561,
       "html_sha256": "0e0c435410b964bdc25c4ca876c6d6c9390f16ee59e8264219ede9e4826797ad",
       "senado_bytes": 56217,
-      "senado_sha256": "af0a94c0ccf9fcce5e955c87c43c88d1fb2be8e5527f57f711f63d4f15818c15"
+      "senado_sha256": "428c8b57dcfa33146d13167de7e85eaf609c55205e6dea4bc2ce67b55acbc508"
     },
     "lei10833_2003": {
       "urn": "urn:lex:br:federal:lei:2003-12-29;10833",
@@ -471,7 +471,7 @@
       "html_bytes": 408420,
       "html_sha256": "561ef82456b41002056a2199b9302ec93ff8110e40a331e729753ba5c2275152",
       "senado_bytes": 119235,
-      "senado_sha256": "e6f7a775038774ebafb7a1f431b1a3581d863562ca5c26e45a116e6b55183b5a"
+      "senado_sha256": "7979980a0868b73d02ae8f16ae6b7543065974f6a07ab8d9bd85bede09bf3db7"
     },
     "lei10865_2004": {
       "urn": "urn:lex:br:federal:lei:2004-04-30;10865",
@@ -479,7 +479,7 @@
       "html_bytes": 336277,
       "html_sha256": "337e65a9d3258701f4ca8fe6ab522a44d5012ae9c502bffacd8d26f8330e4ea0",
       "senado_bytes": 122225,
-      "senado_sha256": "ff5125ccde5532109e994d57b185f8e71aeb56134710daf8e2c6cb165a2f97f9"
+      "senado_sha256": "542732ad31c6d071430c1a4a5e18bb06ea83b71d746e30be7b133d9bff19736b"
     },
     "lei10931_2004": {
       "urn": "urn:lex:br:federal:lei:2004-08-02;10931",
@@ -487,7 +487,7 @@
       "html_bytes": 222901,
       "html_sha256": "f14d4ebc9da5ac0574380be64f820083497e839cc776be60af1b5c3702c85f36",
       "senado_bytes": 43479,
-      "senado_sha256": "370d8c39733730425e900ed99a08b02ebb88b622b4b995b9e4b17fad6b7806d7"
+      "senado_sha256": "4d153e4ea88fd618c18df2ce8bf3aa2122dec2f0213cc720120f2ff39e470793"
     },
     "lei10973_2004": {
       "urn": "urn:lex:br:federal:lei:2004-12-02;10973",
@@ -495,7 +495,7 @@
       "html_bytes": 142393,
       "html_sha256": "7dbb220387ad370fdf9b0b85b04689f8aada885dfd9b37b13a11f2ad568f70a5",
       "senado_bytes": 37875,
-      "senado_sha256": "0aa516e5ac040e931c057d515c508f6e758587c22a53937796211f9ebd66536b"
+      "senado_sha256": "a5266e948ddbf6e219103a9c918f9e5894cd2c8922a748e52ac3ed45e7b807fe"
     },
     "lei11033_2004": {
       "urn": "urn:lex:br:federal:lei:2004-12-21;11033",
@@ -503,7 +503,7 @@
       "html_bytes": 93107,
       "html_sha256": "d9cf60b55b89cab46288d94aafdc50aae1e1603cd73ab606c52e81be3a721e5f",
       "senado_bytes": 33294,
-      "senado_sha256": "91b1cf4b4911426179c4a7a2301418fd4f15e2c9999db4526fae479e677f69d9"
+      "senado_sha256": "b315a5ab653fc738af0f41578a8a2408faaa35ff8dccb78ec292b9c3d31043cc"
     },
     "lei11051_2004": {
       "urn": "urn:lex:br:federal:lei:2004-12-29;11051",
@@ -511,7 +511,7 @@
       "html_bytes": 111557,
       "html_sha256": "1cf6add0348261289dc36a2a6d7df4967584c4189a94c19d292eda78c58785b4",
       "senado_bytes": 20035,
-      "senado_sha256": "b992ceac62563f75fede478df1697a810d4599a2ae0035592ba9044eed28774e"
+      "senado_sha256": "f7b33a7e9a098f1bcdef52703cb3e14c1a73e2428f86d75840d1e9802ce2c04a"
     },
     "lei11079_2004": {
       "urn": "urn:lex:br:federal:lei:2004-12-30;11079",
@@ -519,7 +519,7 @@
       "html_bytes": 113776,
       "html_sha256": "3d221fa304248285c76e105baa161d79afafc14eeff0fca8e5204e15705e2b10",
       "senado_bytes": 24413,
-      "senado_sha256": "5a714815645707c0899cb269ab8c2b17f2c2aa66dcbb0341dbe7a2385f0d079f"
+      "senado_sha256": "15ac1a9d007aa813474f3dcef8b6b4f58110f2acd3b2d91c218d6ba9f54f04c9"
     },
     "lei11096_2005": {
       "urn": "urn:lex:br:federal:lei:2005-01-13;11096",
@@ -527,7 +527,7 @@
       "html_bytes": 110773,
       "html_sha256": "a4ed3db728ccce6d1a876d4857c30ead40906dfa3962303bf8eb46731998b2af",
       "senado_bytes": 15387,
-      "senado_sha256": "1adc5d933a3db11108a22ec313b1c1ca99637cc495df17cf2c5c596b6c9c6e2c"
+      "senado_sha256": "a3b09c1f96cc4fa932bdba9a41323e148eb90f71859b1bc2a6d9fa5171546ed0"
     },
     "lei11101_2005": {
       "urn": "urn:lex:br:federal:lei:2005-02-09;11101",
@@ -535,7 +535,7 @@
       "html_bytes": 530172,
       "html_sha256": "6553f3fdc9dfbd1ef2751695c0cd964ec838f99572cbfe00f1ae368131922ff7",
       "senado_bytes": 73465,
-      "senado_sha256": "4f0dc16d4fd51882d36f03d462006dc28fd9e9c742b786693c36a52ed970e298"
+      "senado_sha256": "3088113594fc612203e13ddba3447e398e84d66856dec18077c122fc99e0b0a4"
     },
     "lei11107_2005": {
       "urn": "urn:lex:br:federal:lei:2005-04-06;11107",
@@ -543,7 +543,7 @@
       "html_bytes": 65633,
       "html_sha256": "abb137355f9a83893ef373dbb4bd8eee8a5b61a3a63146e096fed7796747e091",
       "senado_bytes": 9212,
-      "senado_sha256": "5dcfe11ba862d3c8efbb0f82ec0eaf28b8fe2ec0c120e74a825ca082fa598677"
+      "senado_sha256": "21e2a8135422a030abe28b29b72df5c526deb7f40c7787ac31ce69b937c73c98"
     },
     "lei11196_2005": {
       "urn": "urn:lex:br:federal:lei:2005-11-21;11196",
@@ -551,7 +551,7 @@
       "html_bytes": 458464,
       "html_sha256": "55756a983f8c79f69a0a84de730278f26060868a5e5102eb2a68cc36fb80a37a",
       "senado_bytes": 139289,
-      "senado_sha256": "35ed67c66383c6877ec92f2afeb66c2cfc79df6354dadbc0894c7a5fdb46aa0a"
+      "senado_sha256": "eb4bff4b1c8cf1b219f8e5e6ea8fa16a1bd8f67a8b0343c95c316d269395c176"
     },
     "lei11326_2006": {
       "urn": "urn:lex:br:federal:lei:2006-07-24;11326",
@@ -559,7 +559,7 @@
       "html_bytes": 40734,
       "html_sha256": "095faa8ae37c3e537a188faec24e8b7a097ab31a33a9cfb8a0e2a2713581beaf",
       "senado_bytes": 10112,
-      "senado_sha256": "72129190bde1ee8293e37c29f65db3747467720f6d702471e5fe3d91fb9db436"
+      "senado_sha256": "33b96ea614ff7e474fcd9f1730fed6b1b6ebe423a2b0759fc61726ddcde1d3f5"
     },
     "lei11340_2006": {
       "urn": "urn:lex:br:federal:lei:2006-08-07;11340",
@@ -567,7 +567,7 @@
       "html_bytes": 130690,
       "html_sha256": "b02420f09f0ce1a4de35f39efe44c79e4d6953a64342d2155813c7485fe92f8a",
       "senado_bytes": 47701,
-      "senado_sha256": "4479b916e3ac7d88ae9b5816c394dd9d781a1be568c4cfc37f844b699a60b484"
+      "senado_sha256": "9b4cdfe993483fd695652e69c035811889f7f1c52221b0d18b4d45bdfe70a945"
     },
     "lei11343_2006": {
       "urn": "urn:lex:br:federal:lei:2006-08-23;11343",
@@ -575,7 +575,7 @@
       "html_bytes": 220252,
       "html_sha256": "29883ee3f9bb91c410b2acc6a0a7d506938516ea69f985da6e429f7f4e6c0d4b",
       "senado_bytes": 48341,
-      "senado_sha256": "e78cb42b2bdddf877fd6bf5d6bb8579d67b71491c999ce3aef85f00b7904a2e5"
+      "senado_sha256": "5027d0763b6ea31635b440d05dcf13868a0c9612d377fb262c7c0601296cbb4d"
     },
     "lei11488_2007": {
       "urn": "urn:lex:br:federal:lei:2007-06-15;11488",
@@ -583,7 +583,7 @@
       "html_bytes": 120446,
       "html_sha256": "a0ce5c56dcb8869bef56407db6662c777a956d12cef61ca8ceeafa73608116c5",
       "senado_bytes": 35160,
-      "senado_sha256": "788841f1bd70203aaf194ae9952ba0c6abce810c3b837ad0691a64fa7324d853"
+      "senado_sha256": "313e255e2502e1b6d1d42a61363de8560b1227f7a70632e228000677a9f4172d"
     },
     "lei11508_2007": {
       "urn": "urn:lex:br:federal:lei:2007-07-20;11508",
@@ -591,7 +591,7 @@
       "html_bytes": 138291,
       "html_sha256": "5ab8260f90b73b899b5c9f785158ef95a719aa74d83f3cd7b45bd5857f78cc41",
       "senado_bytes": 41221,
-      "senado_sha256": "eb723ed95113245f242d3273f023e1f9d3075515ec22fc0b0502ebdaa11b68c9"
+      "senado_sha256": "7b5a63b372298ed091edfe98eeb8674a28d64ac08a04fb9e98b58d0a55802b85"
     },
     "lei11898_2009": {
       "urn": "urn:lex:br:federal:lei:2009-01-08;11898",
@@ -599,7 +599,7 @@
       "html_bytes": 61153,
       "html_sha256": "b6a93a7fc44499956a7c8a23e2a00f02a8b764721b6127681d0fe4cc6e311ee2",
       "senado_bytes": 4516,
-      "senado_sha256": "7eaf85f02973aa8c1a6a612322b4d41ecb371437dda8a69bc48f827494a0f7be"
+      "senado_sha256": "42ae72d8e8fee01dd470f6100c919d58bebda97dd7e76e44b943295755d3cbff"
     },
     "lei11945_2009": {
       "urn": "urn:lex:br:federal:lei:2009-06-04;11945",
@@ -607,7 +607,7 @@
       "html_bytes": 130542,
       "html_sha256": "033ed7c871f389e954ad0c5ade6a407d56a9393001efb7c6ed1e614a45ef87b5",
       "senado_bytes": 23412,
-      "senado_sha256": "ee11746ca8dea62ceac9497f6fc0d019018e229afea7a28049bcf594101508de"
+      "senado_sha256": "0b5b3ef3d13822b39396a6400edef2afb0abac8faa2675cc883b332d890c9104"
     },
     "lei11952_2009": {
       "urn": "urn:lex:br:federal:lei:2009-06-25;11952",
@@ -615,7 +615,7 @@
       "html_bytes": 157683,
       "html_sha256": "cbd80f080055328ce05997f1b79a6f8a13695a691c5e76bce8d61099f0558f71",
       "senado_bytes": 52280,
-      "senado_sha256": "f5a48190b21b0a2f7cd7e203ade4ff2c3c3129e11468a5bf64c70179902af400"
+      "senado_sha256": "2e944239aa84fe3d4812263dbdfd290a2319776378e72bab338c7abcb9b38fdf"
     },
     "lei12016_2009": {
       "urn": "urn:lex:br:federal:lei:2009-08-07;12016",
@@ -623,7 +623,7 @@
       "html_bytes": 57177,
       "html_sha256": "29a328708f9d88403aa2b428b2e2be957b00da362f6a8659f56cffd125f8ab32",
       "senado_bytes": 6776,
-      "senado_sha256": "d84a58f346838f8bf6b54dec4ebe5e79aab76f2228130a242fc0de4c6dcdcd2a"
+      "senado_sha256": "bdf83745897ed7a44479dd91afa9351eb9342bfe7e883954ba0b29040f4e52b3"
     },
     "lei12249_2010": {
       "urn": "urn:lex:br:federal:lei:2010-06-11;12249",
@@ -631,7 +631,7 @@
       "html_bytes": 816390,
       "html_sha256": "f527fce9dc0d3a1c9f2d086037aeaf4298c2fc93f366aa61cb2ed82c6b3c4e87",
       "senado_bytes": 82586,
-      "senado_sha256": "58a184144a447d17f860281a9823f7572ba55dae56871d2f60e78d78a2ab7960"
+      "senado_sha256": "e7f8514dd71e5bb6bf38b562bca4a35519bfa3712b4ef6e09253f50eef967d84"
     },
     "lei12350_2010": {
       "urn": "urn:lex:br:federal:lei:2010-12-20;12350",
@@ -639,7 +639,7 @@
       "html_bytes": 215122,
       "html_sha256": "7ee459014267ee43f539413d578c04a8e68cf50e17d8380c66b37ed2faa071f1",
       "senado_bytes": 30342,
-      "senado_sha256": "05f6ee56aa28f6f13f6c06ffa7291ecff59dd9e3490db781649852ccc86245a3"
+      "senado_sha256": "ead4362eaa11ae058e3cd3179bc6efec09f44cb31fce814cbcb92feebb1b38a4"
     },
     "lei12351_2010": {
       "urn": "urn:lex:br:federal:lei:2010-12-22;12351",
@@ -647,7 +647,7 @@
       "html_bytes": 162792,
       "html_sha256": "6e69ef16f2636277deb7f9a1f103cada4ecb52026ebef44f8b3eea279dc652b7",
       "senado_bytes": 49866,
-      "senado_sha256": "07f48b89ed9c028c3f5e32c0f0fb242312e5694af0f2ca2641d3707c1a95f73d"
+      "senado_sha256": "f069903315d3b0801c6a7d41ce0759d7baeb3fe063cc0ea3d48db84586feccda"
     },
     "lei12431_2011": {
       "urn": "urn:lex:br:federal:lei:2011-06-24;12431",
@@ -655,7 +655,7 @@
       "html_bytes": 179092,
       "html_sha256": "796beedb2526b8cb8a498cd04fc8106a7ce8f1160339b1623212356d657b65f7",
       "senado_bytes": 32506,
-      "senado_sha256": "22c5e679015db1e9000a1761601af242fa710acc68245052e39286bdd71f1ebd"
+      "senado_sha256": "132ad01e1d9c096e804904d7bcaa7bcef86df9500c8a4f8f76bc3717e9f3e62f"
     },
     "lei12527_2011": {
       "urn": "urn:lex:br:federal:lei:2011-11-18;12527",
@@ -663,7 +663,7 @@
       "html_bytes": 109893,
       "html_sha256": "879f1f2a828e39d6928786f523957b5c71f68b04c4132a0d541e0b65a8f51130",
       "senado_bytes": 13970,
-      "senado_sha256": "3079f3e7c2903e8f75e45773dcb00bc885701027666d436522181db41b59940f"
+      "senado_sha256": "9670ba08b37fd2bf5231138d9524b7b939b558d0c2b532cd8bfb299aef4f3a58"
     },
     "lei12529_2011": {
       "urn": "urn:lex:br:federal:lei:2011-11-30;12529",
@@ -671,7 +671,7 @@
       "html_bytes": 203342,
       "html_sha256": "66a282b07e57b1ff26a8bd0ba5a4104584906c34be68518f7a86dab1c3fec03c",
       "senado_bytes": 20203,
-      "senado_sha256": "877612c76f59d164edca28cb1c5694ea4bb49c233a025a0d8d317bb32dd09d64"
+      "senado_sha256": "bfbef7ee0e7ef555b9f2b93b0d5a96862c8c8834b8afe13c5fdf60c508c1bf97"
     },
     "lei12546_2011": {
       "urn": "urn:lex:br:federal:lei:2011-12-14;12546",
@@ -679,7 +679,7 @@
       "html_bytes": 237523,
       "html_sha256": "7d4dffb71ca33e070ae7b0a8dcee0caf62c650a2867a7675f2c69dad9c4e3484",
       "senado_bytes": 93367,
-      "senado_sha256": "d31ef14f8762b6b9424af66729011f0ca229e5c90b36359b714a84b6de58cb51"
+      "senado_sha256": "7e9deb36e78798878f3355e6c8cd1dc2cb8fb2bf6701b966a8657d568d673aa2"
     },
     "lei12598_2012": {
       "urn": "urn:lex:br:federal:lei:2012-03-21;12598",
@@ -687,7 +687,7 @@
       "html_bytes": 86718,
       "html_sha256": "edea0545f94e5a250015ec29600b23b1cbe9a203d887ad80b62f078abb1ae083",
       "senado_bytes": 9805,
-      "senado_sha256": "16082dab2ab351ecbc0bebc5b0fd82b0ccdcfd931663a25bb92ddf2c5818e18e"
+      "senado_sha256": "1ff8b24d9dc87b8af760cb420f9d14964da6dd8d5cc1b5c9f3f889e7a58c5f59"
     },
     "lei12599_2012": {
       "urn": "urn:lex:br:federal:lei:2012-03-23;12599",
@@ -695,7 +695,7 @@
       "html_bytes": 118232,
       "html_sha256": "4490a2ce3950c066cc76403325bc2dc8f6013ada70454ed000a0ca979519d1f3",
       "senado_bytes": 19759,
-      "senado_sha256": "5ec4e7997ae3d203ae6307877f49729ae4d2e120f2b5047c9b04fd25dcf5def3"
+      "senado_sha256": "164ffd960791093f25319b5594c7f2796533cb326b583a1228f1d7a00b84be08"
     },
     "lei12651_2012": {
       "urn": "urn:lex:br:federal:lei:2012-05-25;12651",
@@ -703,7 +703,7 @@
       "html_bytes": 226984,
       "html_sha256": "78c98fcf8e0ee779a1a6a6d66568a6d6693f376fd9756e477381af2d795d5288",
       "senado_bytes": 86773,
-      "senado_sha256": "26cc120207866097bf3a27b58a83b4d17dce587e9e34b0826a7b5d2f44fa31fb"
+      "senado_sha256": "e5e79f030f74069c23ff15a4ef15cab72ba243978692b23c6801410de5dc9ca9"
     },
     "lei12690_2012": {
       "urn": "urn:lex:br:federal:lei:2012-07-19;12690",
@@ -711,7 +711,7 @@
       "html_bytes": 61207,
       "html_sha256": "1c70e383aae78c64311e81bb1ca83752bd804746a48eade494a639687d8ab542",
       "senado_bytes": 3934,
-      "senado_sha256": "203357ad9772df0e8659a06123fe40c75d871afd21d305e1756be86405deca4d"
+      "senado_sha256": "dc2f5bad315f0e6c6b25471df411dd77d994e97650ed891948d34b123bda80de"
     },
     "lei12715_2012": {
       "urn": "urn:lex:br:federal:lei:2012-09-17;12715",
@@ -719,7 +719,7 @@
       "html_bytes": 625685,
       "html_sha256": "d16c247aed3fd1e2a63bed9b3c1f4409dbe916fa5e3a78ef7b2bcb62f63c054a",
       "senado_bytes": 56775,
-      "senado_sha256": "dfc1326f5d1e39cc96f093d8cd41af25fc0d335c2e4ea2e49b58f4e0f070878e"
+      "senado_sha256": "b598559581eee926c87572a2382f3d7f20d05e591b0502fcb93086236238a3a0"
     },
     "lei12813_2013": {
       "urn": "urn:lex:br:federal:lei:2013-05-16;12813",
@@ -727,7 +727,7 @@
       "html_bytes": 49645,
       "html_sha256": "2c41a9252c36f4bb42e019e43fc9669c0ca86633f16998efad75365627c11813",
       "senado_bytes": 5895,
-      "senado_sha256": "cec12ac8aad7b1cf0170dd7e8111710a0861be2b762151cb38b954b6a30bb669"
+      "senado_sha256": "77e15359ea686f36e2163b400eedd72476cf75440a0982b2648bec4c1d401ca1"
     },
     "lei12846_2013": {
       "urn": "urn:lex:br:federal:lei:2013-08-01;12846",
@@ -735,7 +735,7 @@
       "html_bytes": 54362,
       "html_sha256": "9afe6e1ce1afec52ebbd6ef579f3e8b24f2eaadb238e3d1e6aa9477ec4837301",
       "senado_bytes": 9198,
-      "senado_sha256": "817ae6d4ce0ba2c4939d39fcf151dc320fe30929763d1190ec7f76baa5b477c5"
+      "senado_sha256": "afc8849910e1e154ee9fb4f80f149f1ecb45b1f4268e2b79c2fa5aa4b74a3504"
     },
     "lei12850_2013": {
       "urn": "urn:lex:br:federal:lei:2013-08-02;12850",
@@ -743,7 +743,7 @@
       "html_bytes": 110011,
       "html_sha256": "f7c3d1406473778ddffd7116a56fd64a8f48d4a5457dc3d7a10ea0ff300480a0",
       "senado_bytes": 21317,
-      "senado_sha256": "e78be0ff9c8955f3f57d9659cc8ccbebb7e3ce4806d5613e82c2d150aa533c51"
+      "senado_sha256": "6b0fc049e6ab45508af4176e48defb27ee4a5195d49cb50b2dac1b26cfbc64be"
     },
     "lei12858_2013": {
       "urn": "urn:lex:br:federal:lei:2013-09-09;12858",
@@ -751,7 +751,7 @@
       "html_bytes": 38079,
       "html_sha256": "4983a7152e01ab566ff62fb885433530bbabf4b0f8f620ad0758ddb70e73c2f7",
       "senado_bytes": 4200,
-      "senado_sha256": "471991a9f66b687ff92804a064e6fc5d88e1091681a771ce572162817556c5e3"
+      "senado_sha256": "b551f3bc71d8e509d4d3868fb3c8e2790bd6f7762aa5614f1cccdd686de33e4f"
     },
     "lei12865_2013": {
       "urn": "urn:lex:br:federal:lei:2013-10-09;12865",
@@ -759,7 +759,7 @@
       "html_bytes": 155730,
       "html_sha256": "b2d1dc95669e158c718858919a7335faf425fa30587c0d246abc69c4b1adb8d2",
       "senado_bytes": 29690,
-      "senado_sha256": "a3185751dfd8fa343a5330779fa772d25aaf1411dd2ce97298b709412f7b5693"
+      "senado_sha256": "055cc40bf3f4ce3fa944730ec8a993722a556508f8ea43126c4e2019d5cef47d"
     },
     "lei12965_2014": {
       "urn": "urn:lex:br:federal:lei:2014-04-23;12965",
@@ -767,7 +767,7 @@
       "html_bytes": 77140,
       "html_sha256": "f967516d7a3010a15668092e644b3b7f1388177397a501b8a3404dad2addd811",
       "senado_bytes": 13842,
-      "senado_sha256": "53f54fa8f7f14fcca2a788acd7b5517b2cf1524e8713da262cab2646cdf9c388"
+      "senado_sha256": "e4986e0795915c8cfc094938915f9dba9ea012c265b4be5625d9545a091e6d1f"
     },
     "lei12973_2014": {
       "urn": "urn:lex:br:federal:lei:2014-05-13;12973",
@@ -775,7 +775,7 @@
       "html_bytes": 326548,
       "html_sha256": "24cb97973ab5d9bf1ce55bc5f238de1c4c0db595407c89128f613385725889d3",
       "senado_bytes": 29889,
-      "senado_sha256": "87c148cdf3da382e61934cebc338cb4d2459b2c045dcf09df1c4e031bb9b2db8"
+      "senado_sha256": "b2c824b008c25d8ff6cad1841cdd4bcc155c710b225b170ed0d313218e7ff78a"
     },
     "lei13019_2014": {
       "urn": "urn:lex:br:federal:lei:2014-07-31;13019",
@@ -783,7 +783,7 @@
       "html_bytes": 276071,
       "html_sha256": "10d75f8be0ebb087a6f8ef8c8184bbc5e53f33207e235f0066c29fff04ae5668",
       "senado_bytes": 47319,
-      "senado_sha256": "8fe4b672ce5fbcaa6db1e0ce2b2df7031044a086759d5be2be688be34f5f6055"
+      "senado_sha256": "41452253bcf9b8db966dcc0e0d9dea3c9d2eccb3da1bfe9d3a67625c468d881b"
     },
     "lei13043_2014": {
       "urn": "urn:lex:br:federal:lei:2014-11-13;13043",
@@ -791,7 +791,7 @@
       "html_bytes": 328157,
       "html_sha256": "d4ce7b604f8d0f85ae9ff60396e6d84e8735500effbf8acbbe36054fb0f77dc9",
       "senado_bytes": 59566,
-      "senado_sha256": "92880fa3702c4b64443361bd3507c88a82145b897d6dcbd8cb8870cea5d18c0f"
+      "senado_sha256": "038d6539e2af092665e75cf08e32498f1ef0e961f25a1243476663bfd242124c"
     },
     "lei13097_2015": {
       "urn": "urn:lex:br:federal:lei:2015-01-19;13097",
@@ -799,7 +799,7 @@
       "html_bytes": 421513,
       "html_sha256": "daaf3a472ce79ce870aea6879cce6c4088079d266d1a2202edd5738c7cea52ee",
       "senado_bytes": 51140,
-      "senado_sha256": "4d3bd87df6f5f183fedffe6e314c6fd7894ee84ff66e5e6aa247fe62c31d9c8a"
+      "senado_sha256": "4340d5257fbf9242a95b1e7712c65af5f460ba6eb9c0c9313ac928a655811b34"
     },
     "lei13105_2015": {
       "urn": "urn:lex:br:federal:lei:2015-03-16;13105",
@@ -807,7 +807,7 @@
       "html_bytes": 938199,
       "html_sha256": "0d7f8c9a0f67734cc047c3bea8bfabd57a7823f361d774041e11815822722821",
       "senado_bytes": 53453,
-      "senado_sha256": "856027b6532921ee3cd8ed35e93f12a93189873a2ea8e8c1a781ff8b68c6c25c"
+      "senado_sha256": "89c641b37491244a55ef94ba897fce23a3e4ff2967ab28e8ea4267c39a6d4289"
     },
     "lei13146_2015": {
       "urn": "urn:lex:br:federal:lei:2015-07-06;13146",
@@ -815,7 +815,7 @@
       "html_bytes": 282666,
       "html_sha256": "a06161b685cea1a9f30d2ad69602cc39af8188e0c9d2a374e948275b8784865f",
       "senado_bytes": 47278,
-      "senado_sha256": "249af2064d10604d7dcef9f1bd74d94624afe45c4dd298b2cdfb70ccdb085ef3"
+      "senado_sha256": "296d223abb5cf6f7a6f3d7a8b3494116c2dd6f4d5b9c57003afbfc53736e7d77"
     },
     "lei13303_2016": {
       "urn": "urn:lex:br:federal:lei:2016-06-30;13303",
@@ -823,7 +823,7 @@
       "html_bytes": 228029,
       "html_sha256": "20ce9846d05220bdb1896f41399dcc78e68573a8fde4c5a09f9b1861a6db3c09",
       "senado_bytes": 12013,
-      "senado_sha256": "806e2a6e8792b3e15e3942002953202ac3c893f505abf2c4fdc5bdb2c81b8508"
+      "senado_sha256": "b6983917235d8c0f6c0e1ee5e4daa0cca8798e804978bfcfe515dc6f685f3488"
     },
     "lei13431_2017": {
       "urn": "urn:lex:br:federal:lei:2017-04-04;13431",
@@ -831,7 +831,7 @@
       "html_bytes": 58094,
       "html_sha256": "eb8dadd6dbb2518ae8b3dd76af5e38c9a416d9d3147c53157bde61a3ff446927",
       "senado_bytes": 4994,
-      "senado_sha256": "7ba83d36c5d1ed23e13bf73e53d1006a90ca42c5e1bf8e6db47464d6ff0473e4"
+      "senado_sha256": "0c0d0ca630b0ec3bf2596b936560e122f6608c39bccbc8bf7d9dd62a74248aa4"
     },
     "lei13586_2017": {
       "urn": "urn:lex:br:federal:lei:2017-12-28;13586",
@@ -839,7 +839,7 @@
       "html_bytes": 67152,
       "html_sha256": "5d5a5d2e9ee2c4f8235c8592af34285ab506817846ed9d3345ef1259ee96369a",
       "senado_bytes": 5466,
-      "senado_sha256": "494738b689addf368c1b1d6faec46aa2a84d5dfd906addfb49af1c7003896634"
+      "senado_sha256": "b0969b88fe6dfa4a448027d8ccc4d6b7c4477dab28bde1a7bef0b7a5a1d68493"
     },
     "lei13709_2018": {
       "urn": "urn:lex:br:federal:lei:2018-08-14;13709",
@@ -847,7 +847,7 @@
       "html_bytes": 223813,
       "html_sha256": "5ade20f12d206504f3beb13a0595d144efc891229ad0e6badcebfa97a8a83596",
       "senado_bytes": 57222,
-      "senado_sha256": "44ec92fe42a80c1aba419369ef27cb639a5ae1596a7de1166923d873c64d352b"
+      "senado_sha256": "8c912a4b824415df4eb1ae1332c3391ecceaa0e3ec21692f126d49f75fd478f3"
     },
     "lei13800_2019": {
       "urn": "urn:lex:br:federal:lei:2019-01-04;13800",
@@ -855,7 +855,7 @@
       "html_bytes": 82771,
       "html_sha256": "affd132417a81881e52ffccc787fa18f1870da2c002d25c1c070da839e3a246d",
       "senado_bytes": 8231,
-      "senado_sha256": "137b216145ad4b9430fad192260fe8b04824bf7732a98a5c5147dd07e4458eb2"
+      "senado_sha256": "427aec7caed566a8c3989becbeeebceb14cf9f352826aebd8ecc1dd6dc1e79eb"
     },
     "lei13874_2019": {
       "urn": "urn:lex:br:federal:lei:2019-09-20;13874",
@@ -863,7 +863,7 @@
       "html_bytes": 117838,
       "html_sha256": "a231acb388e65b023db0536b60d134e146890f1f642413d1d4e8616317a3c6b0",
       "senado_bytes": 24340,
-      "senado_sha256": "1e6c91ce02ebe80bc90991ad7082e42e182af2d9e88b12c0d427901d96f42001"
+      "senado_sha256": "7d07bc56b8f5134824f02610c48707ee8ff88510c95fac3142e225a3d0bef3f4"
     },
     "lei14129_2021": {
       "urn": "urn:lex:br:federal:lei:2021-03-29;14129",
@@ -871,7 +871,7 @@
       "html_bytes": 110265,
       "html_sha256": "0f1639e49cf639fde51d8a1b7f026d9acc731793d886a28f46f8e0feed6e3aa3",
       "senado_bytes": 12800,
-      "senado_sha256": "29ad9eb87156c8f793577e3b9b6b08f486bb5a1220631f62e0a669299e26d492"
+      "senado_sha256": "191eaa93ff34ee439afed08e5afa6136ee78d06fcc116c73b5bf20f04ab24512"
     },
     "lei14133_2021": {
       "urn": "urn:lex:br:federal:lei:2021-04-01;14133",
@@ -879,7 +879,7 @@
       "html_bytes": 574455,
       "html_sha256": "f686e2dff8209a8d7f57371186a646d140617680e27490c9c7ea4dd0f1b19a7f",
       "senado_bytes": 77294,
-      "senado_sha256": "e6ccf6f9b709ea8b90b65c3f262eb56841b382d57663d92cd48db3169ebf2ef3"
+      "senado_sha256": "405d4f6a1d49b720dfd6a5f1106997df5dcee9fb4453202973754cbc49d60695"
     },
     "lei14148_2021": {
       "urn": "urn:lex:br:federal:lei:2021-05-03;14148",
@@ -887,7 +887,7 @@
       "html_bytes": 86990,
       "html_sha256": "3c70353eedc3f459575eec43e0ca1ca4985842bab790c81222dd9ef9b659a4ad",
       "senado_bytes": 24335,
-      "senado_sha256": "bc53b9b3b341503ce11ff11c191c5b169e3d01627007125af15dad2f5e2db118"
+      "senado_sha256": "c2664538396bcfb482536d3b3d4edcee20db3a03bbcc34c559fe89d4ac4061b3"
     },
     "lei14754_2023": {
       "urn": "urn:lex:br:federal:lei:2023-12-12;14754",
@@ -895,7 +895,7 @@
       "html_bytes": 153282,
       "html_sha256": "005d62274d9ea43fd9de804048dfed7bf39ab531cc96e9227abcb709ace9b4fd",
       "senado_bytes": 11657,
-      "senado_sha256": "101bddd7f2c35e957ef549ddef81615a9c684cb15b89bc81d0169956832bbcd9"
+      "senado_sha256": "0aeb5342c8c6431a27c309f148cb803ec0f51e54135733a349d1c489285ff812"
     },
     "lei14790_2023": {
       "urn": "urn:lex:br:federal:lei:2023-12-29;14790",
@@ -903,7 +903,7 @@
       "html_bytes": 144606,
       "html_sha256": "e2dff33bc5cced8577454adecc2b1f0fb60068d94b5cd2be6c21f1711d91f9cc",
       "senado_bytes": 48058,
-      "senado_sha256": "257ef10fe1e5f9dce36a534b514945da70f509b763b1d439405477e8287822d0"
+      "senado_sha256": "ec243a520809c3c0f53201acb10d38e44b3c321a6a59148133d51fd013f3a904"
     },
     "lei14874_2024": {
       "urn": "urn:lex:br:federal:lei:2024-05-28;14874",
@@ -911,7 +911,7 @@
       "html_bytes": 136909,
       "html_sha256": "56cee4a468c1dafd925b14f2630ac233144a11b7dcf838e5e5a1fe68080e56b7",
       "senado_bytes": 5438,
-      "senado_sha256": "0c28c16be0dc6ece064ab93f9b148140cbed63217e8b3b314fc1070ceb73b380"
+      "senado_sha256": "9bbc89a0f840aa50999bfec81a173cdefb8a1e24c0d64584f08a6d104f0defcd"
     },
     "lei15587_2026": {
       "urn": "urn:lex:br:federal:lei:2026-12-15;15587",
@@ -919,7 +919,7 @@
       "html_bytes": 41759,
       "html_sha256": "e1a5826156d05c9e4ea9b523345cd024a454a35fd322991d46b1041b96a0bc5b",
       "senado_bytes": 4087,
-      "senado_sha256": "27758ee35db463391a161769f6ad386532b36ba1e2675fa2c77cf56f86f18493"
+      "senado_sha256": "404b13ca22c5783694542616d08deaa7a9198046319d4956855eea8c9f3366e5"
     },
     "lei15588_2026": {
       "urn": "urn:lex:br:federal:lei:2026-12-15;15588",
@@ -927,7 +927,7 @@
       "html_bytes": 191407,
       "html_sha256": "0da41e1d94ddacff0370e1e92a20636cc23eb47f86cd6aefe7cf53c96dcf1415",
       "senado_bytes": 11238,
-      "senado_sha256": "17da58876f8e75fe826c57ce62cbb48e0e7d84b433d8796f238a8c9ef6e1e5fe"
+      "senado_sha256": "8399e836670c4cd16aa5a1ffb9700a1a5264aa7ee2472edd6ff078b44005f03b"
     },
     "lei4117_1962": {
       "urn": "urn:lex:br:federal:lei:1962-08-27;4117",
@@ -935,7 +935,7 @@
       "html_bytes": 198935,
       "html_sha256": "3d3e4eae2a0342633bf213b4b1d30b4531b46dc6cc49fef0b5826c80769d10c7",
       "senado_bytes": 40812,
-      "senado_sha256": "52960b437b0a7371ec99cc33ca63f76e0ea570ade89bff3524d8531e7f183334"
+      "senado_sha256": "a750c3ae987176991413ad0dcc55588d6ea6b33e3f1fab59ac31169641f115ba"
     },
     "lei4320_1964": {
       "urn": "urn:lex:br:federal:lei:1964-03-17;4320",
@@ -943,7 +943,7 @@
       "html_bytes": 171519,
       "html_sha256": "44366eeb6c615a57b8244a2e36e323a04936a73cb9d25d86e6b074d5db1a4791",
       "senado_bytes": 24643,
-      "senado_sha256": "1885046efe3bb0dd12be47dbf5abeebc56288c4037e86bf78731a2f0c3492bb2"
+      "senado_sha256": "c73b1824e37936bccd944160489e165a0f12f5dccc6bfc068155d0d91f767063"
     },
     "lei4591_1964": {
       "urn": "urn:lex:br:federal:lei:1964-12-16;4591",
@@ -951,7 +951,7 @@
       "html_bytes": 228187,
       "html_sha256": "9fe29e3f62e8ff5c1f76822425fe65944c0fb0e0413e31374d75048caf2419c3",
       "senado_bytes": 28304,
-      "senado_sha256": "7aa52b676a75e37dfaff47e9664726b85192db3c981f859c0e258dc37ff929d3"
+      "senado_sha256": "d8b0d67f25a40ac7b6b83e106d6cf6f42d730d421611e546eca0956a60f0bae1"
     },
     "lei4595_1964": {
       "urn": "urn:lex:br:federal:lei:1964-12-31;4595",
@@ -959,7 +959,7 @@
       "html_bytes": 157277,
       "html_sha256": "12aec9e243d90434fb8205b5532ba3b5080448cadbe6e84cda3c8afe122012f4",
       "senado_bytes": 48392,
-      "senado_sha256": "17013c36b7d86f8e9b7dfe8699f6f1007b6ef056112c15773945fae0492bf2f7"
+      "senado_sha256": "eb14ef93020dd3424e5d9875655d9b936a27d43687e59c902cd1a2b6220fdc8e"
     },
     "lei4728_1965": {
       "urn": "urn:lex:br:federal:lei:1965-07-14;4728",
@@ -967,7 +967,7 @@
       "html_bytes": 183066,
       "html_sha256": "46e1c2b2a657ba99b574227a9e38e5c2251de89a578bcd7bb6eee99156b9acd1",
       "senado_bytes": 45214,
-      "senado_sha256": "4866a591b4ad4f13d598019e5c04c1c4e9fecf678b7b46d07a2a3d473d46e876"
+      "senado_sha256": "e49500c04d22c13ae6ba2f0d495f5574da6280d5847e3f67dae6dd99b7d554b0"
     },
     "lei4737_1965": {
       "urn": "urn:lex:br:federal:lei:1965-07-15;4737",
@@ -975,7 +975,7 @@
       "html_bytes": 547301,
       "html_sha256": "b82825358ff11e41f89ea017ae00b93ade17e4fdf32c7a4fe9b01d2b63eb8fd7",
       "senado_bytes": 91672,
-      "senado_sha256": "3bfc7ea2140a9d13ddac1c2a9aee02c934c0e3a6a92d02794552c82bc03c92cf"
+      "senado_sha256": "cb9ca8e273da9074d34175cd82df86c7be409679819c7d627220bb358089fb8b"
     },
     "lei4863_1965": {
       "urn": "urn:lex:br:federal:lei:1965-11-29;4863",
@@ -983,7 +983,7 @@
       "html_bytes": 258002,
       "html_sha256": "16d9056b5a512310b75b42513b13ca18e1c2f49d369a3c9e637d6c21807f2d83",
       "senado_bytes": 16527,
-      "senado_sha256": "b39fb00757dc3716dee976d62189568d0cbf7337a42c4c7c4d6eb194010e7b31"
+      "senado_sha256": "1edef59ee48b8c0eb5318c52962e165fc52f39c551a1848eb06b5803c5bf6263"
     },
     "lei5172_1966": {
       "urn": "urn:lex:br:federal:lei:1966-10-25;5172",
@@ -991,7 +991,7 @@
       "html_bytes": 407545,
       "html_sha256": "dc32f69ddba5b4c0cdd7952091c74d755c1e0e699a444aa3566819b94422b650",
       "senado_bytes": 176330,
-      "senado_sha256": "fb7231d49817dfdbcc46d406bb2276b7a39ff3223fb08e87dcc4d4c9e04f2f57"
+      "senado_sha256": "3ac025fc7186c3fac9f5a240b376ff26daa077d0e13a2dc948f6677dd6df972e"
     },
     "lei5764_1971": {
       "urn": "urn:lex:br:federal:lei:1971-12-16;5764",
@@ -999,7 +999,7 @@
       "html_bytes": 178784,
       "html_sha256": "44d2f1476ca90a15d03cd47451c455e6ad2fa27a2fa1300c7d98584258cb9d34",
       "senado_bytes": 22842,
-      "senado_sha256": "82e130d1ebe2b59179ed024a305c6b863d6dd672bdd197440fbe7ed07797f419"
+      "senado_sha256": "4fce38aaa26dd2fa8ea785620629b6fe815b5d94f0fbfd93034cba65a47093e2"
     },
     "lei6015_1973": {
       "urn": "urn:lex:br:federal:lei:1973-12-31;6015",
@@ -1007,7 +1007,7 @@
       "html_bytes": 610975,
       "html_sha256": "a1e9c31547cbec54a7d410a881d7ef3718a269384b726a3ff17a576049d18791",
       "senado_bytes": 169322,
-      "senado_sha256": "457c241a7e6569b76d11ed1b52b0ee561f5f8a92e83ca4a6478f35614ee67746"
+      "senado_sha256": "ac67b3099ae4982500bfb0243b3f498831e04cabe6c6bda91e92e6740b102257"
     },
     "lei6385_1976": {
       "urn": "urn:lex:br:federal:lei:1976-12-07;6385",
@@ -1015,7 +1015,7 @@
       "html_bytes": 162811,
       "html_sha256": "e23da186f0b1daa0108ea50e048cb5fc9adb91ed5575ab33373e32011f809c45",
       "senado_bytes": 131043,
-      "senado_sha256": "29fa1707af101da75de54687857ccb521cdf4dd38b897f493b2ca5a6f46fa540"
+      "senado_sha256": "36d806811718ac86019494498f45c8f683310ac05a9d018dd254233d7a3c66ed"
     },
     "lei6404_1976": {
       "urn": "urn:lex:br:federal:lei:1976-12-15;6404",
@@ -1023,7 +1023,7 @@
       "html_bytes": 686299,
       "html_sha256": "ee3f76848ce42def5e758ed77b994d2a5d05598c4e9dc8b43771c801aa4a854c",
       "senado_bytes": 233202,
-      "senado_sha256": "cdcc448528f9f14ae45224398d501f53a6b8ae3bcf6fa5043ad0873b09f11462"
+      "senado_sha256": "32748f3301d6e0ed7cf42a1e3bbc916daaca40e5ab217c8f3b8d36af8d5e9a2a"
     },
     "lei6766_1979": {
       "urn": "urn:lex:br:federal:lei:1979-12-19;6766",
@@ -1031,7 +1031,7 @@
       "html_bytes": 154495,
       "html_sha256": "ad34f733620a503b08ab88e6406e519181590cbab42e00e0df7c1837894d8aea",
       "senado_bytes": 34160,
-      "senado_sha256": "fcdb941ca67381ad3c86d299d22b2e161aed8f20076ad71157c58e6684592b82"
+      "senado_sha256": "a3893fe7b70b5f69065f70ffe0bc0de19f7f787ab9a214d366f0dcddb862d994"
     },
     "lei6830_1980": {
       "urn": "urn:lex:br:federal:lei:1980-09-22;6830",
@@ -1039,7 +1039,7 @@
       "html_bytes": 77669,
       "html_sha256": "5f36ead2b8c2b357379f209b6111acb790f63a1bc23f0aae5ecfb8d5993978f5",
       "senado_bytes": 18758,
-      "senado_sha256": "db5d974a101ece9f95dd10ad08884ebc5f84d1b90bd43e73389577c67644bfda"
+      "senado_sha256": "0b2b85af33de85319897401c5250bc0793716194f16b84be3716db12be5ee8b4"
     },
     "lei6938_1981": {
       "urn": "urn:lex:br:federal:lei:1981-08-31;6938",
@@ -1047,7 +1047,7 @@
       "html_bytes": 235885,
       "html_sha256": "911009038dc0f16e5ca057c7372ed6189fa76a4f1e46616caadcbd726c5a0ab2",
       "senado_bytes": 43895,
-      "senado_sha256": "73007377a2a58d91b1f5fb35cde4e37805b4d8652ffae513b8adb6b3d3ec21bb"
+      "senado_sha256": "62fd37001d342ce84119a8c831500c2630d2edfa47236e6cf5a4c7a6d39e3fa7"
     },
     "lei7210_1984": {
       "urn": "urn:lex:br:federal:lei:1984-07-11;7210",
@@ -1055,7 +1055,7 @@
       "html_bytes": 320527,
       "html_sha256": "980c833062f81f00251cc0d0f12a4fcde36a04c2658b3826b08d571f7a4f85ea",
       "senado_bytes": 71294,
-      "senado_sha256": "f95e17bd86350737646b6a2d1c4856914c4628e95e2697e0ae1b36a5f26c4c3b"
+      "senado_sha256": "c5ee4b6d0e230039f5fd7e2f95fd565b3283ce8044edfeb37e0655993600cf59"
     },
     "lei7347_1985": {
       "urn": "urn:lex:br:federal:lei:1985-07-24;7347",
@@ -1063,7 +1063,7 @@
       "html_bytes": 59164,
       "html_sha256": "dcffa77dd811724d6aa07f9075020f4da6ccecfc585b70913118ab47f2fcc08c",
       "senado_bytes": 64795,
-      "senado_sha256": "0012453103082932ce70654996e8f3ecc7f4c0ec04f84db7ca8a5780b2af07cb"
+      "senado_sha256": "5e34ecef452ae1e0ea56394d757c8c1be09d918a0a04a3a0f61e9a023dd1ceeb"
     },
     "lei7689_1988": {
       "urn": "urn:lex:br:federal:lei:1988-12-15;7689",
@@ -1071,7 +1071,7 @@
       "html_bytes": 52459,
       "html_sha256": "f34cf4b878af4864ba786989f0f5a64cbf08754b596de5cb36ee68fdfa2fa1f7",
       "senado_bytes": 26897,
-      "senado_sha256": "0acb2f4d9ae0280f8f2bcda21b56bb7fa707ca156a220e25f26c6c70fcbdb46b"
+      "senado_sha256": "6085a27b27cd911da8ea744e7731dd7cbbabdeeb2dc78f03dcca3a7d569e0add"
     },
     "lei8036_1990": {
       "urn": "urn:lex:br:federal:lei:1990-05-11;8036",
@@ -1079,7 +1079,7 @@
       "html_bytes": 249118,
       "html_sha256": "3d7c5a6e2038d96dbf6351924a41a9c22cbadb09d0a27f82bf9b87010429a949",
       "senado_bytes": 281108,
-      "senado_sha256": "7c7f71d1ff88b6d4c73e45b244f36a0b88eca9d8dc136deaca80f358ffb01c75"
+      "senado_sha256": "230dc30bd4aa047c6d7b851bf388576a37cfaf2c879d089fdd2be322adc732fb"
     },
     "lei8069_1990": {
       "urn": "urn:lex:br:federal:lei:1990-07-13;8069",
@@ -1087,7 +1087,7 @@
       "html_bytes": 648497,
       "html_sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
       "senado_bytes": 151773,
-      "senado_sha256": "a26f545c74771506277621ad03da9de052fa0b12a3141cd6c6027bed8e90dc40"
+      "senado_sha256": "f1e7d974135f9400979a29072a7f0b5829d8af5aea11afc30537d8070b2a618e"
     },
     "lei8072_1990": {
       "urn": "urn:lex:br:federal:lei:1990-07-25;8072",
@@ -1095,7 +1095,7 @@
       "html_bytes": 69225,
       "html_sha256": "11fa6f8a0c3a4d00d70d947c019e7222af701c228307161b1530eb7d0aeb0f06",
       "senado_bytes": 22677,
-      "senado_sha256": "f6ef65b5aa21e54cc52d30c7b6c88f33f467acf09f1bd118a386d8c020c46c94"
+      "senado_sha256": "3b2680a802431fdcf6418b1844abe8af01f922f701aa4f55a61806406c371949"
     },
     "lei8078_1990": {
       "urn": "urn:lex:br:federal:lei:1990-09-11;8078",
@@ -1103,7 +1103,7 @@
       "html_bytes": 220597,
       "html_sha256": "0f46ff9e5738563d855ff61d4d914017a7f265de248f331239da36d30af3a39d",
       "senado_bytes": 107323,
-      "senado_sha256": "a852f2b4095a63896a5059a5050e2d4ab7122a10bb10f8401cd78fabc3fad580"
+      "senado_sha256": "be43d187e71008e9041c61473b252a370e879b79305886e6db4be8b53135df97"
     },
     "lei8080_1990": {
       "urn": "urn:lex:br:federal:lei:1990-09-19;8080",
@@ -1111,7 +1111,7 @@
       "html_bytes": 193315,
       "html_sha256": "93561f766128a3fcce826332ce85b4aa0e15a16ecce9ab03357a25dd8a818ec3",
       "senado_bytes": 59450,
-      "senado_sha256": "7606aba0d6a97d6963e7bbbb06db4ab10003ada43023917cc270194fd29109a6"
+      "senado_sha256": "b8f281435e4f3e7c1b7e64e64537249e10a1453a52ce065b19330c0d16a7deda"
     },
     "lei8112_1990": {
       "urn": "urn:lex:br:federal:lei:1990-12-11;8112",
@@ -1119,7 +1119,7 @@
       "html_bytes": 455311,
       "html_sha256": "2ceed7c5d4c9ef2b466ccba6e37abf93425285cc71afbe9e8641ceb28b9d44cb",
       "senado_bytes": 777549,
-      "senado_sha256": "db0e4fe3bdb6cc2edfd674fd68fae957f7dc4d94be5da2582bb148e3fa72c6e2"
+      "senado_sha256": "e43b0f2d7a7822e3ec42537ac579f7809cefe1af84e1a5b0c0657be8323325a4"
     },
     "lei8137_1990": {
       "urn": "urn:lex:br:federal:lei:1990-12-27;8137",
@@ -1127,7 +1127,7 @@
       "html_bytes": 64202,
       "html_sha256": "622016dc012222defd4fc66fcf4f94ff1a9a5d7360a14d223a2ff02318a3c2e5",
       "senado_bytes": 11433,
-      "senado_sha256": "6c68eba7ff1f811f86cce522d5a27799a0ac635597ac2445189665232fa06122"
+      "senado_sha256": "d8dff35d7b733111439dcdb8ada07473cbadf9bb8a3bc93e1d7f72461558b226"
     },
     "lei8212_1991": {
       "urn": "urn:lex:br:federal:lei:1991-07-24;8212",
@@ -1135,7 +1135,7 @@
       "html_bytes": 409834,
       "html_sha256": "e595af04a59bb8f95ecff6acc80bd15536047c2aed5d780a83eff9e40ccfa36b",
       "senado_bytes": 652878,
-      "senado_sha256": "29db9c8c60836ceddf2efab752937142bec89ce0acd7f5e01964cecf668c79de"
+      "senado_sha256": "d9fc6d814d9e86b5a2bc27b57c01b19c7272ebacd759a21a7f905ac18d58ce41"
     },
     "lei8213_1991": {
       "urn": "urn:lex:br:federal:lei:1991-07-24;8213",
@@ -1143,7 +1143,7 @@
       "html_bytes": 512035,
       "html_sha256": "c9279283248694d6c7cbe3659e3d540a18b9e5f78473c4457c01dcd173b71ae3",
       "senado_bytes": 419731,
-      "senado_sha256": "2fca43e41c3877fac4f35eee49c6a761df05d3f8ccf5653f39222c4d33d81111"
+      "senado_sha256": "d457d7d5ba095f9bea6a9589850b745a12a4c665211dbcf50f87c279232218f3"
     },
     "lei8245_1991": {
       "urn": "urn:lex:br:federal:lei:1991-10-18;8245",
@@ -1151,7 +1151,7 @@
       "html_bytes": 148830,
       "html_sha256": "a27f0e90901c86d325f458426d9518a5e7a5ec8436cd782d4c3fee06ea1c3956",
       "senado_bytes": 26693,
-      "senado_sha256": "f7efaa39dd08cb2d09a49e8410051fe6bfc2e2a873c820a059ae08e9e9a7ee98"
+      "senado_sha256": "a2669e5f1af904a1d79b26ee7e93ba8ae7d44c1c35f36f5f814e66607f85e585"
     },
     "lei8248_1991": {
       "urn": "urn:lex:br:federal:lei:1991-10-23;8248",
@@ -1159,7 +1159,7 @@
       "html_bytes": 133117,
       "html_sha256": "9191f54820bd1d18c8b224a701b637500a20dd8f740f7e0acc8286c3673ca4bb",
       "senado_bytes": 56117,
-      "senado_sha256": "b1fce34406ebc8cbf8cc72564a4b25a6cf8391f681f7eef9e58926d2faeca9e7"
+      "senado_sha256": "683af6f38fc7016d36afc63a840b24f813c99c64ed4374d393c63b00aefbac33"
     },
     "lei8429_1992": {
       "urn": "urn:lex:br:federal:lei:1992-06-02;8429",
@@ -1167,7 +1167,7 @@
       "html_bytes": 175594,
       "html_sha256": "ac5ffb8bcb800556b9cd9563bcffe957c81c3170fe455c1da526013a4ee89010",
       "senado_bytes": 95134,
-      "senado_sha256": "d6feb423d70ada0b1038d0100153d4d8ed808058e05c244aa348501d5dd25ae1"
+      "senado_sha256": "786d18660512267c9d09748300ae1c597f1bbc903f50029fecdbe5627c3c81f9"
     },
     "lei8894_1994": {
       "urn": "urn:lex:br:federal:lei:1994-06-21;8894",
@@ -1175,7 +1175,7 @@
       "html_bytes": 18852,
       "html_sha256": "c5f51e7a9ace1f18e738473b26af559e77f52b889f2e91b588bf16595301c8df",
       "senado_bytes": 9597,
-      "senado_sha256": "9bde4b78aa94af42cc560c8ee5140283721dd06bd3e1b7cd6a0b6b0ee905ee0a"
+      "senado_sha256": "64fc533389c6fd4a3195467ea039641c4ff611df354b20f486f8778f0c369ec7"
     },
     "lei8987_1995": {
       "urn": "urn:lex:br:federal:lei:1995-02-13;8987",
@@ -1183,7 +1183,7 @@
       "html_bytes": 126820,
       "html_sha256": "f37f75ef056160e7382b69c05203c6de116500ba92bc487a220c62e4dad3fb25",
       "senado_bytes": 49799,
-      "senado_sha256": "db8f5c94c6dc6dec68fc80b375740ffe6ebb8558ac571676d6acbf5e1932298d"
+      "senado_sha256": "f9a92cd7749614d12d5b8d784fb643b7cbccde299db04b8dff15a8ad87651210"
     },
     "lei9096_1995": {
       "urn": "urn:lex:br:federal:lei:1995-09-19;9096",
@@ -1191,7 +1191,7 @@
       "html_bytes": 200048,
       "html_sha256": "039c93da554eb6c1a2f1cd09bc7edb7e19a7d78bfae8838e4385978543ddbaa5",
       "senado_bytes": 77482,
-      "senado_sha256": "321001dd7605e99f79cd50520168cacbdf850e609c5abb1f82ee90c1cc56d040"
+      "senado_sha256": "2046ab973fea11d22081fbd053a7287c67c59f9cebaef5e88f89779759ef074f"
     },
     "lei9099_1995": {
       "urn": "urn:lex:br:federal:lei:1995-09-26;9099",
@@ -1199,7 +1199,7 @@
       "html_bytes": 114215,
       "html_sha256": "8dc7e91a4723a552034231716e1f058cb2f6d0b771280a15337d2babda30534e",
       "senado_bytes": 16525,
-      "senado_sha256": "780a005c592b45dbdcb2fa2be1d9cb1ccdca45469ec501aca6640da73af41ca3"
+      "senado_sha256": "c4b93e4387fa45c542b92413cfb7af7897c9daa98b11410b571f70b019aa47c5"
     },
     "lei9249_1995": {
       "urn": "urn:lex:br:federal:lei:1995-12-26;9249",
@@ -1207,7 +1207,7 @@
       "html_bytes": 103116,
       "html_sha256": "03577f99b22dcfcb376fd0bdf9e7bfb13c62d774080c935db415ac5a481124cd",
       "senado_bytes": 42105,
-      "senado_sha256": "f3b0656aedd060efb70f3f29a2a5e70cd55b2af7291dde6f36b97fdb49631a21"
+      "senado_sha256": "8ebe7ef408926b1306ca261d7461ee924bbbfe34baef3649b83dcc6b1707d02f"
     },
     "lei9250_1995": {
       "urn": "urn:lex:br:federal:lei:1995-12-26;9250",
@@ -1215,7 +1215,7 @@
       "html_bytes": 181463,
       "html_sha256": "4c09de8f675241cef52d70a5cbadf69bb613366a64e6ac4fbe3d3252b69a0420",
       "senado_bytes": 119557,
-      "senado_sha256": "77fb9f56366e541d118e9592422cbe554ec88280c70ebc84ce811910b2f4500d"
+      "senado_sha256": "b33b7678e8a2da3022e988ff29337e07401e2c063e594c3d31d95e9f99005ceb"
     },
     "lei9279_1996": {
       "urn": "urn:lex:br:federal:lei:1996-05-14;9279",
@@ -1223,7 +1223,7 @@
       "html_bytes": 311488,
       "html_sha256": "bb983a4287a5c09e956a2fc11e46c099e240695d80db9b946becd92e7f888515",
       "senado_bytes": 43768,
-      "senado_sha256": "b9c010eb470c63b64e5baa46a04d34465e0045d7d59733627e67f9a3da2ecc7b"
+      "senado_sha256": "324cbeaefcd6f6b1337190539e2849d21586590ee00bb1b00ee3aef688ce7cb6"
     },
     "lei9307_1996": {
       "urn": "urn:lex:br:federal:lei:1996-09-23;9307",
@@ -1231,7 +1231,7 @@
       "html_bytes": 68076,
       "html_sha256": "c938e178571271d8a145df42af655fc532d7478350f4d481137aa64b96abdc49",
       "senado_bytes": 13439,
-      "senado_sha256": "26d416d951cd2aaeeabdffc165799dc0e9bac635698c89e37c6a29edd70e55ed"
+      "senado_sha256": "97a979ace819db23ed9c0ec985443ddb2c80c5027a4c717d9965398282b7cd86"
     },
     "lei9311_1996": {
       "urn": "urn:lex:br:federal:lei:1996-10-24;9311",
@@ -1239,7 +1239,7 @@
       "html_bytes": 85923,
       "html_sha256": "8523780dbf517d5f5c609a966b4938ce78831787e57819b6d0cfd8ec25e025f0",
       "senado_bytes": 32822,
-      "senado_sha256": "be23c53766233f2867a40b640619b8b2df7679a35d99754f72b3c5e33498c873"
+      "senado_sha256": "a95ebc45554791104d26329374718e7d7138a0e9e3ece2db9a4e2f28b56a3796"
     },
     "lei9393_1996": {
       "urn": "urn:lex:br:federal:lei:1996-12-19;9393",
@@ -1247,7 +1247,7 @@
       "html_bytes": 87778,
       "html_sha256": "7deb59c9f49237a0688d021991f256fb69ad44aac5501db16b2988605d476f1c",
       "senado_bytes": 33248,
-      "senado_sha256": "39c257397c2a4ca9cdd6e705e0d5188a60990bf9bdc667b2ae4a3ef97d0fc259"
+      "senado_sha256": "4fff4b3a025221a1b93d3f4262a0152230684d55dcda0ab6bae9c3bbb826ea63"
     },
     "lei9394_1996": {
       "urn": "urn:lex:br:federal:lei:1996-12-20;9394",
@@ -1255,7 +1255,7 @@
       "html_bytes": 311372,
       "html_sha256": "91af92d6dd2d320ed94b7bf3a4fc8515d0d9cecd717493122a06cfe824bda01b",
       "senado_bytes": 155786,
-      "senado_sha256": "9a82c99b4b3e21a352aec4563592317e0526d7a1636703e3d00b0c36e86b5dad"
+      "senado_sha256": "e3b36cceca81a35d8dc025a9efa466cca4efab2d3ed7de40bb9fe84d6c9e702d"
     },
     "lei9427_1996": {
       "urn": "urn:lex:br:federal:lei:1996-12-26;9427",
@@ -1263,7 +1263,7 @@
       "html_bytes": 164838,
       "html_sha256": "4cf35dd316d64315153c8ba3ed681e60f5103fdf514c9c62ba12b3cd68fee4e8",
       "senado_bytes": 72634,
-      "senado_sha256": "9408759c8f0f527f0e7f0ab65c2433110a69c8ec41468188ca5aaabb0e8b6cd1"
+      "senado_sha256": "2f5e764a61f187901c76ae64531a3fe59457a21134ece63335ca4a74f6e9a9f2"
     },
     "lei9430_1996": {
       "urn": "urn:lex:br:federal:lei:1996-12-27;9430",
@@ -1271,7 +1271,7 @@
       "html_bytes": 297813,
       "html_sha256": "e32de6971982d9bc10ef803b8c6abfdb4df33020ac1eefc8732325855e1a29ac",
       "senado_bytes": 170305,
-      "senado_sha256": "d04556aeed64bda535222eda4d61148edfc602a75db976ecd80260ee7b9af62d"
+      "senado_sha256": "491bab8aaaf1df09c39bbd7173ed1addc2d762395b7658699d8038848184fc3d"
     },
     "lei9432_1997": {
       "urn": "urn:lex:br:federal:lei:1997-01-08;9432",
@@ -1279,7 +1279,7 @@
       "html_bytes": 80542,
       "html_sha256": "5336874c0b467c0066875e003c18024fc393fc9bf26067cb56c208afdea2b284",
       "senado_bytes": 60083,
-      "senado_sha256": "f3ed64a2777c6ba7b5a5214cf73385cfc5ccd0166c2576d45702736a1ed696cc"
+      "senado_sha256": "932e62c5aa3defc75f79eb686a3e6f3785db4a3e1bcbad9e48b25daed552566a"
     },
     "lei9440_1997": {
       "urn": "urn:lex:br:federal:lei:1997-03-14;9440",
@@ -1287,7 +1287,7 @@
       "html_bytes": 92964,
       "html_sha256": "03eb5add9e9080daa55f454beb8809ee5f5337e9f2ff1f374a663f0e34455252",
       "senado_bytes": 20071,
-      "senado_sha256": "08009c31d5240084fcd9ad6bcba434f737e7f719af41a5c67a978025bd6cd900"
+      "senado_sha256": "c85ae1f573d69550881b00da7efa18b12b62b35c7c6658483fbe1ba77c986668"
     },
     "lei9472_1997": {
       "urn": "urn:lex:br:federal:lei:1997-07-16;9472",
@@ -1295,7 +1295,7 @@
       "html_bytes": 353043,
       "html_sha256": "ae3a238cbcc822bb5e4690f1dac401c2324bd7e77aaaedbc29d4acfbbd06be95",
       "senado_bytes": 56516,
-      "senado_sha256": "883ba783621c41099d98d4eb04ddc306a091fd8fb8d2fcae6a7789849ea7a6d1"
+      "senado_sha256": "35d3e3bc959ace705430982f29e2da1d65d92bcd4b6fe4d55dd7a10b4d6acaa4"
     },
     "lei9478_1997": {
       "urn": "urn:lex:br:federal:lei:1997-08-06;9478",
@@ -1303,7 +1303,7 @@
       "html_bytes": 299511,
       "html_sha256": "f9238b2f9276c8c3f51a95d7f85a72baf7be8a7898663880c952c9e29d14da57",
       "senado_bytes": 125395,
-      "senado_sha256": "da8013820e9ab2153d3de989a2fa0fad677aa7b87d89d7e04bec712935ccb871"
+      "senado_sha256": "2874994dfebe0e6727f5715908a6bc8a88e580493d0866a81b2cd63850d05d7c"
     },
     "lei9503_1997": {
       "urn": "urn:lex:br:federal:lei:1997-09-23;9503",
@@ -1311,7 +1311,7 @@
       "html_bytes": 894850,
       "html_sha256": "f2d714477e78c385067990c634a07fb4b31cd05f3499c9814632c002666bffce",
       "senado_bytes": 240077,
-      "senado_sha256": "12692222fe3692dc1db9cef4f8a086c84a153920ce93d5989d6ddfd7c03bc30a"
+      "senado_sha256": "ec2376a30facc405eb58af057a95592e7170f0eb05d074aabbee791e2870f085"
     },
     "lei9504_1997": {
       "urn": "urn:lex:br:federal:lei:1997-09-30;9504",
@@ -1319,7 +1319,7 @@
       "html_bytes": 635871,
       "html_sha256": "d655c3f20d9f446566a89bfa238e0642bc2b4db8fb876209ba114a9cbd0382da",
       "senado_bytes": 145293,
-      "senado_sha256": "0e6d16cc24d302a93cfbf4e5a70b86f7fd652c7361d49213a7ac8e01d1178cda"
+      "senado_sha256": "cf302c8823d1f92b412500fc0f7c6eac3dadee5198e7a7aff01179c887ef324a"
     },
     "lei9514_1997": {
       "urn": "urn:lex:br:federal:lei:1997-11-20;9514",
@@ -1327,7 +1327,7 @@
       "html_bytes": 135279,
       "html_sha256": "1ae9b4de46a2bba249e28f0b499f5438266ac2741947ebec94769a6d687353ce",
       "senado_bytes": 50645,
-      "senado_sha256": "b5dfd01ccb8f1af094654e4413002e79de433acaf4fc75c5ea91e0cdd7cea9b1"
+      "senado_sha256": "c10ad6f23bb8480d419712cfc721e3ff1ac6460974a5a73699b4bbc94c261aed"
     },
     "lei9532_1997": {
       "urn": "urn:lex:br:federal:lei:1997-12-10;9532",
@@ -1335,7 +1335,7 @@
       "html_bytes": 162042,
       "html_sha256": "d40ccd70b67b2c3db07128a3687d1f9375ae907f626db36bced0f5503a205ccc",
       "senado_bytes": 210773,
-      "senado_sha256": "2742fa3cc877ffb0237027fbe3757fa1944cb333c8fbf492e05cda7e1b170731"
+      "senado_sha256": "3726c61e3fac9fd32705ca8f5d37c9c83252e1c7e214e139c91fdf98e0fc0e46"
     },
     "lei9605_1998": {
       "urn": "urn:lex:br:federal:lei:1998-02-12;9605",
@@ -1343,7 +1343,7 @@
       "html_bytes": 150538,
       "html_sha256": "d27c3864eeaf2eda940b9acc16d7880b94a66964a0f0f128b1e6d829d9e9d1f7",
       "senado_bytes": 63941,
-      "senado_sha256": "6f1f30986c8095e1b015ec2543e449e6309d02c087405b07871ede81e562dc46"
+      "senado_sha256": "52483626f3ece96a2077bbb9fb569103e2a289f1bc86c535618a7f828462e7c1"
     },
     "lei9610_1998": {
       "urn": "urn:lex:br:federal:lei:1998-02-19;9610",
@@ -1351,7 +1351,7 @@
       "html_bytes": 162721,
       "html_sha256": "8c5ce400de169f6578ebc579eaed3a497fe89205b8f4c4b81c3ae20a45a9eb69",
       "senado_bytes": 24396,
-      "senado_sha256": "3bc66ce3cf675672e69f765404b867cb40cfa895f00d3859bce6b75586a19221"
+      "senado_sha256": "79d8be06ca4b1da73211f2f63b8cfa4bd3bbdbc338bc72bcc4ee309fe21d6da4"
     },
     "lei9718_1998": {
       "urn": "urn:lex:br:federal:lei:1998-11-27;9718",
@@ -1359,7 +1359,7 @@
       "html_bytes": 132818,
       "html_sha256": "9bd1321eb8f8612d340fcde254043d506680d91c17bf7472e77d3c28ad45520b",
       "senado_bytes": 137829,
-      "senado_sha256": "b5c357dd397ac1965faea6175b76a24a012f0ea48284e2cb760e15581779ce41"
+      "senado_sha256": "8838f916facd7d9a99f6a4104547f6c90b01d788980dafeb9f67be6ede6c3dc7"
     },
     "lei9782_1999": {
       "urn": "urn:lex:br:federal:lei:1999-01-26;9782",
@@ -1367,7 +1367,7 @@
       "html_bytes": 384420,
       "html_sha256": "5def279eae8b3cd8033c366b74a478b1b6c93ca4a111297b8b4f0fc6b62f9125",
       "senado_bytes": 161046,
-      "senado_sha256": "ac8d978c88cec8700f6e495fbda5e06cb57637f72dabf5255707ef93177c0662"
+      "senado_sha256": "8c738b87d19d34a52be8b7f2181d600739cd0ce98322a424453969bf5b277e08"
     },
     "lei9784_1999": {
       "urn": "urn:lex:br:federal:lei:1999-01-29;9784",
@@ -1375,7 +1375,7 @@
       "html_bytes": 96407,
       "html_sha256": "87cd4730fda84e28bdfc490c4cd6635b8eb86c98a4ab2daf29e380eb62c0a80b",
       "senado_bytes": 15528,
-      "senado_sha256": "d3b7b2fb81e8493cd3d57f141f1d16a830ccc7defe5c404719c15070634acea7"
+      "senado_sha256": "53a833045117865eae8fe74f9d8c56d06f72d4ca7367eaede29f0b8632d706b0"
     },
     "lei9826_1999": {
       "urn": "urn:lex:br:federal:lei:1999-08-23;9826",
@@ -1383,7 +1383,7 @@
       "html_bytes": 46485,
       "html_sha256": "05aae599e75b94d409d54ddfa0eb8e4f74372a55336ac2a723e5efa31b4ffa20",
       "senado_bytes": 16782,
-      "senado_sha256": "6c15283ca804f1d3e84e8758aea0e1f1d31cb9a971686df52404d1283f60ab07"
+      "senado_sha256": "f8f43a5b18eb275038f9154490d885e41d904af44835f361e69f3e9907910f99"
     },
     "lei9985_2000": {
       "urn": "urn:lex:br:federal:lei:2000-07-18;9985",
@@ -1391,7 +1391,7 @@
       "html_bytes": 128040,
       "html_sha256": "2dbdb659a0399ce7b52972a3d97367d579023149f27e8097ba6bca40f045db0e",
       "senado_bytes": 25394,
-      "senado_sha256": "d07429466016166fbb13a5bce852eeef935844bdda339ddd03a9143eb33a759f"
+      "senado_sha256": "291404c340a4cc29316369c2298d4baabd39da3d17e01e0a81c3096e1c793c49"
     }
   }
 }

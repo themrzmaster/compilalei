@@ -1,9 +1,54 @@
 {
-  "updated_at": "2026-12-20T15:09:06.684731+00:00",
-  "bills_checked": 7,
+  "updated_at": "2026-12-21T18:44:20.595635+00:00",
+  "bills_checked": 6,
   "bills_passed": 6,
-  "bills_failed": 1,
+  "bills_failed": 0,
   "items": [
+    {
+      "id": 2667781,
+      "label": "PLP 364/2026",
+      "sigla": "PLP",
+      "numero": "364",
+      "ano": "2026",
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para vedar a aplicação do recolhimento na liquidação financeira da operação (split payment) às transações que envolvam consumidores.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220137",
+      "passed": true,
+      "targets": [
+        "LC 214/2025"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc214_2025",
+          "target_short": "LC 214/2025",
+          "ops_count": 5,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art33"
+            },
+            {
+              "kind": "alterar",
+              "path": "art33/par6"
+            },
+            {
+              "kind": "alterar",
+              "path": "art35"
+            },
+            {
+              "kind": "alterar",
+              "path": "art35/par1"
+            },
+            {
+              "kind": "inserir",
+              "path": "art35-A"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_364_2026_lc214_2025.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
     {
       "id": 2666902,
       "label": "PLP 358/2026",
@@ -302,120 +347,6 @@
             }
           ],
           "lean_module": "BillLint/Live_PLP_350_2026_lc200_2023.lean",
-          "lean_output": "[]",
-          "passed": true
-        }
-      ]
-    },
-    {
-      "id": 2664813,
-      "label": "PLP 345/2026",
-      "sigla": "PLP",
-      "numero": "345",
-      "ano": "2026",
-      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para facultar a aquisição de automóvel de passageiros com redução de alíquota em nome próprio dos pais, responsáveis legais ou familiares de pessoa com deficiência ou com transtorno do espectro autista.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215113",
-      "passed": false,
-      "targets": [
-        "LC 214/2025"
-      ],
-      "reports": [
-        {
-          "target_slug": "lc214_2025",
-          "target_short": "LC 214/2025",
-          "ops_count": 14,
-          "ops": [
-            {
-              "kind": "alterar",
-              "path": "art149"
-            },
-            {
-              "kind": "inserir",
-              "path": "art149/par7"
-            },
-            {
-              "kind": "inserir",
-              "path": "art149/par7/incI"
-            },
-            {
-              "kind": "inserir",
-              "path": "art149/par7/incII"
-            },
-            {
-              "kind": "inserir",
-              "path": "art149/par8"
-            },
-            {
-              "kind": "inserir",
-              "path": "art149/par8/incI"
-            },
-            {
-              "kind": "inserir",
-              "path": "art149/par8/incII"
-            },
-            {
-              "kind": "inserir",
-              "path": "art149/par8/incIII"
-            }
-          ],
-          "lean_module": "BillLint/Live_PLP_345_2026_lc214_2025.lean",
-          "lean_output": "[{ kind := BillLint.LintKind.collateralRefToRevogado,\n   site := \"art149/par2/incII\",\n   targetPath := \"art149/par3\",\n   message := \"'art149/par2/incII' cita '§ 3º deste artigo' (art149/par3), que ficou REVOGADO.\" }]",
-          "passed": false
-        }
-      ]
-    },
-    {
-      "id": 2664212,
-      "label": "PLP 344/2026",
-      "sigla": "PLP",
-      "numero": "344",
-      "ano": "2026",
-      "ementa": "Altera a Lei Complementar nº 187, de 16 de dezembro de 2021, para considerar, para fins de certificação das entidades beneficentes de saúde, os serviços prestados ao Sistema Único de Saúde por meio de instrumento celebrado com a Agência Brasileira de Apoio à Gestão do SUS.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214067",
-      "passed": true,
-      "targets": [
-        "LC 187/2021"
-      ],
-      "reports": [
-        {
-          "target_slug": "lc187_2021",
-          "target_short": "LC 187/2021",
-          "ops_count": 10,
-          "ops": [
-            {
-              "kind": "inserir",
-              "path": "art9-A"
-            },
-            {
-              "kind": "inserir",
-              "path": "art9-A/incI"
-            },
-            {
-              "kind": "inserir",
-              "path": "art9-A/incII"
-            },
-            {
-              "kind": "inserir",
-              "path": "art9-A/par1"
-            },
-            {
-              "kind": "inserir",
-              "path": "art9-A/par2"
-            },
-            {
-              "kind": "inserir",
-              "path": "art9-A/par3"
-            },
-            {
-              "kind": "inserir",
-              "path": "art9-A/par4"
-            },
-            {
-              "kind": "inserir",
-              "path": "art9-A/par5"
-            }
-          ],
-          "lean_module": "BillLint/Live_PLP_344_2026_lc187_2021.lean",
           "lean_output": "[]",
           "passed": true
         }
