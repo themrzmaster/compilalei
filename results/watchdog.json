@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T16:35:02.307183+00:00",
-  "bills_checked": 5,
-  "bills_passed": 5,
+  "updated_at": "2026-12-23T16:24:27.044624+00:00",
+  "bills_checked": 6,
+  "bills_passed": 6,
   "bills_failed": 0,
   "items": [
     {
@@ -197,13 +197,62 @@
       ]
     },
     {
-      "id": 2667781,
-      "label": "PLP 364/2026",
+      "id": 2634751,
+      "label": "PLP 73/2025",
       "sigla": "PLP",
-      "numero": "364",
-      "ano": "2026",
-      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para vedar a aplicação do recolhimento na liquidação financeira da operação (split payment) às transações que envolvam consumidores.",
-      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220137",
+      "numero": "73",
+      "ano": "2025",
+      "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para ressalvar despesas das agências reguladoras federais da limitação de empenho e movimentação financeira.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151555",
+      "passed": true,
+      "targets": [
+        "LRF (LC 101/2000)"
+      ],
+      "reports": [
+        {
+          "target_slug": "lc101_2000",
+          "target_short": "LRF (LC 101/2000)",
+          "ops_count": 6,
+          "ops": [
+            {
+              "kind": "alterar",
+              "path": "art9"
+            },
+            {
+              "kind": "alterar",
+              "path": "art9/par2"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incI"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incIII"
+            },
+            {
+              "kind": "inserir",
+              "path": "art9/par2/incIV"
+            }
+          ],
+          "lean_module": "BillLint/Live_PLP_73_2025_lc101_2000.lean",
+          "lean_output": "[]",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2596819,
+      "label": "PLP 271/2025",
+      "sigla": "PLP",
+      "numero": "271",
+      "ano": "2025",
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o benefício do Repetro às exportações de produtos finais fabricados no Brasil.",
+      "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3068055",
       "passed": true,
       "targets": [
         "LC 214/2025"
@@ -212,30 +261,22 @@
         {
           "target_slug": "lc214_2025",
           "target_short": "LC 214/2025",
-          "ops_count": 5,
+          "ops_count": 3,
           "ops": [
             {
               "kind": "alterar",
-              "path": "art33"
+              "path": "art93"
             },
             {
               "kind": "alterar",
-              "path": "art33/par6"
-            },
-            {
-              "kind": "alterar",
-              "path": "art35"
-            },
-            {
-              "kind": "alterar",
-              "path": "art35/par1"
+              "path": "art93/incIV"
             },
             {
               "kind": "inserir",
-              "path": "art35-A"
+              "path": "art93/par5-A"
             }
           ],
-          "lean_module": "BillLint/Live_PLP_364_2026_lc214_2025.lean",
+          "lean_module": "BillLint/Live_PLP_271_2025_lc214_2025.lean",
           "lean_output": "[]",
           "passed": true
         }
