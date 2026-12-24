@@ -348,7 +348,7 @@ def refs_2 : List Ref := [
   { citing := { art := BrLaw.Norms.Dec3048_1999.art158, path := "par1", idx := some 0 }, target := { art := BrLaw.Norms.Dec3048_1999.art114, path := "par5", idx := some 21 }, phrase := "§ 5º do art. 114" },
   { citing := { art := BrLaw.Norms.Dec3048_1999.art158, path := "par2", idx := some 1 }, target := { art := BrLaw.Norms.Dec3048_1999.art105, path := "par5", idx := some 9 }, phrase := "§ 5º do art. 105" },
   { citing := { art := BrLaw.Norms.Dec3048_1999.art160, path := "incII", idx := some 1 }, target := { art := BrLaw.Norms.Lei10406_2002.art666, path := "", idx := none }, phrase := "art. 666" },
-  { citing := { art := BrLaw.Norms.Dec3048_1999.art167, path := "par1", idx := some 9 }, target := { art := BrLaw.Norms.Dec3048_1999.art167_A, path := "", idx := none }, phrase := "art. 167-A" },
+  { citing := { art := BrLaw.Norms.Dec3048_1999.art167, path := "par1", idx := some 10 }, target := { art := BrLaw.Norms.Dec3048_1999.art167_A, path := "", idx := none }, phrase := "art. 167-A" },
   { citing := { art := BrLaw.Norms.Dec3048_1999.art167_A, path := "incI", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art42, path := "", idx := none }, phrase := "art. 42" },
   { citing := { art := BrLaw.Norms.Dec3048_1999.art167_A, path := "incI", idx := some 0 }, target := { art := BrLaw.Norms.CF88.art142, path := "", idx := none }, phrase := "art. 142" },
   { citing := { art := BrLaw.Norms.Dec3048_1999.art167_A, path := "incII", idx := some 1 }, target := { art := BrLaw.Norms.CF88.art42, path := "", idx := none }, phrase := "art. 42" },

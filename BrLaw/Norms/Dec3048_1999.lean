@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of Decreto 3.048/1999 (Regulamento da Previdência Social) (urn:lex:br:federal:decreto:1999-05-06;3048).
-    Articles/Annexes: 478, total provisions: 2772. -/
+    Articles/Annexes: 496, total provisions: 2793. -/
 
 namespace BrLaw.Norms.Dec3048_1999
 
@@ -615,6 +615,7 @@ def art25 : Art :=
       ("incI/ali_f", .vigente),
       ("incI/ali_g", .vigente),
       ("incI/ali_h", .vigente),
+      ("incI/ali_i", .vigente),
       ("incII", .vigente),
       ("incII/ali_a", .vigente),
       ("incII/ali_b", .vigente),
@@ -1451,6 +1452,78 @@ def art103 : Art :=
   { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103", status := .vigente,
     subs := [] }
 
+def art103_A : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-A", status := .vigente,
+    subs := [] }
+
+def art103_B : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-B", status := .vigente,
+    subs := [] }
+
+def art103_C : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-C", status := .vigente,
+    subs := [] }
+
+def art103_D : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-D", status := .vigente,
+    subs := [] }
+
+def art103_E : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-E", status := .vigente,
+    subs := [] }
+
+def art103_F : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-F", status := .vigente,
+    subs := [] }
+
+def art103_G : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-G", status := .vigente,
+    subs := [] }
+
+def art103_H : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-H", status := .vigente,
+    subs := [] }
+
+def art103_I : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-I", status := .vigente,
+    subs := [] }
+
+def art103_J : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-J", status := .vigente,
+    subs := [] }
+
+def art103_K : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-K", status := .vigente,
+    subs := [] }
+
+def art103_L : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-L", status := .vigente,
+    subs := [] }
+
+def art103_M : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-M", status := .vigente,
+    subs := [] }
+
+def art103_N : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-N", status := .vigente,
+    subs := [] }
+
+def art103_O : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-O", status := .vigente,
+    subs := [] }
+
+def art103_P : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-P", status := .vigente,
+    subs := [] }
+
+def art103_Q : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-Q", status := .vigente,
+    subs := [] }
+
+def art103_R : Art :=
+  { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art103-R", status := .vigente,
+    subs := [] }
+
 def art104 : Art :=
   { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art104", status := .vigente,
     subs := [
@@ -2025,6 +2098,7 @@ def art167 : Art :=
       ("incVII", .vigente),
       ("incVIII", .vigente),
       ("incIX", .vigente),
+      ("incX", .vigente),
       ("par1", .vigente),
       ("par2", .vigente),
       ("par3", .vigente),
@@ -2092,7 +2166,8 @@ def art173 : Art :=
   { norma := "dec3048_1999", urn := "urn:lex:br:federal:decreto:1999-05-06;3048", kind := .decreto, id := "art173", status := .vigente,
     subs := [
       ("incI", .vigente),
-      ("incII", .vigente)
+      ("incII", .vigente),
+      ("incIII", .vigente)
     ] }
 
 def art174 : Art :=

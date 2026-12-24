@@ -1,12 +1,12 @@
 # lean-br-law — Tier 1 Federal Formal Verification Report
 
-Snapshot fetched: `2026-12-23T16:21:37.741148+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
+Snapshot fetched: `2026-12-24T16:11:31.873591+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
 Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, zero custom axioms).
 
 ## Headline Figures
 
 - **Norms formalized:** 174 flagship Brazilian federal codes & landmark statutes
-- **Total provisions parsed:** 86,810
+- **Total provisions parsed:** 86,831
 - **Cross-references kernel-proved `.vigente`:** 16,916 (of which **2,629 cross-statute**)
 - **Total faults detected:** 615 (**530 kernel-proved** in Lean 4 + 85 mechanical)
 - **Layer 3 statutory definitions kernel-grounded (`BrLaw/Rules/Definitions.lean`):** 648 definitions, **51 cross-statute term collisions**
@@ -190,7 +190,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Decreto 70.235/1972 (PAF — Processo Administrativo Fiscal)** | `urn:lex:br:federal:decreto:1972-03-06;70235` | 76 | 266 | 240 | 26 | 32 | 0 |
 | **Decreto 10.543/2020 (Assinaturas Eletrônicas)** | `urn:lex:br:federal:decreto:2020-11-13;10543` | 15 | 81 | 80 | 1 | 3 | 0 |
 | **Decreto 11.531/2023 (Convênios e Transferegov)** | `urn:lex:br:federal:decreto:2023-05-16;11531` | 31 | 208 | 207 | 1 | 13 | 0 |
-| **Decreto 3.048/1999 (Regulamento da Previdência Social)** | `urn:lex:br:federal:decreto:1999-05-06;3048` | 478 | 2,772 | 2,533 | 239 | 688 | 25 |
+| **Decreto 3.048/1999 (Regulamento da Previdência Social)** | `urn:lex:br:federal:decreto:1999-05-06;3048` | 496 | 2,793 | 2,554 | 239 | 688 | 25 |
 | **Decreto 11.430/2023 (Cotas para Mulheres — Lei 14.133)** | `urn:lex:br:federal:decreto:2023-03-08;11430` | 9 | 40 | 37 | 3 | 9 | 0 |
 | **Decreto 7.983/2013 (SINAPI / Obras Públicas)** | `urn:lex:br:federal:decreto:2013-04-08;7983` | 20 | 70 | 69 | 1 | 11 | 6 |
 | **Decreto 7.892/2013 (Antigo SRP)** | `urn:lex:br:federal:decreto:2013-01-23;7892` | 29 | 141 | 140 | 1 | 14 | 11 |
@@ -200,7 +200,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **LC 229/2026** | `urn:lex:br:federal:lei.complementar:2026-03-30;229` | 4 | 4 | 4 | 0 | 8 | 0 |
 | **Lei 15.588/2026** | `urn:lex:br:federal:lei:2026-12-15;15588` | 46 | 230 | 230 | 0 | 65 | 2 |
 | **Lei 15.587/2026** | `urn:lex:br:federal:lei:2026-12-15;15587` | 3 | 3 | 3 | 0 | 0 | 0 |
-| **Total** | | **21,673** | **86,810** | **82,871** | **3,939** | **16,916** | **615** |
+| **Total** | | **21,691** | **86,831** | **82,892** | **3,939** | **16,916** | **615** |
 
 ## Cross-Statute Legal Definition Collisions (Layer 3)
 
