@@ -1,13 +1,13 @@
 # lean-br-law — Tier 1 Federal Formal Verification Report
 
-Snapshot fetched: `2026-12-27T15:55:14.361549+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
+Snapshot fetched: `2026-12-28T19:49:11.368673+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
 Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, zero custom axioms).
 
 ## Headline Figures
 
-- **Norms formalized:** 174 flagship Brazilian federal codes & landmark statutes
-- **Total provisions parsed:** 86,831
-- **Cross-references kernel-proved `.vigente`:** 16,916 (of which **2,629 cross-statute**)
+- **Norms formalized:** 175 flagship Brazilian federal codes & landmark statutes
+- **Total provisions parsed:** 86,835
+- **Cross-references kernel-proved `.vigente`:** 16,917 (of which **2,629 cross-statute**)
 - **Total faults detected:** 615 (**530 kernel-proved** in Lean 4 + 85 mechanical)
 - **Layer 3 statutory definitions kernel-grounded (`BrLaw/Rules/Definitions.lean`):** 648 definitions, **51 cross-statute term collisions**
 
@@ -22,7 +22,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | `duplicateDesignation` | 24 | Kernel-proved | Two or more provisions share the exact same canonical LC 95/1998 path |
 | `extinctCurrencyOrIndex` | 85 | Mechanical | Live provision references extinct Brazilian currency/index (`cruzeiros`, `BTN`, `UFIR`, etc.) |
 
-## Corpus Coverage (174 Brazilian Federal Norms)
+## Corpus Coverage (175 Brazilian Federal Norms)
 
 | Norm | URN | Arts/Anexos | Provisions | Vigente | Inactive | Proved Refs | Faults |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -41,7 +41,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **CFlorestal/2012** | `urn:lex:br:federal:lei:2012-05-25;12651` | 91 | 563 | 542 | 21 | 91 | 6 |
 | **LINDB/1942** | `urn:lex:br:federal:decreto.lei:1942-09-04;4657` | 30 | 89 | 79 | 10 | 0 | 0 |
 | **LC 95/1998** | `urn:lex:br:federal:lei.complementar:1998-02-26;95` | 20 | 93 | 83 | 10 | 7 | 0 |
-| **LRF (LC 101/2000)** | `urn:lex:br:federal:lei.complementar:2000-05-04;101` | 83 | 542 | 510 | 32 | 166 | 12 |
+| **LRF (LC 101/2000)** | `urn:lex:br:federal:lei.complementar:2000-05-04;101` | 83 | 542 | 511 | 31 | 167 | 12 |
 | **Simples (LC 123/2006)** | `urn:lex:br:federal:lei.complementar:2006-12-14;123` | 147 | 1,049 | 918 | 131 | 355 | 5 |
 | **Lei 14.133/2021** | `urn:lex:br:federal:lei:2021-04-01;14133` | 196 | 1,435 | 1,408 | 27 | 239 | 1 |
 | **LGPD (Lei 13.709/2018)** | `urn:lex:br:federal:lei:2018-08-14;13709` | 81 | 458 | 434 | 24 | 97 | 0 |
@@ -200,7 +200,8 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **LC 229/2026** | `urn:lex:br:federal:lei.complementar:2026-03-30;229` | 4 | 4 | 4 | 0 | 8 | 0 |
 | **Lei 15.588/2026** | `urn:lex:br:federal:lei:2026-12-15;15588` | 46 | 230 | 230 | 0 | 65 | 2 |
 | **Lei 15.587/2026** | `urn:lex:br:federal:lei:2026-12-15;15587` | 3 | 3 | 3 | 0 | 0 | 0 |
-| **Total** | | **21,691** | **86,831** | **82,892** | **3,939** | **16,916** | **615** |
+| **LC 237/2026** | `urn:lex:br:federal:lei.complementar:2026-09-15;237` | 4 | 4 | 4 | 0 | 0 | 0 |
+| **Total** | | **21,695** | **86,835** | **82,897** | **3,938** | **16,917** | **615** |
 
 ## Cross-Statute Legal Definition Collisions (Layer 3)
 

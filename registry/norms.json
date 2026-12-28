@@ -2669,6 +2669,22 @@
       "camara_html_url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15587-15-dezembro-2026-800521-normaatualizada-pl.html",
       "source_url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15587-15-dezembro-2026-800521-normaatualizada-pl.html",
       "aliases": []
+    },
+    {
+      "slug": "lc237_2026",
+      "lean_module": "LC237_2026",
+      "kind": "lc",
+      "number": "237",
+      "year": 2026,
+      "enacted": "2026-09-15",
+      "status": "vigente",
+      "urn": "urn:lex:br:federal:lei.complementar:2026-09-15;237",
+      "short_name": "LC 237/2026",
+      "title": "Lei Complementar nº 237 de 15/09/2026: Altera a Lei Complementar nº 229, de 30 de março de 2026, para incluir o regime especial de tributação para serviços de datacenter, os programas federais de financiamento de ações de apoio às pessoas com câncer e às pessoas com deficiência, bem como a desoneração do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) das sociedades resseguradoras locais, entre as exceções às regras aplicáveis à concessão de benefícios tributários; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para desobrigar os Municípios com até 65.000 (sessenta e cinco mil) habitantes de comprovar, para fins de realização de transferências voluntárias, o pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor e a prestação de contas de recursos anteriormente dele recebidos.",
+      "senado_id": "43892883",
+      "camara_html_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-237-15-setembro-2026-799924-normaatualizada-pl.html",
+      "source_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-237-15-setembro-2026-799924-normaatualizada-pl.html",
+      "aliases": []
     }
   ],
   "known_inactive_norms": [

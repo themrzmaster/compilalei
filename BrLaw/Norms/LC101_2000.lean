@@ -339,7 +339,7 @@ def art25 : Art :=
       ("par1/incIV/ali_d", .vigente),
       ("par2", .vigente),
       ("par3", .vigente),
-      ("par4", .vetado)
+      ("par4", .vigente)
     ] }
 
 def art26 : Art :=
