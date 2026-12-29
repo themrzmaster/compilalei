@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of CLT/1943 (urn:lex:br:federal:decreto.lei:1943-05-01;5452).
-    Articles/Annexes: 1030, total provisions: 2965. -/
+    Articles/Annexes: 1043, total provisions: 3002. -/
 
 namespace BrLaw.Norms.DL5452_1943
 
@@ -2767,6 +2767,90 @@ def art440 : Art :=
 
 def art441 : Art :=
   { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441", status := .vigente,
+    subs := [] }
+
+def art441_A : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-A", status := .vigente,
+    subs := [
+      ("incI", .vigente),
+      ("incII", .vigente),
+      ("incIII", .vigente),
+      ("par1", .vigente),
+      ("par2", .vigente),
+      ("par2/incI", .vigente),
+      ("par2/incII", .vigente),
+      ("par2/incIII", .vigente)
+    ] }
+
+def art441_B : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-B", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente)
+    ] }
+
+def art441_C : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-C", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente),
+      ("par3", .vigente)
+    ] }
+
+def art441_D : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-D", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente),
+      ("par3", .vigente)
+    ] }
+
+def art441_E : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-E", status := .vigente,
+    subs := [
+      ("par1", .vigente),
+      ("par2", .vigente),
+      ("par3", .vigente)
+    ] }
+
+def art441_F : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-F", status := .vigente,
+    subs := [
+      ("incI", .vigente),
+      ("incII", .vigente),
+      ("incIII", .vigente)
+    ] }
+
+def art441_G : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-G", status := .vigente,
+    subs := [
+      ("paru", .vigente)
+    ] }
+
+def art441_H : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-H", status := .vigente,
+    subs := [
+      ("paru", .vigente)
+    ] }
+
+def art441_I : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-I", status := .vigente,
+    subs := [] }
+
+def art441_J : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-J", status := .vigente,
+    subs := [] }
+
+def art441_K : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-K", status := .vigente,
+    subs := [] }
+
+def art441_L : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-L", status := .vigente,
+    subs := [] }
+
+def art441_M : Art :=
+  { norma := "dl5452_1943", urn := "urn:lex:br:federal:decreto.lei:1943-05-01;5452", kind := .dl, id := "art441-M", status := .vigente,
     subs := [] }
 
 def art442 : Art :=

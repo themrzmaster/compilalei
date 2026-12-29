@@ -1,13 +1,13 @@
 # lean-br-law — Tier 1 Federal Formal Verification Report
 
-Snapshot fetched: `2026-12-28T19:49:11.368673+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
+Snapshot fetched: `2026-12-29T17:00:17.326310+00:00` from Câmara dos Deputados (`normaatualizada`) & Senado Federal Dados Abertos.
 Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, zero custom axioms).
 
 ## Headline Figures
 
-- **Norms formalized:** 175 flagship Brazilian federal codes & landmark statutes
-- **Total provisions parsed:** 86,835
-- **Cross-references kernel-proved `.vigente`:** 16,917 (of which **2,629 cross-statute**)
+- **Norms formalized:** 176 flagship Brazilian federal codes & landmark statutes
+- **Total provisions parsed:** 86,879
+- **Cross-references kernel-proved `.vigente`:** 16,933 (of which **2,635 cross-statute**)
 - **Total faults detected:** 615 (**530 kernel-proved** in Lean 4 + 85 mechanical)
 - **Layer 3 statutory definitions kernel-grounded (`BrLaw/Rules/Definitions.lean`):** 648 definitions, **51 cross-statute term collisions**
 
@@ -22,7 +22,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | `duplicateDesignation` | 24 | Kernel-proved | Two or more provisions share the exact same canonical LC 95/1998 path |
 | `extinctCurrencyOrIndex` | 85 | Mechanical | Live provision references extinct Brazilian currency/index (`cruzeiros`, `BTN`, `UFIR`, etc.) |
 
-## Corpus Coverage (175 Brazilian Federal Norms)
+## Corpus Coverage (176 Brazilian Federal Norms)
 
 | Norm | URN | Arts/Anexos | Provisions | Vigente | Inactive | Proved Refs | Faults |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **CP/1940** | `urn:lex:br:federal:decreto.lei:1940-12-07;2848` | 433 | 1,362 | 1,303 | 59 | 150 | 2 |
 | **CPP/1941** | `urn:lex:br:federal:decreto.lei:1941-10-03;3689` | 853 | 2,133 | 2,050 | 83 | 341 | 20 |
 | **CTN/1966** | `urn:lex:br:federal:lei:1966-10-25;5172` | 245 | 815 | 779 | 36 | 90 | 6 |
-| **CLT/1943** | `urn:lex:br:federal:decreto.lei:1943-05-01;5452` | 1,030 | 2,965 | 2,652 | 313 | 253 | 44 |
+| **CLT/1943** | `urn:lex:br:federal:decreto.lei:1943-05-01;5452` | 1,043 | 3,002 | 2,689 | 313 | 265 | 44 |
 | **CDC/1990** | `urn:lex:br:federal:lei:1990-09-11;8078` | 131 | 474 | 430 | 44 | 60 | 4 |
 | **CTB/1997** | `urn:lex:br:federal:lei:1997-09-23;9503` | 393 | 1,631 | 1,477 | 154 | 215 | 16 |
 | **CE/1965** | `urn:lex:br:federal:lei:1965-07-15;4737` | 385 | 1,308 | 1,275 | 33 | 77 | 2 |
@@ -61,7 +61,7 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Inelegibilidades (LC 64/1990)** | `urn:lex:br:federal:lei.complementar:1990-05-18;64` | 33 | 170 | 164 | 6 | 21 | 2 |
 | **Lei do ISS (LC 116/2003)** | `urn:lex:br:federal:lei.complementar:2003-07-31;116` | 12 | 85 | 79 | 6 | 16 | 0 |
 | **Lei Kandir (LC 87/1996)** | `urn:lex:br:federal:lei.complementar:1996-09-13;87` | 40 | 298 | 281 | 17 | 48 | 2 |
-| **Custeio da Seguridade (8.212/1991)** | `urn:lex:br:federal:lei:1991-07-24;8212` | 115 | 680 | 551 | 129 | 182 | 9 |
+| **Custeio da Seguridade (8.212/1991)** | `urn:lex:br:federal:lei:1991-07-24;8212` | 116 | 682 | 553 | 129 | 183 | 9 |
 | **Juizados Especiais (9.099/1995)** | `urn:lex:br:federal:lei:1995-09-26;9099` | 99 | 228 | 227 | 1 | 36 | 0 |
 | **Benefícios Previdenciários (8.213/1991)** | `urn:lex:br:federal:lei:1991-07-24;8213` | 191 | 823 | 726 | 97 | 174 | 7 |
 | **Arcabouço Fiscal (LC 200/2023)** | `urn:lex:br:federal:lei.complementar:2023-08-30;200` | 23 | 110 | 109 | 1 | 112 | 4 |
@@ -201,7 +201,8 @@ Verified in **Lean 4.36.0** (pure core, zero `sorryAx`, zero `native_decide`, ze
 | **Lei 15.588/2026** | `urn:lex:br:federal:lei:2026-12-15;15588` | 46 | 230 | 230 | 0 | 65 | 2 |
 | **Lei 15.587/2026** | `urn:lex:br:federal:lei:2026-12-15;15587` | 3 | 3 | 3 | 0 | 0 | 0 |
 | **LC 237/2026** | `urn:lex:br:federal:lei.complementar:2026-09-15;237` | 4 | 4 | 4 | 0 | 0 | 0 |
-| **Total** | | **21,695** | **86,835** | **82,897** | **3,938** | **16,917** | **615** |
+| **LC 240/2026** | `urn:lex:br:federal:lei.complementar:2026-12-04;240` | 5 | 5 | 5 | 0 | 3 | 0 |
+| **Total** | | **21,714** | **86,879** | **82,941** | **3,938** | **16,933** | **615** |
 
 ## Cross-Statute Legal Definition Collisions (Layer 3)
 

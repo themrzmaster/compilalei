@@ -1,7 +1,7 @@
 import BrLaw.Kernel.Basic
 
 /-! Official compiled per-article structure of Custeio da Seguridade (8.212/1991) (urn:lex:br:federal:lei:1991-07-24;8212).
-    Articles/Annexes: 115, total provisions: 680. -/
+    Articles/Annexes: 116, total provisions: 682. -/
 
 namespace BrLaw.Norms.Lei8212_1991
 
@@ -290,6 +290,12 @@ def art23 : Art :=
       ("incII", .vigente),
       ("par1", .vigente),
       ("par2", .vigente)
+    ] }
+
+def art23_A : Art :=
+  { norma := "lei8212_1991", urn := "urn:lex:br:federal:lei:1991-07-24;8212", kind := .lei, id := "art23-A", status := .vigente,
+    subs := [
+      ("paru", .vigente)
     ] }
 
 def art24 : Art :=

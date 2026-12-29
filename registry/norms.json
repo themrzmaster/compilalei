@@ -2685,6 +2685,22 @@
       "camara_html_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-237-15-setembro-2026-799924-normaatualizada-pl.html",
       "source_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-237-15-setembro-2026-799924-normaatualizada-pl.html",
       "aliases": []
+    },
+    {
+      "slug": "lc240_2026",
+      "lean_module": "LC240_2026",
+      "kind": "lc",
+      "number": "240",
+      "year": 2026,
+      "enacted": "2026-12-04",
+      "status": "vigente",
+      "urn": "urn:lex:br:federal:lei.complementar:2026-12-04;240",
+      "short_name": "LC 240/2026",
+      "title": "Lei Complementar nº 240 de 04/12/2026: Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+      "senado_id": "44565132",
+      "camara_html_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-240-4-dezembro-2026-800390-normaatualizada-pl.html",
+      "source_url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-240-4-dezembro-2026-800390-normaatualizada-pl.html",
+      "aliases": []
     }
   ],
   "known_inactive_norms": [
